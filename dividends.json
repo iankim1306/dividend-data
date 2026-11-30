@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30 18:17",
+ "updatedAt": "2026-11-30 21:17",
  "source": "company press releases via GNW/PRN newswires",
  "items": [
   {
@@ -67224,6 +67224,21 @@
    "collected_at": "2026-11-06 09:18"
   },
   {
+   "company": "ZIM Integrated Shipping Services Ltd.",
+   "exchange": "NYSE",
+   "ticker": "ZIM",
+   "security": "common",
+   "amount_per_share": 2.01,
+   "currency": "USD",
+   "record_date": "2026-11-30",
+   "payable_date": "2026-12-08",
+   "frequency": null,
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/zim-updates-on-withholding-tax-procedures-on-december-2026-cash-dividend-302952537.html",
+   "collected_at": "2026-11-30 21:17"
+  },
+  {
    "company": "ACCO Brands Corporation",
    "exchange": "NYSE",
    "ticker": "ACCO",
@@ -78786,5 +78801,5 @@
    "collected_at": "2026-11-06 09:37"
   }
  ],
- "count": 5273
+ "count": 5274
 }
