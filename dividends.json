@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02 03:17",
+ "updatedAt": "2026-12-02 06:18",
  "source": "company press releases via GNW/PRN newswires",
  "items": [
   {
@@ -72082,6 +72082,21 @@
    "collected_at": "2026-11-06 09:47"
   },
   {
+   "company": "John Hancock Closed-End Fund Preferred Income Fund",
+   "exchange": null,
+   "ticker": "HPI",
+   "security": "preferred",
+   "amount_per_share": 0.1235,
+   "currency": "USD",
+   "record_date": "2026-12-11",
+   "payable_date": "2026-12-18",
+   "frequency": "monthly",
+   "us_listed": false,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/john-hancock-closed-end-fund-preferred-income-fund-declares-monthly-distribution-302954504.html",
+   "collected_at": "2026-12-02 06:17"
+  },
+  {
    "company": "Information Services Group Inc.",
    "exchange": "Nasdaq",
    "ticker": "III",
@@ -72667,6 +72682,111 @@
    "collected_at": "2026-10-15 21:17"
   },
   {
+   "company": "Calamos Dynamic Convertible and Income Fund",
+   "exchange": "NASDAQ",
+   "ticker": "CCD",
+   "security": "common",
+   "amount_per_share": 0.195,
+   "currency": "USD",
+   "record_date": "2026-12-14",
+   "payable_date": "2026-12-21",
+   "frequency": "monthly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/calamos-investments-closed-end-funds-nasdaq-chi-chy-csq-cgo-chw-ccd-and-cpz-announce-monthly-distributions-and-required-notifications-of-sources-of-distribution-302954534.html",
+   "collected_at": "2026-12-02 06:17"
+  },
+  {
+   "company": "Calamos Global Total Return Fund",
+   "exchange": "NASDAQ",
+   "ticker": "CGO",
+   "security": "common",
+   "amount_per_share": 0.09,
+   "currency": "USD",
+   "record_date": "2026-12-14",
+   "payable_date": "2026-12-21",
+   "frequency": "monthly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/calamos-investments-closed-end-funds-nasdaq-chi-chy-csq-cgo-chw-ccd-and-cpz-announce-monthly-distributions-and-required-notifications-of-sources-of-distribution-302954534.html",
+   "collected_at": "2026-12-02 06:17"
+  },
+  {
+   "company": "Calamos Convertible Opportunities and Income Fund",
+   "exchange": "NASDAQ",
+   "ticker": "CHI",
+   "security": "common",
+   "amount_per_share": 0.095,
+   "currency": "USD",
+   "record_date": "2026-12-14",
+   "payable_date": "2026-12-21",
+   "frequency": "monthly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/calamos-investments-closed-end-funds-nasdaq-chi-chy-csq-cgo-chw-ccd-and-cpz-announce-monthly-distributions-and-required-notifications-of-sources-of-distribution-302954534.html",
+   "collected_at": "2026-12-02 06:17"
+  },
+  {
+   "company": "Calamos Global Dynamic Income Fund",
+   "exchange": "NASDAQ",
+   "ticker": "CHW",
+   "security": "common",
+   "amount_per_share": 0.06,
+   "currency": "USD",
+   "record_date": "2026-12-14",
+   "payable_date": "2026-12-21",
+   "frequency": "monthly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/calamos-investments-closed-end-funds-nasdaq-chi-chy-csq-cgo-chw-ccd-and-cpz-announce-monthly-distributions-and-required-notifications-of-sources-of-distribution-302954534.html",
+   "collected_at": "2026-12-02 06:17"
+  },
+  {
+   "company": "Calamos Convertible and High Income Fund",
+   "exchange": "NASDAQ",
+   "ticker": "CHY",
+   "security": "common",
+   "amount_per_share": 0.1,
+   "currency": "USD",
+   "record_date": "2026-12-14",
+   "payable_date": "2026-12-21",
+   "frequency": "monthly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/calamos-investments-closed-end-funds-nasdaq-chi-chy-csq-cgo-chw-ccd-and-cpz-announce-monthly-distributions-and-required-notifications-of-sources-of-distribution-302954534.html",
+   "collected_at": "2026-12-02 06:17"
+  },
+  {
+   "company": "Calamos Long/Short Equity & Dynamic Income Trust",
+   "exchange": "NASDAQ",
+   "ticker": "CPZ",
+   "security": "common",
+   "amount_per_share": 0.14,
+   "currency": "USD",
+   "record_date": "2026-12-14",
+   "payable_date": "2026-12-21",
+   "frequency": "monthly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/calamos-investments-closed-end-funds-nasdaq-chi-chy-csq-cgo-chw-ccd-and-cpz-announce-monthly-distributions-and-required-notifications-of-sources-of-distribution-302954534.html",
+   "collected_at": "2026-12-02 06:17"
+  },
+  {
+   "company": "Calamos Strategic Total Return Fund",
+   "exchange": "NASDAQ",
+   "ticker": "CSQ",
+   "security": "common",
+   "amount_per_share": 0.135,
+   "currency": "USD",
+   "record_date": "2026-12-14",
+   "payable_date": "2026-12-21",
+   "frequency": "monthly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/calamos-investments-closed-end-funds-nasdaq-chi-chy-csq-cgo-chw-ccd-and-cpz-announce-monthly-distributions-and-required-notifications-of-sources-of-distribution-302954534.html",
+   "collected_at": "2026-12-02 06:17"
+  },
+  {
    "company": "Eastern Bankshares, Inc.",
    "exchange": "NASDAQ",
    "ticker": "EBC",
@@ -72740,6 +72860,21 @@
    "wire": "EDGAR",
    "source_url": "https://www.sec.gov/Archives/edgar/data/72573/000095014226003145/eh260858771_ex9901.htm",
    "collected_at": "2026-11-25 09:18"
+  },
+  {
+   "company": "Thornburg Income Builder Opportunities Trust",
+   "exchange": "NASDAQ",
+   "ticker": "TBLD",
+   "security": "common",
+   "amount_per_share": 0.10417,
+   "currency": "USD",
+   "record_date": "2026-12-11",
+   "payable_date": "2026-12-21",
+   "frequency": "monthly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/thornburg-income-builder-opportunities-trust-announces-distribution-302954189.html",
+   "collected_at": "2026-12-02 06:17"
   },
   {
    "company": "Tapestry, Inc.",
@@ -73641,6 +73776,51 @@
    "collected_at": "2026-11-20 06:17"
   },
   {
+   "company": "Royce Global Trust, Inc.",
+   "exchange": "NYSE",
+   "ticker": "RGT",
+   "security": "common",
+   "amount_per_share": 3.636,
+   "currency": "USD",
+   "record_date": "2026-12-11",
+   "payable_date": "2026-12-29",
+   "frequency": "annual",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/royce-global-trust-inc-nyse-rgt-declares-year-end-common-stock-distribution-of-3-636-per-share-302954488.html",
+   "collected_at": "2026-12-02 06:17"
+  },
+  {
+   "company": "Royce Micro-Cap Trust, Inc.",
+   "exchange": "NYSE",
+   "ticker": "RMT",
+   "security": "common",
+   "amount_per_share": 1.58,
+   "currency": "USD",
+   "record_date": "2026-12-11",
+   "payable_date": "2026-12-29",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/royce-micro-cap-trust-inc-nyse-rmt-declares-fourth-quarter-common-stock-distribution-of-1-58-per-share-302954442.html",
+   "collected_at": "2026-12-02 06:18"
+  },
+  {
+   "company": "Royce Small-Cap Trust, Inc.",
+   "exchange": "NYSE",
+   "ticker": "RVT",
+   "security": "common",
+   "amount_per_share": 1.254,
+   "currency": "USD",
+   "record_date": "2026-12-11",
+   "payable_date": "2026-12-29",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/royce-small-cap-trust-inc-nyse-rvt-declares-fourth-quarter-common-stock-distribution-of-1-254-per-share-302954441.html",
+   "collected_at": "2026-12-02 06:18"
+  },
+  {
    "company": "T. ROWE PRICE GROUP, INC.",
    "exchange": "NASDAQ-GS",
    "ticker": "TROW",
@@ -74136,6 +74316,21 @@
    "collected_at": "2026-11-04 09:29"
   },
   {
+   "company": "John Hancock Financial Opportunities Fund",
+   "exchange": null,
+   "ticker": "BTO",
+   "security": "fund",
+   "amount_per_share": 0.65,
+   "currency": "USD",
+   "record_date": "2026-12-11",
+   "payable_date": "2026-12-31",
+   "frequency": "quarterly",
+   "us_listed": false,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/john-hancock-closed-end-funds-declare-quarterly-distributions-302954531.html",
+   "collected_at": "2026-12-02 06:17"
+  },
+  {
    "company": "CBL Properties",
    "exchange": "NYSE",
    "ticker": "CBL",
@@ -74481,6 +74676,21 @@
    "collected_at": "2026-11-10 09:38"
   },
   {
+   "company": "John Hancock Diversified Income Fund",
+   "exchange": null,
+   "ticker": "HEQ",
+   "security": "fund",
+   "amount_per_share": 0.25,
+   "currency": "USD",
+   "record_date": "2026-12-11",
+   "payable_date": "2026-12-31",
+   "frequency": "quarterly",
+   "us_listed": false,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/john-hancock-closed-end-funds-declare-quarterly-distributions-302954531.html",
+   "collected_at": "2026-12-02 06:17"
+  },
+  {
    "company": "Highland Global Allocation Fund",
    "exchange": "NYSE",
    "ticker": "HGLB",
@@ -74496,6 +74706,21 @@
    "collected_at": "2026-10-02 06:18"
   },
   {
+   "company": "John Hancock Preferred Income Fund II",
+   "exchange": null,
+   "ticker": "HPF",
+   "security": "preferred",
+   "amount_per_share": 0.1235,
+   "currency": "USD",
+   "record_date": "2026-12-11",
+   "payable_date": "2026-12-31",
+   "frequency": "monthly",
+   "us_listed": false,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/john-hancock-closed-end-funds-declare-monthly-distributions-302954499.html",
+   "collected_at": "2026-12-02 06:17"
+  },
+  {
    "company": "HighPeak Energy, Inc.",
    "exchange": "Nasdaq",
    "ticker": "HPK",
@@ -74509,6 +74734,36 @@
    "wire": "EDGAR",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1792849/000143774926035881/hpe20260930_10q.htm",
    "collected_at": "2026-11-10 09:26"
+  },
+  {
+   "company": "John Hancock Preferred Income Fund III",
+   "exchange": null,
+   "ticker": "HPS",
+   "security": "preferred",
+   "amount_per_share": 0.11,
+   "currency": "USD",
+   "record_date": "2026-12-11",
+   "payable_date": "2026-12-31",
+   "frequency": "monthly",
+   "us_listed": false,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/john-hancock-closed-end-funds-declare-monthly-distributions-302954499.html",
+   "collected_at": "2026-12-02 06:17"
+  },
+  {
+   "company": "John Hancock Tax-Advantaged Dividend Income Fund",
+   "exchange": null,
+   "ticker": "HTD",
+   "security": "fund",
+   "amount_per_share": 0.158,
+   "currency": "USD",
+   "record_date": "2026-12-11",
+   "payable_date": "2026-12-31",
+   "frequency": "monthly",
+   "us_listed": false,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/john-hancock-closed-end-funds-declare-monthly-distributions-302954499.html",
+   "collected_at": "2026-12-02 06:17"
   },
   {
    "company": "INSTALLED BUILDING PRODUCTS, INC.",
@@ -74584,6 +74839,36 @@
    "wire": "PRN",
    "source_url": "https://www.prnewswire.com/news-releases/invesco-closed-end-funds-declare-dividends-302953102.html",
    "collected_at": "2026-12-01 09:17"
+  },
+  {
+   "company": "JHI Investors Trust",
+   "exchange": null,
+   "ticker": "JHI",
+   "security": "fund",
+   "amount_per_share": 0.3046,
+   "currency": "USD",
+   "record_date": "2026-12-11",
+   "payable_date": "2026-12-31",
+   "frequency": "quarterly",
+   "us_listed": false,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/john-hancock-closed-end-funds-declare-quarterly-distributions-302954531.html",
+   "collected_at": "2026-12-02 06:17"
+  },
+  {
+   "company": "JHS Income Securities Trust",
+   "exchange": null,
+   "ticker": "JHS",
+   "security": "fund",
+   "amount_per_share": 0.1651,
+   "currency": "USD",
+   "record_date": "2026-12-11",
+   "payable_date": "2026-12-31",
+   "frequency": "quarterly",
+   "us_listed": false,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/john-hancock-closed-end-funds-declare-quarterly-distributions-302954531.html",
+   "collected_at": "2026-12-02 06:17"
   },
   {
    "company": "JAMES RIVER GROUP HOLDINGS, INC.",
@@ -74944,6 +75229,21 @@
    "wire": "EDGAR",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1792580/000119312526445603/ovv-20260930.htm",
    "collected_at": "2026-11-04 09:37"
+  },
+  {
+   "company": "John Hancock Premium Dividend Fund",
+   "exchange": null,
+   "ticker": "PDT",
+   "security": "fund",
+   "amount_per_share": 0.0883,
+   "currency": "USD",
+   "record_date": "2026-12-11",
+   "payable_date": "2026-12-31",
+   "frequency": "monthly",
+   "us_listed": false,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/john-hancock-closed-end-funds-declare-monthly-distributions-302954499.html",
+   "collected_at": "2026-12-02 06:17"
   },
   {
    "company": "Public Service Enterprise Group",
@@ -78861,6 +79161,21 @@
    "collected_at": "2026-10-23 03:17"
   },
   {
+   "company": "Carrier Global Corporation",
+   "exchange": "NYSE",
+   "ticker": "CARR",
+   "security": "common",
+   "amount_per_share": 0.25,
+   "currency": "USD",
+   "record_date": "2027-01-20",
+   "payable_date": "2027-02-09",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/carrier-board-of-directors-announces-increase-in-quarterly-dividend-to-0-25-per-share-302954529.html",
+   "collected_at": "2026-12-02 06:17"
+  },
+  {
    "company": "MSC Income Fund, Inc.",
    "exchange": "NYSE",
    "ticker": "MSIF",
@@ -79326,5 +79641,5 @@
    "collected_at": "2026-11-06 09:37"
   }
  ],
- "count": 5309
+ "count": 5330
 }
