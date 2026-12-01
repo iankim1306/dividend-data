@@ -1,38 +1,8 @@
 {
- "updatedAt": "2026-12-01 21:17",
+ "updatedAt": "2026-12-02 00:17",
  "note": "Estimated from each company's own confirmed declaration history. Amounts = most recent declared amount. Not declarations.",
- "count": 5003,
+ "count": 5015,
  "items": [
-  {
-   "company": "Agree Realty Corporation",
-   "ticker": "ADC",
-   "exchange": "NYSE",
-   "security": "preferred",
-   "amount_per_share": 0.08854,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2026-12-02",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-02 $0.08854",
-   "source_url": ""
-  },
-  {
-   "company": "Jabil Inc.",
-   "ticker": "JBL",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.08,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2026-12-02",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-09-02 $0.08",
-   "source_url": ""
-  },
   {
    "company": "BUCKLE, INC",
    "ticker": "BKE",
@@ -1144,51 +1114,6 @@
    "source_url": ""
   },
   {
-   "company": "DoubleLine Opportunistic Credit Fund",
-   "ticker": "DBL",
-   "exchange": "NYSE",
-   "security": "fund",
-   "amount_per_share": 0.11,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2026-12-30",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.11",
-   "source_url": ""
-  },
-  {
-   "company": "DoubleLine Yield Opportunities Fund",
-   "ticker": "DLY",
-   "exchange": "NYSE",
-   "security": "fund",
-   "amount_per_share": 0.1167,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2026-12-30",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.1167",
-   "source_url": ""
-  },
-  {
-   "company": "DoubleLine Income Solutions Fund",
-   "ticker": "DSL",
-   "exchange": "NYSE",
-   "security": "fund",
-   "amount_per_share": 0.11,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2026-12-30",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.11",
-   "source_url": ""
-  },
-  {
    "company": "Enact Holdings, Inc.",
    "ticker": "EHI",
    "exchange": "Nasdaq",
@@ -1609,21 +1534,6 @@
    "source_url": ""
   },
   {
-   "company": "NXG NextGen Infrastructure Income Fund",
-   "ticker": "NXG",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.6,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2026-12-30",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.6",
-   "source_url": ""
-  },
-  {
    "company": "John Hancock Premium Dividend Fund",
    "ticker": "PDT",
    "exchange": "NYSE",
@@ -1786,21 +1696,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-30 $0.255",
-   "source_url": ""
-  },
-  {
-   "company": "NXG Cushing® Midstream Energy Fund",
-   "ticker": "SRV",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.5,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2026-12-30",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.5",
    "source_url": ""
   },
   {
@@ -4924,21 +4819,6 @@
    "source_url": ""
   },
   {
-   "company": "DoubleLine Opportunistic Credit Fund",
-   "ticker": "DBL",
-   "exchange": "NYSE",
-   "security": "fund",
-   "amount_per_share": 0.11,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-29",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.11",
-   "source_url": ""
-  },
-  {
    "company": "Dell Technologies",
    "ticker": "DELL",
    "exchange": "NYSE",
@@ -4954,21 +4834,6 @@
    "source_url": ""
   },
   {
-   "company": "DoubleLine Yield Opportunities Fund",
-   "ticker": "DLY",
-   "exchange": "NYSE",
-   "security": "fund",
-   "amount_per_share": 0.1167,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-29",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.1167",
-   "source_url": ""
-  },
-  {
    "company": "Healthpeak Properties, Inc.",
    "ticker": "DOC",
    "exchange": "NYSE",
@@ -4981,21 +4846,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-30 $0.10167",
-   "source_url": ""
-  },
-  {
-   "company": "DoubleLine Income Solutions Fund",
-   "ticker": "DSL",
-   "exchange": "NYSE",
-   "security": "fund",
-   "amount_per_share": 0.11,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-29",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.11",
    "source_url": ""
   },
   {
@@ -5254,21 +5104,6 @@
    "source_url": ""
   },
   {
-   "company": "NXG NextGen Infrastructure Income Fund",
-   "ticker": "NXG",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.6,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-29",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.6",
-   "source_url": ""
-  },
-  {
    "company": "The New York Times Company",
    "ticker": "NYT",
    "exchange": "NYSE",
@@ -5404,21 +5239,6 @@
    "source_url": ""
   },
   {
-   "company": "NXG Cushing® Midstream Energy Fund",
-   "ticker": "SRV",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.5,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-29",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.5",
-   "source_url": ""
-  },
-  {
    "company": "abrdn Healthcare Opportunities Fund",
    "ticker": "THQ",
    "exchange": "NYSE",
@@ -5506,6 +5326,51 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-31 $4.5",
+   "source_url": ""
+  },
+  {
+   "company": "DoubleLine Opportunistic Credit Fund",
+   "ticker": "DBL",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.11,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-01-30",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.11",
+   "source_url": ""
+  },
+  {
+   "company": "DoubleLine Yield Opportunities Fund",
+   "ticker": "DLY",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.1167,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-01-30",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.1167",
+   "source_url": ""
+  },
+  {
+   "company": "DoubleLine Income Solutions Fund",
+   "ticker": "DSL",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.11,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-01-30",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.11",
    "source_url": ""
   },
   {
@@ -10054,36 +9919,6 @@
    "source_url": ""
   },
   {
-   "company": "DoubleLine Opportunistic Credit Fund",
-   "ticker": "DBL",
-   "exchange": "NYSE",
-   "security": "fund",
-   "amount_per_share": 0.11,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-02-28",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.11",
-   "source_url": ""
-  },
-  {
-   "company": "DoubleLine Yield Opportunities Fund",
-   "ticker": "DLY",
-   "exchange": "NYSE",
-   "security": "fund",
-   "amount_per_share": 0.1167,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-02-28",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.1167",
-   "source_url": ""
-  },
-  {
    "company": "Healthpeak Properties, Inc.",
    "ticker": "DOC",
    "exchange": "NYSE",
@@ -10096,21 +9931,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-30 $0.10167",
-   "source_url": ""
-  },
-  {
-   "company": "DoubleLine Income Solutions Fund",
-   "ticker": "DSL",
-   "exchange": "NYSE",
-   "security": "fund",
-   "amount_per_share": 0.11,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-02-28",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.11",
    "source_url": ""
   },
   {
@@ -10320,7 +10140,7 @@
    "frequency": "monthly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.6",
+   "basis": "last confirmed 2027-01-29 $0.6",
    "source_url": ""
   },
   {
@@ -10425,7 +10245,7 @@
    "frequency": "monthly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.5",
+   "basis": "last confirmed 2027-01-29 $0.5",
    "source_url": ""
   },
   {
@@ -10576,6 +10396,51 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-30 $0.6",
+   "source_url": ""
+  },
+  {
+   "company": "DoubleLine Opportunistic Credit Fund",
+   "ticker": "DBL",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.11,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-01",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.11",
+   "source_url": ""
+  },
+  {
+   "company": "DoubleLine Yield Opportunities Fund",
+   "ticker": "DLY",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.1167,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-01",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.1167",
+   "source_url": ""
+  },
+  {
+   "company": "DoubleLine Income Solutions Fund",
+   "ticker": "DSL",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.11,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-01",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.11",
    "source_url": ""
   },
   {
@@ -17809,36 +17674,6 @@
    "source_url": ""
   },
   {
-   "company": "DoubleLine Opportunistic Credit Fund",
-   "ticker": "DBL",
-   "exchange": "NYSE",
-   "security": "fund",
-   "amount_per_share": 0.11,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-03-30",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.11",
-   "source_url": ""
-  },
-  {
-   "company": "DoubleLine Yield Opportunities Fund",
-   "ticker": "DLY",
-   "exchange": "NYSE",
-   "security": "fund",
-   "amount_per_share": 0.1167,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-03-30",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.1167",
-   "source_url": ""
-  },
-  {
    "company": "Healthpeak Properties, Inc.",
    "ticker": "DOC",
    "exchange": "NYSE",
@@ -17851,21 +17686,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-30 $0.10167",
-   "source_url": ""
-  },
-  {
-   "company": "DoubleLine Income Solutions Fund",
-   "ticker": "DSL",
-   "exchange": "NYSE",
-   "security": "fund",
-   "amount_per_share": 0.11,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-03-30",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.11",
    "source_url": ""
   },
   {
@@ -18180,7 +18000,7 @@
    "frequency": "monthly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.6",
+   "basis": "last confirmed 2027-01-29 $0.6",
    "source_url": ""
   },
   {
@@ -18300,7 +18120,7 @@
    "frequency": "monthly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.5",
+   "basis": "last confirmed 2027-01-29 $0.5",
    "source_url": ""
   },
   {
@@ -18574,6 +18394,36 @@
    "source_url": ""
   },
   {
+   "company": "DoubleLine Opportunistic Credit Fund",
+   "ticker": "DBL",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.11,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-31",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.11",
+   "source_url": ""
+  },
+  {
+   "company": "DoubleLine Yield Opportunities Fund",
+   "ticker": "DLY",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.1167,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-31",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.1167",
+   "source_url": ""
+  },
+  {
    "company": "Domino's Pizza, Inc.",
    "ticker": "DPZ",
    "exchange": "Nasdaq",
@@ -18586,6 +18436,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-30 $1.99",
+   "source_url": ""
+  },
+  {
+   "company": "DoubleLine Income Solutions Fund",
+   "ticker": "DSL",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.11,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-31",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.11",
    "source_url": ""
   },
   {
@@ -25279,36 +25144,6 @@
    "source_url": ""
   },
   {
-   "company": "DoubleLine Opportunistic Credit Fund",
-   "ticker": "DBL",
-   "exchange": "NYSE",
-   "security": "fund",
-   "amount_per_share": 0.11,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-29",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.11",
-   "source_url": ""
-  },
-  {
-   "company": "DoubleLine Yield Opportunities Fund",
-   "ticker": "DLY",
-   "exchange": "NYSE",
-   "security": "fund",
-   "amount_per_share": 0.1167,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-29",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.1167",
-   "source_url": ""
-  },
-  {
    "company": "Healthpeak Properties, Inc.",
    "ticker": "DOC",
    "exchange": "NYSE",
@@ -25321,21 +25156,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-30 $0.10167",
-   "source_url": ""
-  },
-  {
-   "company": "DoubleLine Income Solutions Fund",
-   "ticker": "DSL",
-   "exchange": "NYSE",
-   "security": "fund",
-   "amount_per_share": 0.11,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-29",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.11",
    "source_url": ""
   },
   {
@@ -25575,7 +25395,7 @@
    "frequency": "monthly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.6",
+   "basis": "last confirmed 2027-01-29 $0.6",
    "source_url": ""
   },
   {
@@ -25695,7 +25515,7 @@
    "frequency": "monthly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.5",
+   "basis": "last confirmed 2027-01-29 $0.5",
    "source_url": ""
   },
   {
@@ -25834,6 +25654,21 @@
    "source_url": ""
   },
   {
+   "company": "DoubleLine Opportunistic Credit Fund",
+   "ticker": "DBL",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.11,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-30",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.11",
+   "source_url": ""
+  },
+  {
    "company": "Dell Technologies",
    "ticker": "DELL",
    "exchange": "NYSE",
@@ -25846,6 +25681,36 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-30 $0.63",
+   "source_url": ""
+  },
+  {
+   "company": "DoubleLine Yield Opportunities Fund",
+   "ticker": "DLY",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.1167,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-30",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.1167",
+   "source_url": ""
+  },
+  {
+   "company": "DoubleLine Income Solutions Fund",
+   "ticker": "DSL",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.11,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-30",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.11",
    "source_url": ""
   },
   {
@@ -30949,36 +30814,6 @@
    "source_url": ""
   },
   {
-   "company": "DoubleLine Opportunistic Credit Fund",
-   "ticker": "DBL",
-   "exchange": "NYSE",
-   "security": "fund",
-   "amount_per_share": 0.11,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-05-29",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.11",
-   "source_url": ""
-  },
-  {
-   "company": "DoubleLine Yield Opportunities Fund",
-   "ticker": "DLY",
-   "exchange": "NYSE",
-   "security": "fund",
-   "amount_per_share": 0.1167,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-05-29",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.1167",
-   "source_url": ""
-  },
-  {
    "company": "Healthpeak Properties, Inc.",
    "ticker": "DOC",
    "exchange": "NYSE",
@@ -30991,21 +30826,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-30 $0.10167",
-   "source_url": ""
-  },
-  {
-   "company": "DoubleLine Income Solutions Fund",
-   "ticker": "DSL",
-   "exchange": "NYSE",
-   "security": "fund",
-   "amount_per_share": 0.11,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-05-29",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.11",
    "source_url": ""
   },
   {
@@ -31215,7 +31035,7 @@
    "frequency": "monthly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.6",
+   "basis": "last confirmed 2027-01-29 $0.6",
    "source_url": ""
   },
   {
@@ -31320,7 +31140,7 @@
    "frequency": "monthly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.5",
+   "basis": "last confirmed 2027-01-29 $0.5",
    "source_url": ""
   },
   {
@@ -31366,6 +31186,51 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-30 $0.165",
+   "source_url": ""
+  },
+  {
+   "company": "DoubleLine Opportunistic Credit Fund",
+   "ticker": "DBL",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.11,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-05-30",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.11",
+   "source_url": ""
+  },
+  {
+   "company": "DoubleLine Yield Opportunities Fund",
+   "ticker": "DLY",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.1167,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-05-30",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.1167",
+   "source_url": ""
+  },
+  {
+   "company": "DoubleLine Income Solutions Fund",
+   "ticker": "DSL",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.11,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-05-30",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.11",
    "source_url": ""
   },
   {
@@ -38719,36 +38584,6 @@
    "source_url": ""
   },
   {
-   "company": "DoubleLine Opportunistic Credit Fund",
-   "ticker": "DBL",
-   "exchange": "NYSE",
-   "security": "fund",
-   "amount_per_share": 0.11,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-06-28",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.11",
-   "source_url": ""
-  },
-  {
-   "company": "DoubleLine Yield Opportunities Fund",
-   "ticker": "DLY",
-   "exchange": "NYSE",
-   "security": "fund",
-   "amount_per_share": 0.1167,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-06-28",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.1167",
-   "source_url": ""
-  },
-  {
    "company": "Healthpeak Properties, Inc.",
    "ticker": "DOC",
    "exchange": "NYSE",
@@ -38761,21 +38596,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-30 $0.10167",
-   "source_url": ""
-  },
-  {
-   "company": "DoubleLine Income Solutions Fund",
-   "ticker": "DSL",
-   "exchange": "NYSE",
-   "security": "fund",
-   "amount_per_share": 0.11,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-06-28",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.11",
    "source_url": ""
   },
   {
@@ -39090,7 +38910,7 @@
    "frequency": "monthly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.6",
+   "basis": "last confirmed 2027-01-29 $0.6",
    "source_url": ""
   },
   {
@@ -39210,7 +39030,7 @@
    "frequency": "monthly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.5",
+   "basis": "last confirmed 2027-01-29 $0.5",
    "source_url": ""
   },
   {
@@ -39286,6 +39106,51 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-29 $0.48",
+   "source_url": ""
+  },
+  {
+   "company": "DoubleLine Opportunistic Credit Fund",
+   "ticker": "DBL",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.11,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-29",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.11",
+   "source_url": ""
+  },
+  {
+   "company": "DoubleLine Yield Opportunities Fund",
+   "ticker": "DLY",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.1167,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-29",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.1167",
+   "source_url": ""
+  },
+  {
+   "company": "DoubleLine Income Solutions Fund",
+   "ticker": "DSL",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.11,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-29",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.11",
    "source_url": ""
   },
   {
@@ -46324,21 +46189,6 @@
    "source_url": ""
   },
   {
-   "company": "DoubleLine Opportunistic Credit Fund",
-   "ticker": "DBL",
-   "exchange": "NYSE",
-   "security": "fund",
-   "amount_per_share": 0.11,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-28",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.11",
-   "source_url": ""
-  },
-  {
    "company": "Quest Diagnostics",
    "ticker": "DGX",
    "exchange": "NYSE",
@@ -46354,21 +46204,6 @@
    "source_url": ""
   },
   {
-   "company": "DoubleLine Yield Opportunities Fund",
-   "ticker": "DLY",
-   "exchange": "NYSE",
-   "security": "fund",
-   "amount_per_share": 0.1167,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-28",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.1167",
-   "source_url": ""
-  },
-  {
    "company": "Healthpeak Properties, Inc.",
    "ticker": "DOC",
    "exchange": "NYSE",
@@ -46381,21 +46216,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-30 $0.10167",
-   "source_url": ""
-  },
-  {
-   "company": "DoubleLine Income Solutions Fund",
-   "ticker": "DSL",
-   "exchange": "NYSE",
-   "security": "fund",
-   "amount_per_share": 0.11,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-28",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.11",
    "source_url": ""
   },
   {
@@ -46650,7 +46470,7 @@
    "frequency": "monthly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.6",
+   "basis": "last confirmed 2027-01-29 $0.6",
    "source_url": ""
   },
   {
@@ -46755,7 +46575,7 @@
    "frequency": "monthly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.5",
+   "basis": "last confirmed 2027-01-29 $0.5",
    "source_url": ""
   },
   {
@@ -46816,6 +46636,51 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-30 $0.165",
+   "source_url": ""
+  },
+  {
+   "company": "DoubleLine Opportunistic Credit Fund",
+   "ticker": "DBL",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.11,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-29",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.11",
+   "source_url": ""
+  },
+  {
+   "company": "DoubleLine Yield Opportunities Fund",
+   "ticker": "DLY",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.1167,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-29",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.1167",
+   "source_url": ""
+  },
+  {
+   "company": "DoubleLine Income Solutions Fund",
+   "ticker": "DSL",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.11,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-29",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.11",
    "source_url": ""
   },
   {
@@ -51754,36 +51619,6 @@
    "source_url": ""
   },
   {
-   "company": "DoubleLine Opportunistic Credit Fund",
-   "ticker": "DBL",
-   "exchange": "NYSE",
-   "security": "fund",
-   "amount_per_share": 0.11,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-08-27",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.11",
-   "source_url": ""
-  },
-  {
-   "company": "DoubleLine Yield Opportunities Fund",
-   "ticker": "DLY",
-   "exchange": "NYSE",
-   "security": "fund",
-   "amount_per_share": 0.1167,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-08-27",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.1167",
-   "source_url": ""
-  },
-  {
    "company": "Healthpeak Properties, Inc.",
    "ticker": "DOC",
    "exchange": "NYSE",
@@ -51796,21 +51631,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-30 $0.10167",
-   "source_url": ""
-  },
-  {
-   "company": "DoubleLine Income Solutions Fund",
-   "ticker": "DSL",
-   "exchange": "NYSE",
-   "security": "fund",
-   "amount_per_share": 0.11,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-08-27",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.11",
    "source_url": ""
   },
   {
@@ -52095,7 +51915,7 @@
    "frequency": "monthly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.6",
+   "basis": "last confirmed 2027-01-29 $0.6",
    "source_url": ""
   },
   {
@@ -52320,7 +52140,7 @@
    "frequency": "monthly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.5",
+   "basis": "last confirmed 2027-01-29 $0.5",
    "source_url": ""
   },
   {
@@ -52426,6 +52246,51 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-27 $0.46",
+   "source_url": ""
+  },
+  {
+   "company": "DoubleLine Opportunistic Credit Fund",
+   "ticker": "DBL",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.11,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-08-28",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.11",
+   "source_url": ""
+  },
+  {
+   "company": "DoubleLine Yield Opportunities Fund",
+   "ticker": "DLY",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.1167,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-08-28",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.1167",
+   "source_url": ""
+  },
+  {
+   "company": "DoubleLine Income Solutions Fund",
+   "ticker": "DSL",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.11,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-08-28",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.11",
    "source_url": ""
   },
   {
@@ -59674,36 +59539,6 @@
    "source_url": ""
   },
   {
-   "company": "DoubleLine Opportunistic Credit Fund",
-   "ticker": "DBL",
-   "exchange": "NYSE",
-   "security": "fund",
-   "amount_per_share": 0.11,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-09-26",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.11",
-   "source_url": ""
-  },
-  {
-   "company": "DoubleLine Yield Opportunities Fund",
-   "ticker": "DLY",
-   "exchange": "NYSE",
-   "security": "fund",
-   "amount_per_share": 0.1167,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-09-26",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.1167",
-   "source_url": ""
-  },
-  {
    "company": "Healthpeak Properties, Inc.",
    "ticker": "DOC",
    "exchange": "NYSE",
@@ -59716,21 +59551,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-30 $0.10167",
-   "source_url": ""
-  },
-  {
-   "company": "DoubleLine Income Solutions Fund",
-   "ticker": "DSL",
-   "exchange": "NYSE",
-   "security": "fund",
-   "amount_per_share": 0.11,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-09-26",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.11",
    "source_url": ""
   },
   {
@@ -59940,7 +59760,7 @@
    "frequency": "monthly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.6",
+   "basis": "last confirmed 2027-01-29 $0.6",
    "source_url": ""
   },
   {
@@ -60060,7 +59880,7 @@
    "frequency": "monthly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.5",
+   "basis": "last confirmed 2027-01-29 $0.5",
    "source_url": ""
   },
   {
@@ -60151,6 +59971,51 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-28 $0.07",
+   "source_url": ""
+  },
+  {
+   "company": "DoubleLine Opportunistic Credit Fund",
+   "ticker": "DBL",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.11,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-27",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.11",
+   "source_url": ""
+  },
+  {
+   "company": "DoubleLine Yield Opportunities Fund",
+   "ticker": "DLY",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.1167,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-27",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.1167",
+   "source_url": ""
+  },
+  {
+   "company": "DoubleLine Income Solutions Fund",
+   "ticker": "DSL",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.11,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-27",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.11",
    "source_url": ""
   },
   {
@@ -67219,36 +67084,6 @@
    "source_url": ""
   },
   {
-   "company": "DoubleLine Opportunistic Credit Fund",
-   "ticker": "DBL",
-   "exchange": "NYSE",
-   "security": "fund",
-   "amount_per_share": 0.11,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-26",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.11",
-   "source_url": ""
-  },
-  {
-   "company": "DoubleLine Yield Opportunities Fund",
-   "ticker": "DLY",
-   "exchange": "NYSE",
-   "security": "fund",
-   "amount_per_share": 0.1167,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-26",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.1167",
-   "source_url": ""
-  },
-  {
    "company": "Healthpeak Properties, Inc.",
    "ticker": "DOC",
    "exchange": "NYSE",
@@ -67261,21 +67096,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-30 $0.10167",
-   "source_url": ""
-  },
-  {
-   "company": "DoubleLine Income Solutions Fund",
-   "ticker": "DSL",
-   "exchange": "NYSE",
-   "security": "fund",
-   "amount_per_share": 0.11,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-26",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.11",
    "source_url": ""
   },
   {
@@ -67500,7 +67320,7 @@
    "frequency": "monthly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.6",
+   "basis": "last confirmed 2027-01-29 $0.6",
    "source_url": ""
   },
   {
@@ -67605,7 +67425,7 @@
    "frequency": "monthly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.5",
+   "basis": "last confirmed 2027-01-29 $0.5",
    "source_url": ""
   },
   {
@@ -67714,6 +67534,21 @@
    "source_url": ""
   },
   {
+   "company": "DoubleLine Opportunistic Credit Fund",
+   "ticker": "DBL",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.11,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-27",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.11",
+   "source_url": ""
+  },
+  {
    "company": "Quest Diagnostics",
    "ticker": "DGX",
    "exchange": "NYSE",
@@ -67726,6 +67561,36 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-27 $0.86",
+   "source_url": ""
+  },
+  {
+   "company": "DoubleLine Yield Opportunities Fund",
+   "ticker": "DLY",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.1167,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-27",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.1167",
+   "source_url": ""
+  },
+  {
+   "company": "DoubleLine Income Solutions Fund",
+   "ticker": "DSL",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.11,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-27",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.11",
    "source_url": ""
   },
   {
@@ -72709,36 +72574,6 @@
    "source_url": ""
   },
   {
-   "company": "DoubleLine Opportunistic Credit Fund",
-   "ticker": "DBL",
-   "exchange": "NYSE",
-   "security": "fund",
-   "amount_per_share": 0.11,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-11-25",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.11",
-   "source_url": ""
-  },
-  {
-   "company": "DoubleLine Yield Opportunities Fund",
-   "ticker": "DLY",
-   "exchange": "NYSE",
-   "security": "fund",
-   "amount_per_share": 0.1167,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-11-25",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.1167",
-   "source_url": ""
-  },
-  {
    "company": "Healthpeak Properties, Inc.",
    "ticker": "DOC",
    "exchange": "NYSE",
@@ -72751,21 +72586,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-30 $0.10167",
-   "source_url": ""
-  },
-  {
-   "company": "DoubleLine Income Solutions Fund",
-   "ticker": "DSL",
-   "exchange": "NYSE",
-   "security": "fund",
-   "amount_per_share": 0.11,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-11-25",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.11",
    "source_url": ""
   },
   {
@@ -72975,7 +72795,7 @@
    "frequency": "monthly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.6",
+   "basis": "last confirmed 2027-01-29 $0.6",
    "source_url": ""
   },
   {
@@ -73080,7 +72900,7 @@
    "frequency": "monthly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.5",
+   "basis": "last confirmed 2027-01-29 $0.5",
    "source_url": ""
   },
   {
@@ -73201,6 +73021,51 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-27 $0.2",
+   "source_url": ""
+  },
+  {
+   "company": "DoubleLine Opportunistic Credit Fund",
+   "ticker": "DBL",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.11,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-11-26",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.11",
+   "source_url": ""
+  },
+  {
+   "company": "DoubleLine Yield Opportunities Fund",
+   "ticker": "DLY",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.1167,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-11-26",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.1167",
+   "source_url": ""
+  },
+  {
+   "company": "DoubleLine Income Solutions Fund",
+   "ticker": "DSL",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.11,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-11-26",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.11",
    "source_url": ""
   },
   {
@@ -73861,6 +73726,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-27 $0.46",
+   "source_url": ""
+  },
+  {
+   "company": "Agree Realty Corporation",
+   "ticker": "ADC",
+   "exchange": "NYSE",
+   "security": "preferred",
+   "amount_per_share": 0.08854,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-11-27",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-11-02 $0.08854",
    "source_url": ""
   },
   {
@@ -74989,6 +74869,21 @@
    "source_url": ""
   },
   {
+   "company": "Jabil Inc.",
+   "ticker": "JBL",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.08,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-01",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-09-02 $0.08",
+   "source_url": ""
+  },
+  {
    "company": "John Marshall Bancorp, Inc.",
    "ticker": "JMSB",
    "exchange": "Nasdaq",
@@ -75046,6 +74941,291 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-02 $0.0625",
+   "source_url": ""
+  },
+  {
+   "company": "AMG",
+   "ticker": "AMG",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.01,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-02",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-03 $0.01",
+   "source_url": ""
+  },
+  {
+   "company": "AptarGroup, Inc.",
+   "ticker": "ATR",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.5,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-02",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-03 $0.5",
+   "source_url": ""
+  },
+  {
+   "company": "BOK Financial Corporation",
+   "ticker": "BOKF",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.78,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-02",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-03 $0.78",
+   "source_url": ""
+  },
+  {
+   "company": "Conagra Brands, Inc.",
+   "ticker": "CAG",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.175,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-02",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-03 $0.175",
+   "source_url": ""
+  },
+  {
+   "company": "Cognex Corporation",
+   "ticker": "CGNX",
+   "exchange": "NASDAQ",
+   "security": "common",
+   "amount_per_share": 0.09,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-02",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-03 $0.09",
+   "source_url": ""
+  },
+  {
+   "company": "CNA Financial Corporation",
+   "ticker": "CNA",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.48,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-02",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-03 $0.48",
+   "source_url": ""
+  },
+  {
+   "company": "COLUMBIA SPORTSWEAR COMPANY",
+   "ticker": "COLM",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.3,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-02",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-03 $0.3",
+   "source_url": ""
+  },
+  {
+   "company": "Employers Holdings, Inc.",
+   "ticker": "EIG",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.34,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-02",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-03 $0.34",
+   "source_url": ""
+  },
+  {
+   "company": "Expand Energy Corporation",
+   "ticker": "EXE",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.575,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-02",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-03 $0.575",
+   "source_url": ""
+  },
+  {
+   "company": "Jefferson Capital, Inc.",
+   "ticker": "JCAP",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.24,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-02",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-03 $0.24",
+   "source_url": ""
+  },
+  {
+   "company": "KKR & Co. Inc.",
+   "ticker": "KKR",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.195,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-02",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-03 $0.195",
+   "source_url": ""
+  },
+  {
+   "company": "Littelfuse Inc",
+   "ticker": "LFUS",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.8,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-02",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-03 $0.8",
+   "source_url": ""
+  },
+  {
+   "company": "LeMaitre Vascular, Inc.",
+   "ticker": "LMAT",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.25,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-02",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-03 $0.25",
+   "source_url": ""
+  },
+  {
+   "company": "Matson, Inc.",
+   "ticker": "MATX",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.38,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-02",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-03 $0.38",
+   "source_url": ""
+  },
+  {
+   "company": "Minerals Technologies Inc.",
+   "ticker": "MTX",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.13,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-02",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-03 $0.13",
+   "source_url": ""
+  },
+  {
+   "company": "ONE Gas, Inc.",
+   "ticker": "OGS",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.68,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-02",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-03 $0.68",
+   "source_url": ""
+  },
+  {
+   "company": "Provident Financial Holdings, Inc.",
+   "ticker": "PROV",
+   "exchange": "NASDAQ GS",
+   "security": "common",
+   "amount_per_share": 0.14,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-02",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-03 $0.14",
+   "source_url": ""
+  },
+  {
+   "company": "Regeneron Pharmaceuticals, Inc.",
+   "ticker": "REGN",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.94,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-02",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-03 $0.94",
+   "source_url": ""
+  },
+  {
+   "company": "Wheaton Precious Metals Corp.",
+   "ticker": "WPM",
+   "exchange": "",
+   "security": "common",
+   "amount_per_share": 0.195,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-02",
+   "frequency": "quarterly",
+   "us_listed": false,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-03 $0.195",
    "source_url": ""
   }
  ]
