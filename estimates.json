@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-02 18:17",
+ "updatedAt": "2026-12-02 21:18",
  "note": "Estimated from each company's own confirmed declaration history. Amounts = most recent declared amount. Not declarations.",
- "count": 5016,
+ "count": 5021,
  "items": [
   {
    "company": "BUCKLE, INC",
@@ -11026,21 +11026,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-01 $0.93",
-   "source_url": ""
-  },
-  {
-   "company": "Enbridge Inc.",
-   "ticker": "ENB",
-   "exchange": "TSX",
-   "security": "preferred",
-   "amount_per_share": 0.38825,
-   "currency": "CAD",
-   "record_date": "",
-   "payable_date": "2027-03-02",
-   "frequency": "quarterly",
-   "us_listed": false,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-01 $0.38825",
    "source_url": ""
   },
   {
@@ -30244,6 +30229,21 @@
    "source_url": ""
   },
   {
+   "company": "Bank of Montreal",
+   "ticker": "BMO",
+   "exchange": "TSX",
+   "security": "common",
+   "amount_per_share": 1.77,
+   "currency": "CAD",
+   "record_date": "",
+   "payable_date": "2027-05-28",
+   "frequency": "quarterly",
+   "us_listed": false,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-26 $1.77",
+   "source_url": ""
+  },
+  {
    "company": "CB Financial Services, Inc.",
    "ticker": "CBFV",
    "exchange": "NASDAQGM",
@@ -31609,6 +31609,36 @@
    "source_url": ""
   },
   {
+   "company": "Enbridge Inc.",
+   "ticker": "ENB",
+   "exchange": "TSX",
+   "security": "common",
+   "amount_per_share": 1.0,
+   "currency": "CAD",
+   "record_date": "",
+   "payable_date": "2027-05-31",
+   "frequency": "quarterly",
+   "us_listed": false,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-01 $1.0",
+   "source_url": ""
+  },
+  {
+   "company": "Enbridge Inc.",
+   "ticker": "ENB",
+   "exchange": "TSX",
+   "security": "preferred",
+   "amount_per_share": 0.38825,
+   "currency": "CAD",
+   "record_date": "",
+   "payable_date": "2027-05-31",
+   "frequency": "quarterly",
+   "us_listed": false,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-01 $0.38825",
+   "source_url": ""
+  },
+  {
    "company": "First Business Financial Services, Inc.",
    "ticker": "FBIZ",
    "exchange": "Nasdaq",
@@ -32056,21 +32086,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-01 $34.375",
-   "source_url": ""
-  },
-  {
-   "company": "Enbridge Inc.",
-   "ticker": "ENB",
-   "exchange": "TSX",
-   "security": "preferred",
-   "amount_per_share": 0.38825,
-   "currency": "CAD",
-   "record_date": "",
-   "payable_date": "2027-06-01",
-   "frequency": "quarterly",
-   "us_listed": false,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-01 $0.38825",
    "source_url": ""
   },
   {
@@ -51499,6 +51514,21 @@
    "source_url": ""
   },
   {
+   "company": "Bank of Montreal",
+   "ticker": "BMO",
+   "exchange": "TSX",
+   "security": "common",
+   "amount_per_share": 1.77,
+   "currency": "CAD",
+   "record_date": "",
+   "payable_date": "2027-08-27",
+   "frequency": "quarterly",
+   "us_listed": false,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-26 $1.77",
+   "source_url": ""
+  },
+  {
    "company": "Infrastructure Capital Advisors",
    "ticker": "BNDS",
    "exchange": "NYSE Arca",
@@ -52789,6 +52819,36 @@
    "source_url": ""
   },
   {
+   "company": "Enbridge Inc.",
+   "ticker": "ENB",
+   "exchange": "TSX",
+   "security": "common",
+   "amount_per_share": 1.0,
+   "currency": "CAD",
+   "record_date": "",
+   "payable_date": "2027-08-30",
+   "frequency": "quarterly",
+   "us_listed": false,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-01 $1.0",
+   "source_url": ""
+  },
+  {
+   "company": "Enbridge Inc.",
+   "ticker": "ENB",
+   "exchange": "TSX",
+   "security": "preferred",
+   "amount_per_share": 0.38825,
+   "currency": "CAD",
+   "record_date": "",
+   "payable_date": "2027-08-30",
+   "frequency": "quarterly",
+   "us_listed": false,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-01 $0.38825",
+   "source_url": ""
+  },
+  {
    "company": "First Business Financial Services, Inc.",
    "ticker": "FBIZ",
    "exchange": "Nasdaq",
@@ -53206,21 +53266,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-01 $0.93",
-   "source_url": ""
-  },
-  {
-   "company": "Enbridge Inc.",
-   "ticker": "ENB",
-   "exchange": "TSX",
-   "security": "preferred",
-   "amount_per_share": 0.38825,
-   "currency": "CAD",
-   "record_date": "",
-   "payable_date": "2027-08-31",
-   "frequency": "quarterly",
-   "us_listed": false,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-01 $0.38825",
    "source_url": ""
   },
   {
@@ -72934,6 +72979,21 @@
    "source_url": ""
   },
   {
+   "company": "Bank of Montreal",
+   "ticker": "BMO",
+   "exchange": "TSX",
+   "security": "common",
+   "amount_per_share": 1.77,
+   "currency": "CAD",
+   "record_date": "",
+   "payable_date": "2027-11-26",
+   "frequency": "quarterly",
+   "us_listed": false,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-26 $1.77",
+   "source_url": ""
+  },
+  {
    "company": "CB Financial Services, Inc.",
    "ticker": "CBFV",
    "exchange": "NASDAQGM",
@@ -73894,6 +73954,36 @@
    "source_url": ""
   },
   {
+   "company": "Enbridge Inc.",
+   "ticker": "ENB",
+   "exchange": "TSX",
+   "security": "common",
+   "amount_per_share": 1.0,
+   "currency": "CAD",
+   "record_date": "",
+   "payable_date": "2027-11-29",
+   "frequency": "quarterly",
+   "us_listed": false,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-01 $1.0",
+   "source_url": ""
+  },
+  {
+   "company": "Enbridge Inc.",
+   "ticker": "ENB",
+   "exchange": "TSX",
+   "security": "preferred",
+   "amount_per_share": 0.38825,
+   "currency": "CAD",
+   "record_date": "",
+   "payable_date": "2027-11-29",
+   "frequency": "quarterly",
+   "us_listed": false,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-01 $0.38825",
+   "source_url": ""
+  },
+  {
    "company": "First Business Financial Services, Inc.",
    "ticker": "FBIZ",
    "exchange": "Nasdaq",
@@ -74341,21 +74431,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-04 $0.05234",
-   "source_url": ""
-  },
-  {
-   "company": "Enbridge Inc.",
-   "ticker": "ENB",
-   "exchange": "TSX",
-   "security": "preferred",
-   "amount_per_share": 0.38825,
-   "currency": "CAD",
-   "record_date": "",
-   "payable_date": "2027-11-30",
-   "frequency": "quarterly",
-   "us_listed": false,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-01 $0.38825",
    "source_url": ""
   },
   {
