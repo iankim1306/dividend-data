@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-03 03:17",
+ "updatedAt": "2026-12-03 06:17",
  "note": "Estimated from each company's own confirmed declaration history. Amounts = most recent declared amount. Not declarations.",
- "count": 5045,
+ "count": 5046,
  "items": [
   {
    "company": "BUCKLE, INC",
@@ -2341,21 +2341,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-14 $0.118138",
-   "source_url": ""
-  },
-  {
-   "company": "DIAMONDROCK HOSPITALITY COMPANY",
-   "ticker": "DRH",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.11,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-13",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-14 $0.11",
    "source_url": ""
   },
   {
@@ -6751,21 +6736,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-13 $0.47",
-   "source_url": ""
-  },
-  {
-   "company": "General Dynamics",
-   "ticker": "GD",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 1.59,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-02-12",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-13 $1.59",
    "source_url": ""
   },
   {
@@ -19339,6 +19309,21 @@
    "source_url": ""
   },
   {
+   "company": "ChoiceOne Financial Services, Inc.",
+   "ticker": "COFS",
+   "exchange": "NASDAQ",
+   "security": "common",
+   "amount_per_share": 0.3,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-01",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.3",
+   "source_url": ""
+  },
+  {
    "company": "CRANE COMPANY",
    "ticker": "CR",
    "exchange": "NYSE",
@@ -22009,21 +21994,6 @@
    "source_url": ""
   },
   {
-   "company": "DIAMONDROCK HOSPITALITY COMPANY",
-   "ticker": "DRH",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.11,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-14",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-14 $0.11",
-   "source_url": ""
-  },
-  {
    "company": "EPR Properties",
    "ticker": "EPR",
    "exchange": "NYSE",
@@ -22456,6 +22426,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-15 $0.2",
+   "source_url": ""
+  },
+  {
+   "company": "DiamondRock Hospitality Company",
+   "ticker": "DRH",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.16,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-14 $0.16",
    "source_url": ""
   },
   {
@@ -26824,6 +26809,21 @@
    "source_url": ""
   },
   {
+   "company": "General Dynamics",
+   "ticker": "GD",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 1.59,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-05-07",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-05 $1.59",
+   "source_url": ""
+  },
+  {
    "company": "nVent Electric plc",
    "ticker": "NVT",
    "exchange": "NYSE",
@@ -27631,21 +27631,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-13 $0.47",
-   "source_url": ""
-  },
-  {
-   "company": "General Dynamics",
-   "ticker": "GD",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 1.59,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-05-14",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-13 $1.59",
    "source_url": ""
   },
   {
@@ -40609,6 +40594,21 @@
    "source_url": ""
   },
   {
+   "company": "ChoiceOne Financial Services, Inc.",
+   "ticker": "COFS",
+   "exchange": "NASDAQ",
+   "security": "common",
+   "amount_per_share": 0.3,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-01",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.3",
+   "source_url": ""
+  },
+  {
    "company": "CRANE COMPANY",
    "ticker": "CR",
    "exchange": "NYSE",
@@ -43369,21 +43369,6 @@
    "source_url": ""
   },
   {
-   "company": "DIAMONDROCK HOSPITALITY COMPANY",
-   "ticker": "DRH",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.11,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-14",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-14 $0.11",
-   "source_url": ""
-  },
-  {
    "company": "Essential Properties Realty Trust, Inc.",
    "ticker": "EPRT",
    "exchange": "NYSE",
@@ -43771,6 +43756,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-15 $0.2",
+   "source_url": ""
+  },
+  {
+   "company": "DiamondRock Hospitality Company",
+   "ticker": "DRH",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.16,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-14 $0.16",
    "source_url": ""
   },
   {
@@ -48094,6 +48094,21 @@
    "source_url": ""
   },
   {
+   "company": "General Dynamics",
+   "ticker": "GD",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 1.59,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-08-06",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-05 $1.59",
+   "source_url": ""
+  },
+  {
    "company": "MSC Income Fund, Inc.",
    "ticker": "MSIF",
    "exchange": "NYSE",
@@ -48976,21 +48991,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-13 $0.47",
-   "source_url": ""
-  },
-  {
-   "company": "General Dynamics",
-   "ticker": "GD",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 1.59,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-08-13",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-13 $1.59",
    "source_url": ""
   },
   {
@@ -61714,6 +61714,21 @@
    "source_url": ""
   },
   {
+   "company": "ChoiceOne Financial Services, Inc.",
+   "ticker": "COFS",
+   "exchange": "NASDAQ",
+   "security": "common",
+   "amount_per_share": 0.3,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-30",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.3",
+   "source_url": ""
+  },
+  {
    "company": "CRANE COMPANY",
    "ticker": "CR",
    "exchange": "NYSE",
@@ -64519,21 +64534,6 @@
    "source_url": ""
   },
   {
-   "company": "DIAMONDROCK HOSPITALITY COMPANY",
-   "ticker": "DRH",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.11,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-13",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-14 $0.11",
-   "source_url": ""
-  },
-  {
    "company": "Essential Properties Realty Trust, Inc.",
    "ticker": "EPRT",
    "exchange": "NYSE",
@@ -64891,6 +64891,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-15 $0.2",
+   "source_url": ""
+  },
+  {
+   "company": "DiamondRock Hospitality Company",
+   "ticker": "DRH",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.16,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-14",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-14 $0.16",
    "source_url": ""
   },
   {
@@ -69214,6 +69229,21 @@
    "source_url": ""
   },
   {
+   "company": "General Dynamics",
+   "ticker": "GD",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 1.59,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-11-05",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-05 $1.59",
+   "source_url": ""
+  },
+  {
    "company": "Hyperscale Data, Inc.",
    "ticker": "GPUS",
    "exchange": "NYSE American",
@@ -70141,21 +70171,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-13 $0.47",
-   "source_url": ""
-  },
-  {
-   "company": "General Dynamics",
-   "ticker": "GD",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 1.59,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-11-12",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-13 $1.59",
    "source_url": ""
   },
   {
