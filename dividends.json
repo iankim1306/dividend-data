@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02 06:18",
+ "updatedAt": "2026-12-02 09:34",
  "source": "company press releases via GNW/PRN newswires",
  "items": [
   {
@@ -74031,6 +74031,21 @@
    "collected_at": "2026-11-06 09:43"
   },
   {
+   "company": "First Keystone Corporation",
+   "exchange": "OTC",
+   "ticker": "FKYS",
+   "security": "common",
+   "amount_per_share": 0.28,
+   "currency": "USD",
+   "record_date": "2026-12-10",
+   "payable_date": "2026-12-30",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/737875/000073787526000043/fkys-ex99d1.htm",
+   "collected_at": "2026-12-02 09:24"
+  },
+  {
    "company": "Golub Capital BDC, Inc.",
    "exchange": "Nasdaq",
    "ticker": "GBDC",
@@ -74119,6 +74134,21 @@
    "wire": "EDGAR",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1466026/000110465926121563/tm2628671d1_ex99-1.htm",
    "collected_at": "2026-11-04 09:17"
+  },
+  {
+   "company": "Stewart Information Services Corporation",
+   "exchange": "NYSE",
+   "ticker": "STC",
+   "security": "common",
+   "amount_per_share": 0.55,
+   "currency": "USD",
+   "record_date": "2026-12-15",
+   "payable_date": "2026-12-30",
+   "frequency": null,
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/stewart-information-services-corporation-declares-fourth-quarter-dividend-302954438.html",
+   "collected_at": "2026-12-02 09:17"
   },
   {
    "company": "TRIUMPH FINANCIAL, INC.",
@@ -74689,6 +74719,21 @@
    "wire": "PRN",
    "source_url": "https://www.prnewswire.com/news-releases/john-hancock-closed-end-funds-declare-quarterly-distributions-302954531.html",
    "collected_at": "2026-12-02 06:17"
+  },
+  {
+   "company": "Highland Opportunities and Income Fund",
+   "exchange": "NYSE",
+   "ticker": "HFRO",
+   "security": "common",
+   "amount_per_share": 0.0385,
+   "currency": "USD",
+   "record_date": "2026-12-24",
+   "payable_date": "2026-12-31",
+   "frequency": "monthly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/highland-opportunities-and-income-fund-announces-the-regular-monthly-distribution-302954544.html",
+   "collected_at": "2026-12-02 09:17"
   },
   {
    "company": "Highland Global Allocation Fund",
@@ -78861,6 +78906,21 @@
    "collected_at": "2026-11-11 12:17"
   },
   {
+   "company": "NetApp, Inc.",
+   "exchange": "Nasdaq",
+   "ticker": "NTAP",
+   "security": "common",
+   "amount_per_share": 0.52,
+   "currency": "USD",
+   "record_date": "2027-01-08",
+   "payable_date": "2027-01-27",
+   "frequency": null,
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483827/ntap-20261030.htm",
+   "collected_at": "2026-12-02 09:29"
+  },
+  {
    "company": "Simpson Manufacturing Co., Inc.",
    "exchange": "NYSE",
    "ticker": "SSD",
@@ -79641,5 +79701,5 @@
    "collected_at": "2026-11-06 09:37"
   }
  ],
- "count": 5330
+ "count": 5334
 }

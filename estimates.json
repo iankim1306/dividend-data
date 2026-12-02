@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-02 06:18",
+ "updatedAt": "2026-12-02 09:34",
  "note": "Estimated from each company's own confirmed declaration history. Amounts = most recent declared amount. Not declarations.",
- "count": 5020,
+ "count": 5016,
  "items": [
   {
    "company": "BUCKLE, INC",
@@ -679,21 +679,6 @@
    "source_url": ""
   },
   {
-   "company": "First Keystone Corporation",
-   "ticker": "FKYS",
-   "exchange": "OTCID",
-   "security": "common",
-   "amount_per_share": 0.28,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2026-12-29",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-06-30 $0.28",
-   "source_url": ""
-  },
-  {
    "company": "Honeywell International Inc.",
    "ticker": "HON",
    "exchange": "Nasdaq",
@@ -1144,21 +1129,6 @@
    "source_url": ""
   },
   {
-   "company": "Highland Opportunities and Income Fund",
-   "ticker": "HFRO",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.0385,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2026-12-30",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.0385",
-   "source_url": ""
-  },
-  {
    "company": "Hooker Furnishings Corporation",
    "ticker": "HOFT",
    "exchange": "Nasdaq-GS",
@@ -1501,21 +1471,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-30 $0.255",
-   "source_url": ""
-  },
-  {
-   "company": "Stewart Information Services Corporation",
-   "ticker": "STC",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.55,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2026-12-30",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-09-30 $0.55",
    "source_url": ""
   },
   {
@@ -4354,21 +4309,6 @@
    "source_url": ""
   },
   {
-   "company": "NetApp, Inc.",
-   "ticker": "NTAP",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.52,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-27",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-28 $0.52",
-   "source_url": ""
-  },
-  {
    "company": "TOMPKINS FINANCIAL CORPORATION",
    "ticker": "TMP",
    "exchange": "NYSE",
@@ -4741,21 +4681,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-30 $0.15117",
-   "source_url": ""
-  },
-  {
-   "company": "Highland Opportunities and Income Fund",
-   "ticker": "HFRO",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.0385,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-29",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.0385",
    "source_url": ""
   },
   {
@@ -5191,6 +5116,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $0.08",
+   "source_url": ""
+  },
+  {
+   "company": "Highland Opportunities and Income Fund",
+   "ticker": "HFRO",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.0385,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-01-30",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.0385",
    "source_url": ""
   },
   {
@@ -9799,21 +9739,6 @@
    "source_url": ""
   },
   {
-   "company": "Highland Opportunities and Income Fund",
-   "ticker": "HFRO",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.0385,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-02-28",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.0385",
-   "source_url": ""
-  },
-  {
    "company": "Infrastructure Capital Advisors",
    "ticker": "ICAP",
    "exchange": "NYSE Arca",
@@ -10276,6 +10201,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $0.08",
+   "source_url": ""
+  },
+  {
+   "company": "Highland Opportunities and Income Fund",
+   "ticker": "HFRO",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.0385,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-01",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.0385",
    "source_url": ""
   },
   {
@@ -17524,21 +17464,6 @@
    "source_url": ""
   },
   {
-   "company": "First Keystone Corporation",
-   "ticker": "FKYS",
-   "exchange": "OTCID",
-   "security": "common",
-   "amount_per_share": 0.28,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-03-30",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-06-30 $0.28",
-   "source_url": ""
-  },
-  {
    "company": "Cohen & Steers Closed-End Opportunity Fund, Inc.",
    "ticker": "FOF",
    "exchange": "NYSE",
@@ -17611,21 +17536,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-29 $0.78",
-   "source_url": ""
-  },
-  {
-   "company": "Highland Opportunities and Income Fund",
-   "ticker": "HFRO",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.0385,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-03-30",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.0385",
    "source_url": ""
   },
   {
@@ -18274,6 +18184,21 @@
    "source_url": ""
   },
   {
+   "company": "First Keystone Corporation",
+   "ticker": "FKYS",
+   "exchange": "OTC",
+   "security": "common",
+   "amount_per_share": 0.28,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-31",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-30 $0.28",
+   "source_url": ""
+  },
+  {
    "company": "Flagstar Bank",
    "ticker": "FLG",
    "exchange": "NYSE",
@@ -18436,6 +18361,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-09-30 $0.08",
+   "source_url": ""
+  },
+  {
+   "company": "Highland Opportunities and Income Fund",
+   "ticker": "HFRO",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.0385,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-31",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.0385",
    "source_url": ""
   },
   {
@@ -18885,7 +18825,7 @@
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-09-30 $0.55",
+   "basis": "last confirmed 2026-12-30 $0.55",
    "source_url": ""
   },
   {
@@ -24900,7 +24840,7 @@
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-10-28 $0.52",
+   "basis": "last confirmed 2027-01-27 $0.52",
    "source_url": ""
   },
   {
@@ -25096,21 +25036,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-30 $0.15117",
-   "source_url": ""
-  },
-  {
-   "company": "Highland Opportunities and Income Fund",
-   "ticker": "HFRO",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.0385,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-29",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.0385",
    "source_url": ""
   },
   {
@@ -25651,6 +25576,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $0.08",
+   "source_url": ""
+  },
+  {
+   "company": "Highland Opportunities and Income Fund",
+   "ticker": "HFRO",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.0385,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-30",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.0385",
    "source_url": ""
   },
   {
@@ -30784,21 +30724,6 @@
    "source_url": ""
   },
   {
-   "company": "Highland Opportunities and Income Fund",
-   "ticker": "HFRO",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.0385,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-05-29",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.0385",
-   "source_url": ""
-  },
-  {
    "company": "Infrastructure Capital Advisors",
    "ticker": "ICAP",
    "exchange": "NYSE Arca",
@@ -31141,6 +31066,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $0.08",
+   "source_url": ""
+  },
+  {
+   "company": "Highland Opportunities and Income Fund",
+   "ticker": "HFRO",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.0385,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-05-30",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.0385",
    "source_url": ""
   },
   {
@@ -38569,21 +38509,6 @@
    "source_url": ""
   },
   {
-   "company": "Highland Opportunities and Income Fund",
-   "ticker": "HFRO",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.0385,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-06-28",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.0385",
-   "source_url": ""
-  },
-  {
    "company": "Infrastructure Capital Advisors",
    "ticker": "ICAP",
    "exchange": "NYSE Arca",
@@ -39019,21 +38944,6 @@
    "source_url": ""
   },
   {
-   "company": "First Keystone Corporation",
-   "ticker": "FKYS",
-   "exchange": "OTCID",
-   "security": "common",
-   "amount_per_share": 0.28,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-06-29",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-06-30 $0.28",
-   "source_url": ""
-  },
-  {
    "company": "Federated Hermes Premier Municipal Income Fund",
    "ticker": "FMN",
    "exchange": "NYSE",
@@ -39121,6 +39031,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-29 $0.78",
+   "source_url": ""
+  },
+  {
+   "company": "Highland Opportunities and Income Fund",
+   "ticker": "HFRO",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.0385,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-29",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.0385",
    "source_url": ""
   },
   {
@@ -39934,6 +39859,21 @@
    "source_url": ""
   },
   {
+   "company": "First Keystone Corporation",
+   "ticker": "FKYS",
+   "exchange": "OTC",
+   "security": "common",
+   "amount_per_share": 0.28,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-30",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-30 $0.28",
+   "source_url": ""
+  },
+  {
    "company": "Flagstar Bank",
    "ticker": "FLG",
    "exchange": "NYSE",
@@ -40305,7 +40245,7 @@
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-09-30 $0.55",
+   "basis": "last confirmed 2026-12-30 $0.55",
    "source_url": ""
   },
   {
@@ -46279,21 +46219,6 @@
    "source_url": ""
   },
   {
-   "company": "Highland Opportunities and Income Fund",
-   "ticker": "HFRO",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.0385,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-28",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.0385",
-   "source_url": ""
-  },
-  {
    "company": "Infrastructure Capital Advisors",
    "ticker": "ICAP",
    "exchange": "NYSE Arca",
@@ -46380,7 +46305,7 @@
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-10-28 $0.52",
+   "basis": "last confirmed 2027-01-27 $0.52",
    "source_url": ""
   },
   {
@@ -46666,6 +46591,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $0.08",
+   "source_url": ""
+  },
+  {
+   "company": "Highland Opportunities and Income Fund",
+   "ticker": "HFRO",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.0385,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-29",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.0385",
    "source_url": ""
   },
   {
@@ -51694,21 +51634,6 @@
    "source_url": ""
   },
   {
-   "company": "Highland Opportunities and Income Fund",
-   "ticker": "HFRO",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.0385,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-08-27",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.0385",
-   "source_url": ""
-  },
-  {
    "company": "HealthStream, Inc.",
    "ticker": "HSTM",
    "exchange": "Nasdaq",
@@ -52291,6 +52216,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $0.08",
+   "source_url": ""
+  },
+  {
+   "company": "Highland Opportunities and Income Fund",
+   "ticker": "HFRO",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.0385,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-08-28",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.0385",
    "source_url": ""
   },
   {
@@ -59599,21 +59539,6 @@
    "source_url": ""
   },
   {
-   "company": "Highland Opportunities and Income Fund",
-   "ticker": "HFRO",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.0385,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-09-26",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.0385",
-   "source_url": ""
-  },
-  {
    "company": "Infrastructure Capital Advisors",
    "ticker": "ICAP",
    "exchange": "NYSE Arca",
@@ -60031,6 +59956,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $0.08",
+   "source_url": ""
+  },
+  {
+   "company": "Highland Opportunities and Income Fund",
+   "ticker": "HFRO",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.0385,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-27",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.0385",
    "source_url": ""
   },
   {
@@ -60589,21 +60529,6 @@
    "source_url": ""
   },
   {
-   "company": "First Keystone Corporation",
-   "ticker": "FKYS",
-   "exchange": "OTCID",
-   "security": "common",
-   "amount_per_share": 0.28,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-09-28",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-06-30 $0.28",
-   "source_url": ""
-  },
-  {
    "company": "G-III Apparel Group, Ltd.",
    "ticker": "GIII",
    "exchange": "NASDAQ",
@@ -61024,6 +60949,21 @@
    "source_url": ""
   },
   {
+   "company": "First Keystone Corporation",
+   "ticker": "FKYS",
+   "exchange": "OTC",
+   "security": "common",
+   "amount_per_share": 0.28,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-29",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-30 $0.28",
+   "source_url": ""
+  },
+  {
    "company": "Flagstar Bank",
    "ticker": "FLG",
    "exchange": "NYSE",
@@ -61365,7 +61305,7 @@
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-09-30 $0.55",
+   "basis": "last confirmed 2026-12-30 $0.55",
    "source_url": ""
   },
   {
@@ -67219,21 +67159,6 @@
    "source_url": ""
   },
   {
-   "company": "Highland Opportunities and Income Fund",
-   "ticker": "HFRO",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.0385,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-26",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.0385",
-   "source_url": ""
-  },
-  {
    "company": "Infrastructure Capital Advisors",
    "ticker": "ICAP",
    "exchange": "NYSE Arca",
@@ -67699,6 +67624,21 @@
    "source_url": ""
   },
   {
+   "company": "Highland Opportunities and Income Fund",
+   "ticker": "HFRO",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.0385,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-27",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.0385",
+   "source_url": ""
+  },
+  {
    "company": "Highland Global Allocation Fund",
    "ticker": "HGLB",
    "exchange": "NYSE",
@@ -67875,7 +67815,7 @@
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-10-28 $0.52",
+   "basis": "last confirmed 2027-01-27 $0.52",
    "source_url": ""
   },
   {
@@ -72724,21 +72664,6 @@
    "source_url": ""
   },
   {
-   "company": "Highland Opportunities and Income Fund",
-   "ticker": "HFRO",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.0385,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-11-25",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.0385",
-   "source_url": ""
-  },
-  {
    "company": "Infrastructure Capital Advisors",
    "ticker": "ICAP",
    "exchange": "NYSE Arca",
@@ -73171,6 +73096,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $0.08",
+   "source_url": ""
+  },
+  {
+   "company": "Highland Opportunities and Income Fund",
+   "ticker": "HFRO",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.0385,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-11-26",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.0385",
    "source_url": ""
   },
   {
