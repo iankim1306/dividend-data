@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03 06:17",
+ "updatedAt": "2026-12-03 09:35",
  "source": "company press releases via GNW/PRN newswires",
  "items": [
   {
@@ -55738,6 +55738,21 @@
    "collected_at": "2026-09-23 06:19"
   },
   {
+   "company": "Medtronic plc",
+   "exchange": "NYSE",
+   "ticker": "MDT",
+   "security": "common",
+   "amount_per_share": 0.72,
+   "currency": "USD",
+   "record_date": "2026-10-30",
+   "payable_date": "2026-10-30",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1613103/000162828026076741/mdt-20261030.htm",
+   "collected_at": "2026-12-03 09:25"
+  },
+  {
    "company": "MFA Financial, Inc.",
    "exchange": "NYSE",
    "ticker": "MFA",
@@ -63052,6 +63067,21 @@
    "wire": "PRN",
    "source_url": "https://www.prnewswire.com/news-releases/bank-of-america-declares-preferred-stock-dividends-payable-in-november-and-december-2026-302911604.html",
    "collected_at": "2026-10-17 06:17"
+  },
+  {
+   "company": "Best Buy Co., Inc.",
+   "exchange": "NYSE",
+   "ticker": "BBY",
+   "security": "common",
+   "amount_per_share": 0.96,
+   "currency": "USD",
+   "record_date": "2026-10-31",
+   "payable_date": "2026-11-30",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/764478/000076447826000049/bby-20261031.htm",
+   "collected_at": "2026-12-03 09:24"
   },
   {
    "company": "BUSINESS FIRST BANCSHARES, INC.",
@@ -72907,6 +72937,21 @@
    "collected_at": "2026-10-29 09:34"
   },
   {
+   "company": "Donaldson Company, Inc.",
+   "exchange": "NYSE",
+   "ticker": "DCI",
+   "security": "common",
+   "amount_per_share": 0.32,
+   "currency": "USD",
+   "record_date": "2026-12-09",
+   "payable_date": "2026-12-22",
+   "frequency": null,
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/29644/000002964426000132/dci-20261031.htm",
+   "collected_at": "2026-12-03 09:18"
+  },
+  {
    "company": "VAALCO ENERGY INC",
    "exchange": "NYSE",
    "ticker": "EGY",
@@ -74601,6 +74646,21 @@
    "collected_at": "2026-11-13 09:18"
   },
   {
+   "company": "EQB Inc.",
+   "exchange": "TSX",
+   "ticker": "EQB",
+   "security": "common",
+   "amount_per_share": 0.65,
+   "currency": "CAD",
+   "record_date": "2026-12-15",
+   "payable_date": "2026-12-31",
+   "frequency": null,
+   "us_listed": false,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/eqb-reports-fourth-quarter-and-fiscal-2026-results-with-record-revenues-including-a-full-quarter-contribution-from-pc-financial-and-announces-dividend-increase-302955951.html",
+   "collected_at": "2026-12-03 09:17"
+  },
+  {
    "company": "Entravision Communications Corporation",
    "exchange": "NYSE",
    "ticker": "EVC",
@@ -75319,6 +75379,21 @@
    "wire": "PRN",
    "source_url": "https://www.prnewswire.com/news-releases/pseg-declares-regular-quarterly-dividend-for-the-fourth-quarter-of-2026-302942821.html",
    "collected_at": "2026-11-18 09:17"
+  },
+  {
+   "company": "Prologis, Inc.",
+   "exchange": "NYSE",
+   "ticker": "PLD",
+   "security": "common",
+   "amount_per_share": 1.07,
+   "currency": "USD",
+   "record_date": "2026-12-16",
+   "payable_date": "2026-12-31",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/prologis-declares-quarterly-dividend-302956007.html",
+   "collected_at": "2026-12-03 09:17"
   },
   {
    "company": "Permian Resources Corporation",
@@ -76446,6 +76521,21 @@
    "collected_at": "2026-10-23 06:17"
   },
   {
+   "company": "Macy's, Inc.",
+   "exchange": "NYSE",
+   "ticker": "M",
+   "security": "common",
+   "amount_per_share": 0.1915,
+   "currency": "USD",
+   "record_date": "2026-12-15",
+   "payable_date": "2027-01-04",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/794367/000162828026076721/m-20261031.htm",
+   "collected_at": "2026-12-03 09:25"
+  },
+  {
    "company": "Merchants Bancorp",
    "exchange": "Nasdaq",
    "ticker": "MBIN",
@@ -76969,6 +77059,21 @@
    "wire": "EDGAR",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1020569/000102056926000081/q32026earningspressrelea.htm",
    "collected_at": "2026-11-06 09:20"
+  },
+  {
+   "company": "J.Jill, Inc.",
+   "exchange": "NYSE",
+   "ticker": "JILL",
+   "security": "common",
+   "amount_per_share": 0.09,
+   "currency": "USD",
+   "record_date": "2026-12-23",
+   "payable_date": "2027-01-06",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1687932/000119312526485217/jill-ex99_1.htm",
+   "collected_at": "2026-12-03 09:17"
   },
   {
    "company": "Lam Research Corporation",
@@ -79161,6 +79266,21 @@
    "collected_at": "2026-10-16 03:17"
   },
   {
+   "company": "First United Corporation",
+   "exchange": "NASDAQ",
+   "ticker": "FUNC",
+   "security": "common",
+   "amount_per_share": 0.28,
+   "currency": "USD",
+   "record_date": "2027-01-15",
+   "payable_date": "2027-02-01",
+   "frequency": null,
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/first-united-corporation-announces-first-quarter-2027-dividend-302955972.html",
+   "collected_at": "2026-12-03 09:17"
+  },
+  {
    "company": "Globe Life Inc.",
    "exchange": "NYSE",
    "ticker": "GL",
@@ -79311,6 +79431,21 @@
    "collected_at": "2026-11-05 21:17"
   },
   {
+   "company": "Cracker Barrel Old Country Store, Inc.",
+   "exchange": "Nasdaq",
+   "ticker": "CBRL",
+   "security": "common",
+   "amount_per_share": 0.25,
+   "currency": "USD",
+   "record_date": "2027-01-15",
+   "payable_date": "2027-02-10",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1067294/000110465926133636/cbrl-20261030x10q.htm",
+   "collected_at": "2026-12-03 09:31"
+  },
+  {
    "company": "The Clorox Company",
    "exchange": "NYSE",
    "ticker": "CLX",
@@ -79429,6 +79564,21 @@
    "wire": "PRN",
    "source_url": "https://www.prnewswire.com/news-releases/huntington-bancshares-incorporated-declares-quarterly-cash-dividends-on-its-common-and-preferred-stocks-302917407.html",
    "collected_at": "2026-10-23 06:17"
+  },
+  {
+   "company": "Signet Jewelers Limited",
+   "exchange": "NYSE",
+   "ticker": "SIG",
+   "security": "common",
+   "amount_per_share": 0.35,
+   "currency": "USD",
+   "record_date": "2027-01-22",
+   "payable_date": "2027-02-19",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/832988/000083298826000290/fy27ex99112x02x26pressrele.htm",
+   "collected_at": "2026-12-03 09:17"
   },
   {
    "company": "Old National Bancorp",
@@ -79926,6 +80076,21 @@
    "collected_at": "2026-11-05 21:17"
   },
   {
+   "company": "Microsoft Corp.",
+   "exchange": "Nasdaq",
+   "ticker": "MSFT",
+   "security": "common",
+   "amount_per_share": 0.98,
+   "currency": "USD",
+   "record_date": "2027-02-18",
+   "payable_date": "2027-03-11",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/microsoft-announces-quarterly-dividend-302956002.html",
+   "collected_at": "2026-12-03 09:17"
+  },
+  {
    "company": "Boardwalk REIT",
    "exchange": "TSX",
    "ticker": "BEI.UN",
@@ -80121,5 +80286,5 @@
    "collected_at": "2026-11-06 09:37"
   }
  ],
- "count": 5362
+ "count": 5373
 }

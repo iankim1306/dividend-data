@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-03 06:17",
+ "updatedAt": "2026-12-03 09:35",
  "note": "Estimated from each company's own confirmed declaration history. Amounts = most recent declared amount. Not declarations.",
- "count": 5046,
+ "count": 5050,
  "items": [
   {
    "company": "BUCKLE, INC",
@@ -1699,21 +1699,6 @@
    "source_url": ""
   },
   {
-   "company": "Macy's, Inc.",
-   "ticker": "M",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.1915,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2026-12-31",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-01 $0.1915",
-   "source_url": ""
-  },
-  {
    "company": "Merck & Co., Inc.",
    "ticker": "MRK",
    "exchange": "NYSE",
@@ -2071,21 +2056,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-07 $0.2154",
-   "source_url": ""
-  },
-  {
-   "company": "J.Jill, Inc.",
-   "ticker": "JILL",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.09,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-06",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-07 $0.09",
    "source_url": ""
   },
   {
@@ -3331,21 +3301,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-16 $0.29",
-   "source_url": ""
-  },
-  {
-   "company": "Medtronic plc",
-   "ticker": "MDT",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.72,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-15",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-16 $0.72",
    "source_url": ""
   },
   {
@@ -4684,6 +4639,21 @@
    "source_url": ""
   },
   {
+   "company": "Medtronic plc",
+   "ticker": "MDT",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.72,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-01-29",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-10-30 $0.72",
+   "source_url": ""
+  },
+  {
    "company": "MFA Financial, Inc.",
    "ticker": "MFA",
    "exchange": "NYSE",
@@ -5554,21 +5524,6 @@
    "source_url": ""
   },
   {
-   "company": "Best Buy Co., Inc.",
-   "ticker": "BBY",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 1.92,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-31",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-05-03 $1.92",
-   "source_url": ""
-  },
-  {
    "company": "Bio Green Med Solution, Inc.",
    "ticker": "BGMS",
    "exchange": "The Nasdaq Capital Market",
@@ -6426,21 +6381,6 @@
   {
    "company": "Bank of Marin Bancorp",
    "ticker": "BMRC",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.25,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-02-11",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-12 $0.25",
-   "source_url": ""
-  },
-  {
-   "company": "Cracker Barrel Old Country Store, Inc.",
-   "ticker": "CBRL",
    "exchange": "Nasdaq",
    "security": "common",
    "amount_per_share": 0.25,
@@ -8269,21 +8209,6 @@
    "source_url": ""
   },
   {
-   "company": "Signet Jewelers Limited",
-   "ticker": "SIG",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.35,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-02-19",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-20 $0.35",
-   "source_url": ""
-  },
-  {
    "company": "Standex International Corporation",
    "ticker": "SXI",
    "exchange": "NYSE",
@@ -9991,6 +9916,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-30 $0.06",
+   "source_url": ""
+  },
+  {
+   "company": "Best Buy Co., Inc.",
+   "ticker": "BBY",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.96,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-01",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-11-30 $0.96",
    "source_url": ""
   },
   {
@@ -12991,21 +12931,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-10 $1.1",
-   "source_url": ""
-  },
-  {
-   "company": "Microsoft Corp.",
-   "ticker": "MSFT",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.98,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-03-11",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-10 $0.98",
    "source_url": ""
   },
   {
@@ -16609,6 +16534,21 @@
    "source_url": ""
   },
   {
+   "company": "Donaldson Company, Inc.",
+   "ticker": "DCI",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.32,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-23",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-22 $0.32",
+   "source_url": ""
+  },
+  {
    "company": "VAALCO ENERGY INC",
    "ticker": "EGY",
    "exchange": "NYSE",
@@ -19684,21 +19624,6 @@
    "source_url": ""
   },
   {
-   "company": "Macy's, Inc.",
-   "ticker": "M",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.1915,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-01",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-01 $0.1915",
-   "source_url": ""
-  },
-  {
    "company": "Marriott International, Inc.",
    "ticker": "MAR",
    "exchange": "Nasdaq",
@@ -20011,6 +19936,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-01 $0.1",
+   "source_url": ""
+  },
+  {
+   "company": "Prologis, Inc.",
+   "ticker": "PLD",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 1.07,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-01",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $1.07",
    "source_url": ""
   },
   {
@@ -20809,6 +20749,21 @@
    "source_url": ""
   },
   {
+   "company": "Macy's, Inc.",
+   "ticker": "M",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.1915,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-05",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-04 $0.1915",
+   "source_url": ""
+  },
+  {
    "company": "Merchants Bancorp",
    "ticker": "MBIN",
    "exchange": "Nasdaq",
@@ -21300,7 +21255,7 @@
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-10-07 $0.09",
+   "basis": "last confirmed 2027-01-06 $0.09",
    "source_url": ""
   },
   {
@@ -23356,21 +23311,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-15 $0.87",
-   "source_url": ""
-  },
-  {
-   "company": "Medtronic plc",
-   "ticker": "MDT",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.72,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-16",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-16 $0.72",
    "source_url": ""
   },
   {
@@ -25699,6 +25639,21 @@
    "source_url": ""
   },
   {
+   "company": "Medtronic plc",
+   "ticker": "MDT",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.72,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-30",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-10-30 $0.72",
+   "source_url": ""
+  },
+  {
    "company": "MFA Financial, Inc.",
    "ticker": "MFA",
    "exchange": "NYSE",
@@ -26224,21 +26179,6 @@
    "source_url": ""
   },
   {
-   "company": "Best Buy Co., Inc.",
-   "ticker": "BBY",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 1.92,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-05-02",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-05-03 $1.92",
-   "source_url": ""
-  },
-  {
    "company": "Bio Green Med Solution, Inc.",
    "ticker": "BGMS",
    "exchange": "The Nasdaq Capital Market",
@@ -26446,6 +26386,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-02 $0.15",
+   "source_url": ""
+  },
+  {
+   "company": "First United Corporation",
+   "ticker": "FUNC",
+   "exchange": "NASDAQ",
+   "security": "common",
+   "amount_per_share": 0.28,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-05-03",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-01 $0.28",
    "source_url": ""
   },
   {
@@ -27199,6 +27154,21 @@
    "source_url": ""
   },
   {
+   "company": "Cracker Barrel Old Country Store, Inc.",
+   "ticker": "CBRL",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.25,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-05-12",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-10 $0.25",
+   "source_url": ""
+  },
+  {
    "company": "Riley Exploration Permian, Inc.",
    "ticker": "REPX",
    "exchange": "NYSE American",
@@ -27216,21 +27186,6 @@
   {
    "company": "Bank of Marin Bancorp",
    "ticker": "BMRC",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.25,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-05-13",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-12 $0.25",
-   "source_url": ""
-  },
-  {
-   "company": "Cracker Barrel Old Country Store, Inc.",
-   "ticker": "CBRL",
    "exchange": "Nasdaq",
    "security": "common",
    "amount_per_share": 0.25,
@@ -29235,7 +29190,7 @@
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-20 $0.35",
+   "basis": "last confirmed 2027-02-19 $0.35",
    "source_url": ""
   },
   {
@@ -31561,6 +31516,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-30 $0.06",
+   "source_url": ""
+  },
+  {
+   "company": "Best Buy Co., Inc.",
+   "ticker": "BBY",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.96,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-05-31",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-11-30 $0.96",
    "source_url": ""
   },
   {
@@ -34095,7 +34065,7 @@
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-12-10 $0.98",
+   "basis": "last confirmed 2027-03-11 $0.98",
    "source_url": ""
   },
   {
@@ -37819,6 +37789,21 @@
    "source_url": ""
   },
   {
+   "company": "Donaldson Company, Inc.",
+   "ticker": "DCI",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.32,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-22",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-22 $0.32",
+   "source_url": ""
+  },
+  {
    "company": "VAALCO ENERGY INC",
    "ticker": "EGY",
    "exchange": "NYSE",
@@ -40969,21 +40954,6 @@
    "source_url": ""
   },
   {
-   "company": "Macy's, Inc.",
-   "ticker": "M",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.1915,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-01",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-01 $0.1915",
-   "source_url": ""
-  },
-  {
    "company": "Marriott International, Inc.",
    "ticker": "MAR",
    "exchange": "Nasdaq",
@@ -41266,6 +41236,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-01 $0.1",
+   "source_url": ""
+  },
+  {
+   "company": "Prologis, Inc.",
+   "ticker": "PLD",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 1.07,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-01",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $1.07",
    "source_url": ""
   },
   {
@@ -42079,6 +42064,21 @@
    "source_url": ""
   },
   {
+   "company": "Macy's, Inc.",
+   "ticker": "M",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.1915,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-05",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-04 $0.1915",
+   "source_url": ""
+  },
+  {
    "company": "Merchants Bancorp",
    "ticker": "MBIN",
    "exchange": "Nasdaq",
@@ -42585,7 +42585,7 @@
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-10-07 $0.09",
+   "basis": "last confirmed 2027-01-06 $0.09",
    "source_url": ""
   },
   {
@@ -44671,21 +44671,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-15 $0.87",
-   "source_url": ""
-  },
-  {
-   "company": "Medtronic plc",
-   "ticker": "MDT",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.72,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-16",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-16 $0.72",
    "source_url": ""
   },
   {
@@ -47269,6 +47254,21 @@
    "source_url": ""
   },
   {
+   "company": "Medtronic plc",
+   "ticker": "MDT",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.72,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-30",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-10-30 $0.72",
+   "source_url": ""
+  },
+  {
    "company": "MFA Financial, Inc.",
    "ticker": "MFA",
    "exchange": "NYSE",
@@ -47476,21 +47476,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-31 $0.5",
-   "source_url": ""
-  },
-  {
-   "company": "Best Buy Co., Inc.",
-   "ticker": "BBY",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 1.92,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-08-01",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-05-03 $1.92",
    "source_url": ""
   },
   {
@@ -47761,6 +47746,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-02 $0.15",
+   "source_url": ""
+  },
+  {
+   "company": "First United Corporation",
+   "ticker": "FUNC",
+   "exchange": "NASDAQ",
+   "security": "common",
+   "amount_per_share": 0.28,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-08-02",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-01 $0.28",
    "source_url": ""
   },
   {
@@ -48454,6 +48454,21 @@
    "source_url": ""
   },
   {
+   "company": "Cracker Barrel Old Country Store, Inc.",
+   "ticker": "CBRL",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.25,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-08-11",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-10 $0.25",
+   "source_url": ""
+  },
+  {
    "company": "Cross Timbers Royalty Trust",
    "ticker": "CRT",
    "exchange": "NYSE",
@@ -48561,21 +48576,6 @@
   {
    "company": "Bank of Marin Bancorp",
    "ticker": "BMRC",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.25,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-08-12",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-12 $0.25",
-   "source_url": ""
-  },
-  {
-   "company": "Cracker Barrel Old Country Store, Inc.",
-   "ticker": "CBRL",
    "exchange": "Nasdaq",
    "security": "common",
    "amount_per_share": 0.25,
@@ -50490,7 +50490,7 @@
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-20 $0.35",
+   "basis": "last confirmed 2027-02-19 $0.35",
    "source_url": ""
   },
   {
@@ -52801,6 +52801,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-30 $0.06",
+   "source_url": ""
+  },
+  {
+   "company": "Best Buy Co., Inc.",
+   "ticker": "BBY",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.96,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-08-30",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-11-30 $0.96",
    "source_url": ""
   },
   {
@@ -55335,7 +55350,7 @@
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-12-10 $0.98",
+   "basis": "last confirmed 2027-03-11 $0.98",
    "source_url": ""
   },
   {
@@ -58999,6 +59014,21 @@
    "source_url": ""
   },
   {
+   "company": "Donaldson Company, Inc.",
+   "ticker": "DCI",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.32,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-21",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-22 $0.32",
+   "source_url": ""
+  },
+  {
    "company": "VAALCO ENERGY INC",
    "ticker": "EGY",
    "exchange": "NYSE",
@@ -62104,21 +62134,6 @@
    "source_url": ""
   },
   {
-   "company": "Macy's, Inc.",
-   "ticker": "M",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.1915,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-09-30",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-01 $0.1915",
-   "source_url": ""
-  },
-  {
    "company": "Marriott International, Inc.",
    "ticker": "MAR",
    "exchange": "Nasdaq",
@@ -62401,6 +62416,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-01 $0.1",
+   "source_url": ""
+  },
+  {
+   "company": "Prologis, Inc.",
+   "ticker": "PLD",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 1.07,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-30",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $1.07",
    "source_url": ""
   },
   {
@@ -63184,6 +63214,21 @@
    "source_url": ""
   },
   {
+   "company": "Macy's, Inc.",
+   "ticker": "M",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.1915,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-04",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-04 $0.1915",
+   "source_url": ""
+  },
+  {
    "company": "Merchants Bancorp",
    "ticker": "MBIN",
    "exchange": "Nasdaq",
@@ -63720,7 +63765,7 @@
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-10-07 $0.09",
+   "basis": "last confirmed 2027-01-06 $0.09",
    "source_url": ""
   },
   {
@@ -65791,21 +65836,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-15 $0.87",
-   "source_url": ""
-  },
-  {
-   "company": "Medtronic plc",
-   "ticker": "MDT",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.72,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-15",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-16 $0.72",
    "source_url": ""
   },
   {
@@ -68419,6 +68449,21 @@
    "source_url": ""
   },
   {
+   "company": "Medtronic plc",
+   "ticker": "MDT",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.72,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-29",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-10-30 $0.72",
+   "source_url": ""
+  },
+  {
    "company": "MFA Financial, Inc.",
    "ticker": "MFA",
    "exchange": "NYSE",
@@ -68626,21 +68671,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-31 $0.5",
-   "source_url": ""
-  },
-  {
-   "company": "Best Buy Co., Inc.",
-   "ticker": "BBY",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 1.92,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-31",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-05-03 $1.92",
    "source_url": ""
   },
   {
@@ -68926,6 +68956,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-02 $0.15",
+   "source_url": ""
+  },
+  {
+   "company": "First United Corporation",
+   "ticker": "FUNC",
+   "exchange": "NASDAQ",
+   "security": "common",
+   "amount_per_share": 0.28,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-11-01",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-01 $0.28",
    "source_url": ""
   },
   {
@@ -69679,6 +69724,21 @@
    "source_url": ""
   },
   {
+   "company": "Cracker Barrel Old Country Store, Inc.",
+   "ticker": "CBRL",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.25,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-11-10",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-10 $0.25",
+   "source_url": ""
+  },
+  {
    "company": "EPR Properties",
    "ticker": "EPR",
    "exchange": "NYSE",
@@ -69801,21 +69861,6 @@
   {
    "company": "Bank of Marin Bancorp",
    "ticker": "BMRC",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.25,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-11-11",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-12 $0.25",
-   "source_url": ""
-  },
-  {
-   "company": "Cracker Barrel Old Country Store, Inc.",
-   "ticker": "CBRL",
    "exchange": "Nasdaq",
    "security": "common",
    "amount_per_share": 0.25,
@@ -71640,7 +71685,7 @@
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-20 $0.35",
+   "basis": "last confirmed 2027-02-19 $0.35",
    "source_url": ""
   },
   {
@@ -73966,6 +74011,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-30 $0.06",
+   "source_url": ""
+  },
+  {
+   "company": "Best Buy Co., Inc.",
+   "ticker": "BBY",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.96,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-11-29",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-11-30 $0.96",
    "source_url": ""
   },
   {
