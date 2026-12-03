@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03 09:35",
+ "updatedAt": "2026-12-03 12:17",
  "source": "company press releases via GNW/PRN newswires",
  "items": [
   {
@@ -79191,6 +79191,21 @@
    "collected_at": "2026-12-02 00:17"
   },
   {
+   "company": "OGE Energy Corp.",
+   "exchange": "NYSE",
+   "ticker": "OGE",
+   "security": "common",
+   "amount_per_share": 0.42875,
+   "currency": "USD",
+   "record_date": "2027-01-04",
+   "payable_date": "2027-01-29",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/oge-energy-corp-board-of-directors-declares-quarterly-dividend-302956159.html",
+   "collected_at": "2026-12-03 12:17"
+  },
+  {
    "company": "Regency Centers Corporation",
    "exchange": "Nasdaq",
    "ticker": "REG",
@@ -80286,5 +80301,5 @@
    "collected_at": "2026-11-06 09:37"
   }
  ],
- "count": 5373
+ "count": 5374
 }
