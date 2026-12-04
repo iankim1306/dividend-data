@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-04 09:32",
+ "updatedAt": "2026-12-04 12:17",
  "note": "Estimated from each company's own confirmed declaration history. Amounts = most recent declared amount. Not declarations.",
- "count": 5056,
+ "count": 5055,
  "items": [
   {
    "company": "Blackstone Real Estate Income Trust, Inc.",
@@ -886,21 +886,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-30 $0.3425",
-   "source_url": ""
-  },
-  {
-   "company": "Bluerock Private Real Estate Fund",
-   "ticker": "BPRE",
-   "exchange": "NYSE",
-   "security": "fund",
-   "amount_per_share": 0.1371,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2026-12-30",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.1371",
    "source_url": ""
   },
   {
@@ -4290,7 +4275,7 @@
    "frequency": "monthly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.1371",
+   "basis": "last confirmed 2026-12-30 $0.1371",
    "source_url": ""
   },
   {
@@ -9375,7 +9360,7 @@
    "frequency": "monthly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.1371",
+   "basis": "last confirmed 2026-12-30 $0.1371",
    "source_url": ""
   },
   {
@@ -17145,7 +17130,7 @@
    "frequency": "monthly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.1371",
+   "basis": "last confirmed 2026-12-30 $0.1371",
    "source_url": ""
   },
   {
@@ -24750,7 +24735,7 @@
    "frequency": "monthly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.1371",
+   "basis": "last confirmed 2026-12-30 $0.1371",
    "source_url": ""
   },
   {
@@ -30480,7 +30465,7 @@
    "frequency": "monthly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.1371",
+   "basis": "last confirmed 2026-12-30 $0.1371",
    "source_url": ""
   },
   {
@@ -38310,7 +38295,7 @@
    "frequency": "monthly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.1371",
+   "basis": "last confirmed 2026-12-30 $0.1371",
    "source_url": ""
   },
   {
@@ -46050,7 +46035,7 @@
    "frequency": "monthly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.1371",
+   "basis": "last confirmed 2026-12-30 $0.1371",
    "source_url": ""
   },
   {
@@ -51525,7 +51510,7 @@
    "frequency": "monthly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.1371",
+   "basis": "last confirmed 2026-12-30 $0.1371",
    "source_url": ""
   },
   {
@@ -59550,7 +59535,7 @@
    "frequency": "monthly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.1371",
+   "basis": "last confirmed 2026-12-30 $0.1371",
    "source_url": ""
   },
   {
@@ -67230,7 +67215,7 @@
    "frequency": "monthly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.1371",
+   "basis": "last confirmed 2026-12-30 $0.1371",
    "source_url": ""
   },
   {
@@ -72765,7 +72750,7 @@
    "frequency": "monthly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.1371",
+   "basis": "last confirmed 2026-12-30 $0.1371",
    "source_url": ""
   },
   {
