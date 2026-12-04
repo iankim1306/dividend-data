@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-05 03:17",
+ "updatedAt": "2026-12-05 06:17",
  "note": "Estimated from each company's own confirmed declaration history. Amounts = most recent declared amount. Not declarations.",
- "count": 5057,
+ "count": 5055,
  "items": [
   {
    "company": "Blackstone Real Estate Income Trust, Inc.",
@@ -121,21 +121,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-09-15 $0.24",
-   "source_url": ""
-  },
-  {
-   "company": "AllianceBernstein Global High Income Fund, Inc.",
-   "ticker": "AWF",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.0655,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2026-12-15",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-16 $0.0655",
    "source_url": ""
   },
   {
@@ -2401,21 +2386,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-15 $0.4609375",
-   "source_url": ""
-  },
-  {
-   "company": "AllianceBernstein Global High Income Fund, Inc.",
-   "ticker": "AWF",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.0655,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-14",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-16 $0.0655",
    "source_url": ""
   },
   {
@@ -6724,21 +6694,6 @@
    "source_url": ""
   },
   {
-   "company": "AllianceBernstein Global High Income Fund, Inc.",
-   "ticker": "AWF",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.0655,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-02-13",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-16 $0.0655",
-   "source_url": ""
-  },
-  {
    "company": "EPR Properties",
    "ticker": "EPR",
    "exchange": "NYSE",
@@ -8041,6 +7996,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-22 $0.25",
+   "source_url": ""
+  },
+  {
+   "company": "AllianceBernstein Global High Income Fund, Inc.",
+   "ticker": "AWF",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.0655,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-02-21",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-22 $0.0655",
    "source_url": ""
   },
   {
@@ -13249,21 +13219,6 @@
    "source_url": ""
   },
   {
-   "company": "AllianceBernstein Global High Income Fund, Inc.",
-   "ticker": "AWF",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.0655,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-03-15",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-16 $0.0655",
-   "source_url": ""
-  },
-  {
    "company": "Bank of Hawai‘i Corporation",
    "ticker": "BOH",
    "exchange": "NYSE",
@@ -16276,6 +16231,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-21 $1.2",
+   "source_url": ""
+  },
+  {
+   "company": "AllianceBernstein Global High Income Fund, Inc.",
+   "ticker": "AWF",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.0655,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-23",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-22 $0.0655",
    "source_url": ""
   },
   {
@@ -21709,21 +21679,6 @@
    "source_url": ""
   },
   {
-   "company": "AllianceBernstein Global High Income Fund, Inc.",
-   "ticker": "AWF",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.0655,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-14",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-16 $0.0655",
-   "source_url": ""
-  },
-  {
    "company": "Boardwalk REIT",
    "ticker": "BEI.UN",
    "exchange": "TSX",
@@ -23911,6 +23866,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-22 $0.2",
+   "source_url": ""
+  },
+  {
+   "company": "AllianceBernstein Global High Income Fund, Inc.",
+   "ticker": "AWF",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.0655,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-22",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-22 $0.0655",
    "source_url": ""
   },
   {
@@ -27244,21 +27214,6 @@
    "source_url": ""
   },
   {
-   "company": "AllianceBernstein Global High Income Fund, Inc.",
-   "ticker": "AWF",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.0655,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-05-14",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-16 $0.0655",
-   "source_url": ""
-  },
-  {
    "company": "Banner Corporation",
    "ticker": "BANR",
    "exchange": "NASDAQ GSM",
@@ -29056,6 +29011,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-20 $0.2",
+   "source_url": ""
+  },
+  {
+   "company": "AllianceBernstein Global High Income Fund, Inc.",
+   "ticker": "AWF",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.0655,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-05-22",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-22 $0.0655",
    "source_url": ""
   },
   {
@@ -34474,21 +34444,6 @@
    "source_url": ""
   },
   {
-   "company": "AllianceBernstein Global High Income Fund, Inc.",
-   "ticker": "AWF",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.0655,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-06-13",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-16 $0.0655",
-   "source_url": ""
-  },
-  {
    "company": "Boardwalk REIT",
    "ticker": "BEI.UN",
    "exchange": "TSX",
@@ -37501,6 +37456,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-21 $1.1",
+   "source_url": ""
+  },
+  {
+   "company": "AllianceBernstein Global High Income Fund, Inc.",
+   "ticker": "AWF",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.0655,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-21",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-22 $0.0655",
    "source_url": ""
   },
   {
@@ -43069,21 +43039,6 @@
    "source_url": ""
   },
   {
-   "company": "AllianceBernstein Global High Income Fund, Inc.",
-   "ticker": "AWF",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.0655,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-13",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-16 $0.0655",
-   "source_url": ""
-  },
-  {
    "company": "Boardwalk REIT",
    "ticker": "BEI.UN",
    "exchange": "TSX",
@@ -45211,6 +45166,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-22 $0.25",
+   "source_url": ""
+  },
+  {
+   "company": "AllianceBernstein Global High Income Fund, Inc.",
+   "ticker": "AWF",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.0655,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-21",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-22 $0.0655",
    "source_url": ""
   },
   {
@@ -48469,21 +48439,6 @@
    "source_url": ""
   },
   {
-   "company": "AllianceBernstein Global High Income Fund, Inc.",
-   "ticker": "AWF",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.0655,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-08-12",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-16 $0.0655",
-   "source_url": ""
-  },
-  {
    "company": "Boardwalk REIT",
    "ticker": "BEI.UN",
    "exchange": "TSX",
@@ -50131,6 +50086,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-19 $0.48",
+   "source_url": ""
+  },
+  {
+   "company": "AllianceBernstein Global High Income Fund, Inc.",
+   "ticker": "AWF",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.0655,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-08-20",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-22 $0.0655",
    "source_url": ""
   },
   {
@@ -55819,21 +55789,6 @@
    "source_url": ""
   },
   {
-   "company": "AllianceBernstein Global High Income Fund, Inc.",
-   "ticker": "AWF",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.0655,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-09-11",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-16 $0.0655",
-   "source_url": ""
-  },
-  {
    "company": "Boardwalk REIT",
    "ticker": "BEI.UN",
    "exchange": "TSX",
@@ -58786,6 +58741,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-22 $0.25",
+   "source_url": ""
+  },
+  {
+   "company": "AllianceBernstein Global High Income Fund, Inc.",
+   "ticker": "AWF",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.0655,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-19",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-22 $0.0655",
    "source_url": ""
   },
   {
@@ -64249,21 +64219,6 @@
    "source_url": ""
   },
   {
-   "company": "AllianceBernstein Global High Income Fund, Inc.",
-   "ticker": "AWF",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.0655,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-11",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-16 $0.0655",
-   "source_url": ""
-  },
-  {
    "company": "Boardwalk REIT",
    "ticker": "BEI.UN",
    "exchange": "TSX",
@@ -66361,6 +66316,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-20 $1.79",
+   "source_url": ""
+  },
+  {
+   "company": "AllianceBernstein Global High Income Fund, Inc.",
+   "ticker": "AWF",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.0655,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-19",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-22 $0.0655",
    "source_url": ""
   },
   {
@@ -69694,21 +69664,6 @@
    "source_url": ""
   },
   {
-   "company": "AllianceBernstein Global High Income Fund, Inc.",
-   "ticker": "AWF",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.0655,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-11-10",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-16 $0.0655",
-   "source_url": ""
-  },
-  {
    "company": "Boardwalk REIT",
    "ticker": "BEI.UN",
    "exchange": "TSX",
@@ -71236,6 +71191,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-22 $0.25",
+   "source_url": ""
+  },
+  {
+   "company": "AllianceBernstein Global High Income Fund, Inc.",
+   "ticker": "AWF",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.0655,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-11-18",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-22 $0.0655",
    "source_url": ""
   },
   {
