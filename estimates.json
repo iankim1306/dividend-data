@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-04 21:17",
+ "updatedAt": "2026-12-05 00:17",
  "note": "Estimated from each company's own confirmed declaration history. Amounts = most recent declared amount. Not declarations.",
- "count": 5055,
+ "count": 5058,
  "items": [
   {
    "company": "Blackstone Real Estate Income Trust, Inc.",
@@ -1321,21 +1321,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-30 $0.09",
-   "source_url": ""
-  },
-  {
-   "company": "Sabine Royalty Trust",
-   "ticker": "SBR",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.36039,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2026-12-30",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.36039",
    "source_url": ""
   },
   {
@@ -4144,6 +4129,21 @@
    "source_url": ""
   },
   {
+   "company": "Sabine Royalty Trust",
+   "ticker": "SBR",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.42394,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-01-28",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-29 $0.42394",
+   "source_url": ""
+  },
+  {
    "company": "ACRES Commercial Realty Corp.",
    "ticker": "ACR",
    "exchange": "NYSE",
@@ -4591,21 +4591,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-30 $0.09",
-   "source_url": ""
-  },
-  {
-   "company": "Sabine Royalty Trust",
-   "ticker": "SBR",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.36039,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-29",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.36039",
    "source_url": ""
   },
   {
@@ -9259,6 +9244,21 @@
    "source_url": ""
   },
   {
+   "company": "Sabine Royalty Trust",
+   "ticker": "SBR",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.42394,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-02-27",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-29 $0.42394",
+   "source_url": ""
+  },
+  {
    "company": "abrdn Global Dynamic Dividend Fund",
    "ticker": "AGD",
    "exchange": "NYSE",
@@ -9556,21 +9556,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-30 $0.09",
-   "source_url": ""
-  },
-  {
-   "company": "Sabine Royalty Trust",
-   "ticker": "SBR",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.36039,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-02-28",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.36039",
    "source_url": ""
   },
   {
@@ -16984,6 +16969,21 @@
    "source_url": ""
   },
   {
+   "company": "Sabine Royalty Trust",
+   "ticker": "SBR",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.42394,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-29",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-29 $0.42394",
+   "source_url": ""
+  },
+  {
    "company": "Schwab U.S. Dividend Equity ETF",
    "ticker": "SCHD",
    "exchange": "NYSE ARCA",
@@ -17446,21 +17446,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-30 $0.09",
-   "source_url": ""
-  },
-  {
-   "company": "Sabine Royalty Trust",
-   "ticker": "SBR",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.36039,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-03-30",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.36039",
    "source_url": ""
   },
   {
@@ -22069,6 +22054,21 @@
    "source_url": ""
   },
   {
+   "company": "Academy Sports and Outdoors, Inc.",
+   "ticker": "ASO",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.15,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-14 $0.15",
+   "source_url": ""
+  },
+  {
    "company": "Saul Centers, Inc.",
    "ticker": "BFS",
    "exchange": "NYSE",
@@ -24619,6 +24619,21 @@
    "source_url": ""
   },
   {
+   "company": "Sabine Royalty Trust",
+   "ticker": "SBR",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.42394,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-28",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-29 $0.42394",
+   "source_url": ""
+  },
+  {
    "company": "TOMPKINS FINANCIAL CORPORATION",
    "ticker": "TMP",
    "exchange": "NYSE",
@@ -24976,21 +24991,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-30 $0.09",
-   "source_url": ""
-  },
-  {
-   "company": "Sabine Royalty Trust",
-   "ticker": "SBR",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.36039,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-29",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.36039",
    "source_url": ""
   },
   {
@@ -30289,6 +30289,21 @@
    "source_url": ""
   },
   {
+   "company": "Sabine Royalty Trust",
+   "ticker": "SBR",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.42394,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-05-28",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-29 $0.42394",
+   "source_url": ""
+  },
+  {
    "company": "Starbucks Corporation",
    "ticker": "SBUX",
    "exchange": "Nasdaq",
@@ -30661,21 +30676,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-30 $0.09",
-   "source_url": ""
-  },
-  {
-   "company": "Sabine Royalty Trust",
-   "ticker": "SBR",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.36039,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-05-29",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.36039",
    "source_url": ""
   },
   {
@@ -38164,6 +38164,21 @@
    "source_url": ""
   },
   {
+   "company": "Sabine Royalty Trust",
+   "ticker": "SBR",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.42394,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-27",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-29 $0.42394",
+   "source_url": ""
+  },
+  {
    "company": "abrdn Global Dynamic Dividend Fund",
    "ticker": "AGD",
    "exchange": "NYSE",
@@ -38611,21 +38626,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-30 $0.09",
-   "source_url": ""
-  },
-  {
-   "company": "Sabine Royalty Trust",
-   "ticker": "SBR",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.36039,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-06-28",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.36039",
    "source_url": ""
   },
   {
@@ -43534,6 +43534,21 @@
    "source_url": ""
   },
   {
+   "company": "Academy Sports and Outdoors, Inc.",
+   "ticker": "ASO",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.15,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-14 $0.15",
+   "source_url": ""
+  },
+  {
    "company": "Saul Centers, Inc.",
    "ticker": "BFS",
    "exchange": "NYSE",
@@ -45889,6 +45904,21 @@
    "source_url": ""
   },
   {
+   "company": "Sabine Royalty Trust",
+   "ticker": "SBR",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.42394,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-27",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-29 $0.42394",
+   "source_url": ""
+  },
+  {
    "company": "TWIN DISC, INCORPORATED",
    "ticker": "TWIN",
    "exchange": "Nasdaq",
@@ -46306,21 +46336,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-27 $0.37",
-   "source_url": ""
-  },
-  {
-   "company": "Sabine Royalty Trust",
-   "ticker": "SBR",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.36039,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-28",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.36039",
    "source_url": ""
   },
   {
@@ -51349,6 +51364,21 @@
    "source_url": ""
   },
   {
+   "company": "Sabine Royalty Trust",
+   "ticker": "SBR",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.42394,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-08-26",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-29 $0.42394",
+   "source_url": ""
+  },
+  {
    "company": "abrdn Global Dynamic Dividend Fund",
    "ticker": "AGD",
    "exchange": "NYSE",
@@ -51916,21 +51946,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-27 $0.165",
-   "source_url": ""
-  },
-  {
-   "company": "Sabine Royalty Trust",
-   "ticker": "SBR",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.36039,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-08-27",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.36039",
    "source_url": ""
   },
   {
@@ -59434,6 +59449,21 @@
    "source_url": ""
   },
   {
+   "company": "Sabine Royalty Trust",
+   "ticker": "SBR",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.42394,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-25",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-29 $0.42394",
+   "source_url": ""
+  },
+  {
    "company": "abrdn Global Dynamic Dividend Fund",
    "ticker": "AGD",
    "exchange": "NYSE",
@@ -59746,21 +59776,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-30 $0.09",
-   "source_url": ""
-  },
-  {
-   "company": "Sabine Royalty Trust",
-   "ticker": "SBR",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.36039,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-09-26",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.36039",
    "source_url": ""
   },
   {
@@ -64774,6 +64789,21 @@
    "source_url": ""
   },
   {
+   "company": "Academy Sports and Outdoors, Inc.",
+   "ticker": "ASO",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.15,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-14",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-14 $0.15",
+   "source_url": ""
+  },
+  {
    "company": "AllianceBernstein Global High Income Fund, Inc.",
    "ticker": "AWF",
    "exchange": "NYSE",
@@ -67069,6 +67099,21 @@
    "source_url": ""
   },
   {
+   "company": "Sabine Royalty Trust",
+   "ticker": "SBR",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.42394,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-25",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-29 $0.42394",
+   "source_url": ""
+  },
+  {
    "company": "TriNet",
    "ticker": "TNET",
    "exchange": "NYSE",
@@ -67426,21 +67471,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-30 $0.09",
-   "source_url": ""
-  },
-  {
-   "company": "Sabine Royalty Trust",
-   "ticker": "SBR",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.36039,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-26",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.36039",
    "source_url": ""
   },
   {
@@ -72559,6 +72589,21 @@
    "source_url": ""
   },
   {
+   "company": "Sabine Royalty Trust",
+   "ticker": "SBR",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.42394,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-11-24",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-29 $0.42394",
+   "source_url": ""
+  },
+  {
    "company": "Tetragon Financial Group Limited",
    "ticker": "TFG",
    "exchange": "Euronext Amsterdam",
@@ -72946,21 +72991,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-30 $0.09",
-   "source_url": ""
-  },
-  {
-   "company": "Sabine Royalty Trust",
-   "ticker": "SBR",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.36039,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-11-25",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.36039",
    "source_url": ""
   },
   {
@@ -75826,6 +75856,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-03-09 $0.11",
+   "source_url": ""
+  },
+  {
+   "company": "Hyperscale Data, Inc.",
+   "ticker": "GPUS",
+   "exchange": "NYSE American",
+   "security": "preferred",
+   "amount_per_share": 0.20833,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-05",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-10 $0.20833",
    "source_url": ""
   }
  ]

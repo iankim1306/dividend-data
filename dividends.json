@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04 21:17",
+ "updatedAt": "2026-12-05 00:17",
  "source": "company press releases via GNW/PRN newswires",
  "items": [
   {
@@ -74001,6 +74001,21 @@
    "collected_at": "2026-12-02 06:18"
   },
   {
+   "company": "Sabine Royalty Trust",
+   "exchange": "NYSE",
+   "ticker": "SBR",
+   "security": "common",
+   "amount_per_share": 0.42394,
+   "currency": "USD",
+   "record_date": "2026-12-15",
+   "payable_date": "2026-12-29",
+   "frequency": "monthly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/sabine-royalty-trust-announces-monthly-cash-distribution-for-december-2026-302957444.html",
+   "collected_at": "2026-12-05 00:17"
+  },
+  {
    "company": "T. ROWE PRICE GROUP, INC.",
    "exchange": "NASDAQ-GS",
    "ticker": "TROW",
@@ -77901,6 +77916,21 @@
    "collected_at": "2026-11-17 21:17"
   },
   {
+   "company": "Academy Sports and Outdoors, Inc.",
+   "exchange": "Nasdaq",
+   "ticker": "ASO",
+   "security": "common",
+   "amount_per_share": 0.15,
+   "currency": "USD",
+   "record_date": "2026-12-17",
+   "payable_date": "2027-01-14",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/academy-sports--outdoors-announces-quarterly-cash-dividend-302957359.html",
+   "collected_at": "2026-12-05 00:17"
+  },
+  {
    "company": "BRP Inc.",
    "exchange": "TSX",
    "ticker": "DOO",
@@ -80676,5 +80706,5 @@
    "collected_at": "2026-11-06 09:37"
   }
  ],
- "count": 5399
+ "count": 5401
 }
