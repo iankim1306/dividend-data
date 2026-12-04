@@ -1,7 +1,22 @@
 {
- "updatedAt": "2026-12-04 06:17",
+ "updatedAt": "2026-12-04 09:32",
  "source": "company press releases via GNW/PRN newswires",
  "items": [
+  {
+   "company": "Hormel Foods Corporation",
+   "exchange": "NYSE",
+   "ticker": "HRL",
+   "security": "common",
+   "amount_per_share": 1.13,
+   "currency": "USD",
+   "record_date": null,
+   "payable_date": "2024-10-27",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/48465/000004846526000071/hrl-20261025.htm",
+   "collected_at": "2026-12-04 09:19"
+  },
   {
    "company": "Microsoft Corporation",
    "exchange": "Nasdaq",
@@ -7184,6 +7199,21 @@
    "collected_at": "2026-08-14 09:25"
   },
   {
+   "company": "Salesforce, Inc.",
+   "exchange": "NYSE",
+   "ticker": "CRM",
+   "security": "common",
+   "amount_per_share": 0.416,
+   "currency": "USD",
+   "record_date": "2025-09-17",
+   "payable_date": "2025-10-09",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/crm-20261031.htm",
+   "collected_at": "2026-12-04 09:29"
+  },
+  {
    "company": "Investcorp Credit Management BDC, Inc.",
    "exchange": "Nasdaq",
    "ticker": "ICMB",
@@ -7587,6 +7617,21 @@
    "wire": "EDGAR",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1630472/000163047226000030/trtx-20260930.htm",
    "collected_at": "2026-10-27 09:34"
+  },
+  {
+   "company": "Hormel Foods Corporation",
+   "exchange": "NYSE",
+   "ticker": "HRL",
+   "security": "common",
+   "amount_per_share": 1.16,
+   "currency": "USD",
+   "record_date": null,
+   "payable_date": "2025-10-26",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/48465/000004846526000071/hrl-20261025.htm",
+   "collected_at": "2026-12-04 09:19"
   },
   {
    "company": "LA-Z-BOY INCORPORATED",
@@ -49703,6 +49748,21 @@
    "collected_at": "2026-08-21 00:18"
   },
   {
+   "company": "Salesforce, Inc.",
+   "exchange": "NYSE",
+   "ticker": "CRM",
+   "security": "common",
+   "amount_per_share": 0.44,
+   "currency": "USD",
+   "record_date": "2026-09-17",
+   "payable_date": "2026-10-08",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/crm-20261031.htm",
+   "collected_at": "2026-12-04 09:29"
+  },
+  {
    "company": "Edgewell Personal Care Company",
    "exchange": "NYSE",
    "ticker": "EPC",
@@ -54134,6 +54194,21 @@
    "collected_at": "2026-10-27 09:34"
   },
   {
+   "company": "Hormel Foods Corporation",
+   "exchange": "NYSE",
+   "ticker": "HRL",
+   "security": "common",
+   "amount_per_share": 1.17,
+   "currency": "USD",
+   "record_date": null,
+   "payable_date": "2026-10-25",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/48465/000004846526000071/hrl-20261025.htm",
+   "collected_at": "2026-12-04 09:19"
+  },
+  {
    "company": "LA-Z-BOY INCORPORATED",
    "exchange": "NYSE",
    "ticker": "LZB",
@@ -56516,6 +56591,21 @@
    "wire": "EDGAR",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1555280/000155528026000050/zts-20260930.htm",
    "collected_at": "2026-11-06 09:51"
+  },
+  {
+   "company": "ARGAN INC",
+   "exchange": "NYSE",
+   "ticker": "AGX",
+   "security": "common",
+   "amount_per_share": 0.7,
+   "currency": "USD",
+   "record_date": "2026-10-22",
+   "payable_date": "2026-10-31",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134334/agx-20261031x10q.htm",
+   "collected_at": "2026-12-04 09:20"
   },
   {
    "company": "ALEXANDER’S, INC.",
@@ -61103,6 +61193,21 @@
    "wire": "EDGAR",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1326200/000114036126041978/ef20084815_ex99-1.htm",
    "collected_at": "2026-11-05 09:36"
+  },
+  {
+   "company": "Hormel Foods Corporation",
+   "exchange": "NYSE",
+   "ticker": "HRL",
+   "security": "common",
+   "amount_per_share": 0.295,
+   "currency": "USD",
+   "record_date": null,
+   "payable_date": "2026-11-23",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/48465/000004846526000071/hrl-20261025.htm",
+   "collected_at": "2026-12-04 09:19"
   },
   {
    "company": "INGRAM MICRO HOLDING CORPORATION",
@@ -72982,6 +73087,21 @@
    "collected_at": "2026-11-19 06:17"
   },
   {
+   "company": "Meta Platforms, Inc.",
+   "exchange": "Nasdaq",
+   "ticker": "META",
+   "security": "common",
+   "amount_per_share": 0.525,
+   "currency": "USD",
+   "record_date": "2026-12-14",
+   "payable_date": "2026-12-22",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/meta-announces-quarterly-cash-dividend-302957393.html",
+   "collected_at": "2026-12-04 09:17"
+  },
+  {
    "company": "Magyar Bancorp, Inc.",
    "exchange": "NASDAQ",
    "ticker": "MGYR",
@@ -73085,6 +73205,21 @@
    "wire": "PRN",
    "source_url": "https://www.prnewswire.com/news-releases/harley-davidson-inc-declares-dividend-302953178.html",
    "collected_at": "2026-12-01 09:17"
+  },
+  {
+   "company": "IDT Corporation",
+   "exchange": "NYSE",
+   "ticker": "IDT",
+   "security": "common",
+   "amount_per_share": 0.07,
+   "currency": "USD",
+   "record_date": "2026-12-14",
+   "payable_date": "2026-12-23",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926038838/ex_998326.htm",
+   "collected_at": "2026-12-04 09:17"
   },
   {
    "company": "The Kraft Heinz Company",
@@ -73205,6 +73340,21 @@
    "wire": "EDGAR",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1089063/000108906326000039/dks-20261031xex991earnings.htm",
    "collected_at": "2026-11-25 09:30"
+  },
+  {
+   "company": "DICK’S SPORTING GOODS, INC.",
+   "exchange": "NYSE",
+   "ticker": "DKS",
+   "security": "Class B common",
+   "amount_per_share": 1.25,
+   "currency": "USD",
+   "record_date": "2026-12-11",
+   "payable_date": "2026-12-24",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1089063/000108906326000041/dks-20261031.htm",
+   "collected_at": "2026-12-04 09:29"
   },
   {
    "company": "FS KKR Capital Corp.",
@@ -74179,6 +74329,21 @@
    "wire": "EDGAR",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1466026/000110465926121563/tm2628671d1_ex99-1.htm",
    "collected_at": "2026-11-04 09:17"
+  },
+  {
+   "company": "Quanex Building Products Corporation",
+   "exchange": "NYSE",
+   "ticker": "NX",
+   "security": "common",
+   "amount_per_share": 0.08,
+   "currency": "USD",
+   "record_date": "2026-12-15",
+   "payable_date": "2026-12-30",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1423221/000117184326007892/exh_991.htm",
+   "collected_at": "2026-12-04 09:17"
   },
   {
    "company": "Stewart Information Services Corporation",
@@ -75501,6 +75666,21 @@
    "collected_at": "2026-09-23 06:18"
   },
   {
+   "company": "Redwood Trust, Inc.",
+   "exchange": "NYSE",
+   "ticker": "RWT",
+   "security": "common",
+   "amount_per_share": 0.02,
+   "currency": "USD",
+   "record_date": "2026-12-24",
+   "payable_date": "2026-12-31",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/930236/000110465926134335/tm2631057d1_ex99-1.htm",
+   "collected_at": "2026-12-04 09:27"
+  },
+  {
    "company": "Service Corporation International",
    "exchange": "NYSE",
    "ticker": "SCI",
@@ -76296,6 +76476,21 @@
    "collected_at": "2026-10-30 09:18"
   },
   {
+   "company": "Concrete Pumping Holdings, Inc.",
+   "exchange": "Nasdaq",
+   "ticker": "BBCP",
+   "security": "common",
+   "amount_per_share": 0.13,
+   "currency": "USD",
+   "record_date": "2026-12-18",
+   "payable_date": "2027-01-04",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1703956/000143774926038822/ex_1052698.htm",
+   "collected_at": "2026-12-04 09:17"
+  },
+  {
    "company": "Popular, Inc.",
    "exchange": "Nasdaq",
    "ticker": "BPOP",
@@ -76654,6 +76849,21 @@
    "wire": "PRN",
    "source_url": "https://www.prnewswire.com/news-releases/simmons-first-national-corporation-declares-0-215-per-share-dividend-302943994.html",
    "collected_at": "2026-11-19 09:17"
+  },
+  {
+   "company": "SMITH & WESSON BRANDS, INC.",
+   "exchange": "Nasdaq",
+   "ticker": "SWBI",
+   "security": "common",
+   "amount_per_share": 0.13,
+   "currency": "USD",
+   "record_date": "2026-12-17",
+   "payable_date": "2027-01-04",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1092796/000119312526486946/swbi-20261031.htm",
+   "collected_at": "2026-12-04 09:29"
   },
   {
    "company": "TELUS Corporation",
@@ -77361,6 +77571,21 @@
    "collected_at": "2026-10-28 09:18"
   },
   {
+   "company": "Omnicom",
+   "exchange": "NYSE",
+   "ticker": "OMC",
+   "security": "common",
+   "amount_per_share": 0.8,
+   "currency": "USD",
+   "record_date": "2026-12-18",
+   "payable_date": "2027-01-08",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/omnicom-declares-dividend-302957383.html",
+   "collected_at": "2026-12-04 09:17"
+  },
+  {
    "company": "Republic Bancorp, Inc.",
    "exchange": "NASDAQ",
    "ticker": "RBCAA",
@@ -78006,6 +78231,21 @@
    "collected_at": "2026-10-30 09:41"
   },
   {
+   "company": "Boyd Gaming Corporation",
+   "exchange": "NYSE",
+   "ticker": "BYD",
+   "security": "common",
+   "amount_per_share": 0.2,
+   "currency": "USD",
+   "record_date": "2026-12-15",
+   "payable_date": "2027-01-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/boyd-gaming-announces-quarterly-dividend-302957361.html",
+   "collected_at": "2026-12-04 09:17"
+  },
+  {
    "company": "Cardinal Health",
    "exchange": "NYSE",
    "ticker": "CAH",
@@ -78606,6 +78846,21 @@
    "collected_at": "2026-10-28 09:34"
   },
   {
+   "company": "Redwood Trust, Inc.",
+   "exchange": "NYSE",
+   "ticker": "RWT",
+   "security": "preferred",
+   "amount_per_share": 0.625,
+   "currency": "USD",
+   "record_date": "2027-01-01",
+   "payable_date": "2027-01-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/930236/000110465926134335/tm2631057d1_ex99-1.htm",
+   "collected_at": "2026-12-04 09:27"
+  },
+  {
    "company": "Stellus Capital Investment Corporation",
    "exchange": "NYSE",
    "ticker": "SCM",
@@ -78891,6 +79146,21 @@
    "collected_at": "2026-11-13 06:17"
   },
   {
+   "company": "Dollar General Corporation",
+   "exchange": "NYSE",
+   "ticker": "DG",
+   "security": "common",
+   "amount_per_share": 0.59,
+   "currency": "USD",
+   "record_date": "2027-01-05",
+   "payable_date": "2027-01-19",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/29534/000110465926134075/tm2630604d1_ex99.htm",
+   "collected_at": "2026-12-04 09:17"
+  },
+  {
    "company": "First Industrial Realty Trust, Inc.",
    "exchange": "NYSE",
    "ticker": "FR",
@@ -79056,6 +79326,21 @@
    "collected_at": "2026-10-23 21:17"
   },
   {
+   "company": "Helios Technologies, Inc.",
+   "exchange": "NYSE",
+   "ticker": "HLIO",
+   "security": "common",
+   "amount_per_share": 0.12,
+   "currency": "USD",
+   "record_date": "2027-01-11",
+   "payable_date": "2027-01-25",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1024795/000119312526486210/hlio-ex99_1.htm",
+   "collected_at": "2026-12-04 09:17"
+  },
+  {
    "company": "Versant Media Group, Inc.",
    "exchange": "Nasdaq",
    "ticker": "VSNT",
@@ -79114,6 +79399,21 @@
    "wire": "EDGAR",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483827/ntap-20261030.htm",
    "collected_at": "2026-12-02 09:29"
+  },
+  {
+   "company": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
+   "exchange": "Nasdaq",
+   "ticker": "SAIC",
+   "security": "common",
+   "amount_per_share": 0.37,
+   "currency": "USD",
+   "record_date": "2027-01-13",
+   "payable_date": "2027-01-27",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1571123/000157112326000157/saic-20261030.htm",
+   "collected_at": "2026-12-04 09:23"
   },
   {
    "company": "Simpson Manufacturing Co., Inc.",
@@ -80376,5 +80676,5 @@
    "collected_at": "2026-11-06 09:37"
   }
  ],
- "count": 5379
+ "count": 5399
 }

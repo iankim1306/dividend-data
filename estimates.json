@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-04 06:17",
+ "updatedAt": "2026-12-04 09:32",
  "note": "Estimated from each company's own confirmed declaration history. Amounts = most recent declared amount. Not declarations.",
- "count": 5059,
+ "count": 5056,
  "items": [
   {
    "company": "Blackstone Real Estate Income Trust, Inc.",
@@ -436,21 +436,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-24 $0.0525",
-   "source_url": ""
-  },
-  {
-   "company": "DICK’S SPORTING GOODS, INC.",
-   "ticker": "DKS",
-   "exchange": "NYSE",
-   "security": "Class B common",
-   "amount_per_share": 1.25,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2026-12-25",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-09-25 $1.25",
    "source_url": ""
   },
   {
@@ -1264,21 +1249,6 @@
    "source_url": ""
   },
   {
-   "company": "Quanex Building Products Corporation",
-   "ticker": "NX",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.08,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2026-12-30",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-09-30 $0.08",
-   "source_url": ""
-  },
-  {
    "company": "Infrastructure Capital Advisors",
    "ticker": "QVOL",
    "exchange": "NYSE Arca",
@@ -1366,21 +1336,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-30 $0.09",
-   "source_url": ""
-  },
-  {
-   "company": "Redwood Trust, Inc.",
-   "ticker": "RWT",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.18,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2026-12-30",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-09-30 $0.18",
    "source_url": ""
   },
   {
@@ -1609,21 +1564,6 @@
    "source_url": ""
   },
   {
-   "company": "Salesforce, Inc.",
-   "ticker": "CRM",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.44,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2026-12-31",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-07-02 $0.44",
-   "source_url": ""
-  },
-  {
    "company": "Federated Hermes Premier Municipal Income Fund",
    "ticker": "FMN",
    "exchange": "NYSE",
@@ -1771,21 +1711,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-01 $0.07",
-   "source_url": ""
-  },
-  {
-   "company": "SMITH & WESSON BRANDS, INC.",
-   "ticker": "SWBI",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.13,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2026-12-31",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-01 $0.13",
    "source_url": ""
   },
   {
@@ -2044,6 +1969,21 @@
    "source_url": ""
   },
   {
+   "company": "Salesforce, Inc.",
+   "ticker": "CRM",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.44,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-01-07",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-10-08 $0.44",
+   "source_url": ""
+  },
+  {
    "company": "MEDICAL PROPERTIES TRUST, INC.",
    "ticker": "MPT",
    "exchange": "NYSE",
@@ -2281,21 +2221,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-14 $0.32",
-   "source_url": ""
-  },
-  {
-   "company": "IDT CORPORATION",
-   "ticker": "IDT",
-   "exchange": "New York Stock Exchange",
-   "security": "common",
-   "amount_per_share": 0.07,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-13",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-14 $0.07",
    "source_url": ""
   },
   {
@@ -3004,21 +2929,6 @@
    "source_url": ""
   },
   {
-   "company": "Redwood Trust, Inc.",
-   "ticker": "RWT",
-   "exchange": "NYSE",
-   "security": "preferred",
-   "amount_per_share": 0.625,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-14",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-15 $0.625",
-   "source_url": ""
-  },
-  {
    "company": "Safehold Inc.",
    "ticker": "SAFE",
    "exchange": "NYSE",
@@ -3466,21 +3376,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-07-21 $9.0",
-   "source_url": ""
-  },
-  {
-   "company": "Dollar General Corporation",
-   "ticker": "DG",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.59,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-19",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-20 $0.59",
    "source_url": ""
   },
   {
@@ -4024,21 +3919,6 @@
    "source_url": ""
   },
   {
-   "company": "Helios Technologies, Inc.",
-   "ticker": "HLIO",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.12,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-25",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-26 $0.12",
-   "source_url": ""
-  },
-  {
    "company": "RGA",
    "ticker": "RGA",
    "exchange": "NYSE",
@@ -4174,21 +4054,6 @@
    "source_url": ""
   },
   {
-   "company": "Boyd Group Services Inc.",
-   "ticker": "BYD",
-   "exchange": "TSX",
-   "security": "common",
-   "amount_per_share": 0.156,
-   "currency": "CAD",
-   "record_date": "",
-   "payable_date": "2027-01-27",
-   "frequency": "quarterly",
-   "us_listed": false,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-28 $0.156",
-   "source_url": ""
-  },
-  {
    "company": "ELECTRONIC ARTS INC.",
    "ticker": "EA",
    "exchange": "Nasdaq",
@@ -4321,21 +4186,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-30 $0.12",
-   "source_url": ""
-  },
-  {
-   "company": "Argan, Inc.",
-   "ticker": "AGX",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.7,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-29",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-30 $0.7",
    "source_url": ""
   },
   {
@@ -4876,6 +4726,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-30 $3.3",
+   "source_url": ""
+  },
+  {
+   "company": "ARGAN INC",
+   "ticker": "AGX",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.7,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-01-30",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-10-31 $0.7",
    "source_url": ""
   },
   {
@@ -16519,6 +16384,21 @@
    "source_url": ""
   },
   {
+   "company": "Meta Platforms, Inc.",
+   "ticker": "META",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.525,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-23",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-22 $0.525",
+   "source_url": ""
+  },
+  {
    "company": "UnitedHealth Group",
    "ticker": "UNH",
    "exchange": "NYSE",
@@ -16621,6 +16501,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-23 $0.1875",
+   "source_url": ""
+  },
+  {
+   "company": "IDT Corporation",
+   "ticker": "IDT",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.07,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-24",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-23 $0.07",
    "source_url": ""
   },
   {
@@ -16744,6 +16639,21 @@
    "source_url": ""
   },
   {
+   "company": "DICK’S SPORTING GOODS, INC.",
+   "ticker": "DKS",
+   "exchange": "NYSE",
+   "security": "Class B common",
+   "amount_per_share": 1.25,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-25",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-24 $1.25",
+   "source_url": ""
+  },
+  {
    "company": "FS KKR Capital Corp.",
    "ticker": "FSK",
    "exchange": "NYSE",
@@ -16786,21 +16696,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-24 $0.21",
-   "source_url": ""
-  },
-  {
-   "company": "DICK’S SPORTING GOODS, INC.",
-   "ticker": "DKS",
-   "exchange": "NYSE",
-   "security": "Class B common",
-   "amount_per_share": 1.25,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-03-26",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-09-25 $1.25",
    "source_url": ""
   },
   {
@@ -18510,7 +18405,7 @@
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-09-30 $0.08",
+   "basis": "last confirmed 2026-12-30 $0.08",
    "source_url": ""
   },
   {
@@ -18601,21 +18496,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-09-30 $0.235",
-   "source_url": ""
-  },
-  {
-   "company": "Redwood Trust, Inc.",
-   "ticker": "RWT",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.18,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-03-31",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-09-30 $0.18",
    "source_url": ""
   },
   {
@@ -19216,21 +19096,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $0.25",
-   "source_url": ""
-  },
-  {
-   "company": "Salesforce, Inc.",
-   "ticker": "CRM",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.44,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-01",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-07-02 $0.44",
    "source_url": ""
   },
   {
@@ -19924,6 +19789,21 @@
    "source_url": ""
   },
   {
+   "company": "Redwood Trust, Inc.",
+   "ticker": "RWT",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.02,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-01",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.02",
+   "source_url": ""
+  },
+  {
    "company": "Service Corporation International",
    "ticker": "SCI",
    "exchange": "NYSE",
@@ -20011,21 +19891,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $1.046875",
-   "source_url": ""
-  },
-  {
-   "company": "SMITH & WESSON BRANDS, INC.",
-   "ticker": "SWBI",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.13,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-01",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-01 $0.13",
    "source_url": ""
   },
   {
@@ -20794,6 +20659,21 @@
    "source_url": ""
   },
   {
+   "company": "SMITH & WESSON BRANDS, INC.",
+   "ticker": "SWBI",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.13,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-05",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-04 $0.13",
+   "source_url": ""
+  },
+  {
    "company": "TELUS Corporation",
    "ticker": "T",
    "exchange": "TSX",
@@ -21364,6 +21244,21 @@
    "source_url": ""
   },
   {
+   "company": "Salesforce, Inc.",
+   "ticker": "CRM",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.44,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-08",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-10-08 $0.44",
+   "source_url": ""
+  },
+  {
    "company": "Edgewell Personal Care Company",
    "ticker": "EPC",
    "exchange": "NYSE",
@@ -21931,21 +21826,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-14 $0.32",
-   "source_url": ""
-  },
-  {
-   "company": "IDT CORPORATION",
-   "ticker": "IDT",
-   "exchange": "New York Stock Exchange",
-   "security": "common",
-   "amount_per_share": 0.07,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-14",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-14 $0.07",
    "source_url": ""
   },
   {
@@ -22699,21 +22579,6 @@
    "source_url": ""
   },
   {
-   "company": "Redwood Trust, Inc.",
-   "ticker": "RWT",
-   "exchange": "NYSE",
-   "security": "preferred",
-   "amount_per_share": 0.625,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-15",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-15 $0.625",
-   "source_url": ""
-  },
-  {
    "company": "Safehold Inc.",
    "ticker": "SAFE",
    "exchange": "NYSE",
@@ -22921,6 +22786,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-15 $0.3",
+   "source_url": ""
+  },
+  {
+   "company": "Boyd Gaming Corporation",
+   "ticker": "BYD",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.2,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.2",
    "source_url": ""
   },
   {
@@ -23356,6 +23236,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-15 $0.45",
+   "source_url": ""
+  },
+  {
+   "company": "Redwood Trust, Inc.",
+   "ticker": "RWT",
+   "exchange": "NYSE",
+   "security": "preferred",
+   "amount_per_share": 0.625,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.625",
    "source_url": ""
   },
   {
@@ -23865,7 +23760,7 @@
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-10-20 $0.59",
+   "basis": "last confirmed 2027-01-19 $0.59",
    "source_url": ""
   },
   {
@@ -24480,7 +24375,7 @@
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-10-26 $0.12",
+   "basis": "last confirmed 2027-01-25 $0.12",
    "source_url": ""
   },
   {
@@ -24619,21 +24514,6 @@
    "source_url": ""
   },
   {
-   "company": "Boyd Group Services Inc.",
-   "ticker": "BYD",
-   "exchange": "TSX",
-   "security": "common",
-   "amount_per_share": 0.156,
-   "currency": "CAD",
-   "record_date": "",
-   "payable_date": "2027-04-28",
-   "frequency": "quarterly",
-   "us_listed": false,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-28 $0.156",
-   "source_url": ""
-  },
-  {
    "company": "Quest Diagnostics",
    "ticker": "DGX",
    "exchange": "NYSE",
@@ -24736,6 +24616,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-28 $0.91",
+   "source_url": ""
+  },
+  {
+   "company": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
+   "ticker": "SAIC",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.37,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-28",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-27 $0.37",
    "source_url": ""
   },
   {
@@ -25216,21 +25111,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-30 $0.4921875",
-   "source_url": ""
-  },
-  {
-   "company": "Argan, Inc.",
-   "ticker": "AGX",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.7,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-30",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-30 $0.7",
    "source_url": ""
   },
   {
@@ -26071,6 +25951,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-02 $0.08854",
+   "source_url": ""
+  },
+  {
+   "company": "ARGAN INC",
+   "ticker": "AGX",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.7,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-05-01",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-10-31 $0.7",
    "source_url": ""
   },
   {
@@ -37804,6 +37699,21 @@
    "source_url": ""
   },
   {
+   "company": "Meta Platforms, Inc.",
+   "ticker": "META",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.525,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-22",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-22 $0.525",
+   "source_url": ""
+  },
+  {
    "company": "UnitedHealth Group",
    "ticker": "UNH",
    "exchange": "NYSE",
@@ -37921,6 +37831,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-23 $0.1875",
+   "source_url": ""
+  },
+  {
+   "company": "IDT Corporation",
+   "ticker": "IDT",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.07,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-23",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-23 $0.07",
    "source_url": ""
   },
   {
@@ -38044,6 +37969,21 @@
    "source_url": ""
   },
   {
+   "company": "DICK’S SPORTING GOODS, INC.",
+   "ticker": "DKS",
+   "exchange": "NYSE",
+   "security": "Class B common",
+   "amount_per_share": 1.25,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-24",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-24 $1.25",
+   "source_url": ""
+  },
+  {
    "company": "FS KKR Capital Corp.",
    "ticker": "FSK",
    "exchange": "NYSE",
@@ -38101,21 +38041,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-27 $0.24",
-   "source_url": ""
-  },
-  {
-   "company": "DICK’S SPORTING GOODS, INC.",
-   "ticker": "DKS",
-   "exchange": "NYSE",
-   "security": "Class B common",
-   "amount_per_share": 1.25,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-06-25",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-09-25 $1.25",
    "source_url": ""
   },
   {
@@ -40125,7 +40050,7 @@
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-09-30 $0.08",
+   "basis": "last confirmed 2026-12-30 $0.08",
    "source_url": ""
   },
   {
@@ -40171,21 +40096,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-09-30 $0.235",
-   "source_url": ""
-  },
-  {
-   "company": "Redwood Trust, Inc.",
-   "ticker": "RWT",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.18,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-06-30",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-09-30 $0.18",
    "source_url": ""
   },
   {
@@ -40591,21 +40501,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $0.25",
-   "source_url": ""
-  },
-  {
-   "company": "Salesforce, Inc.",
-   "ticker": "CRM",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.44,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-01",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-07-02 $0.44",
    "source_url": ""
   },
   {
@@ -41269,6 +41164,21 @@
    "source_url": ""
   },
   {
+   "company": "Redwood Trust, Inc.",
+   "ticker": "RWT",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.02,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-01",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.02",
+   "source_url": ""
+  },
+  {
    "company": "Service Corporation International",
    "ticker": "SCI",
    "exchange": "NYSE",
@@ -41356,21 +41266,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $1.046875",
-   "source_url": ""
-  },
-  {
-   "company": "SMITH & WESSON BRANDS, INC.",
-   "ticker": "SWBI",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.13,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-01",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-01 $0.13",
    "source_url": ""
   },
   {
@@ -42154,6 +42049,21 @@
    "source_url": ""
   },
   {
+   "company": "SMITH & WESSON BRANDS, INC.",
+   "ticker": "SWBI",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.13,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-05",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-04 $0.13",
+   "source_url": ""
+  },
+  {
    "company": "TELUS Corporation",
    "ticker": "T",
    "exchange": "TSX",
@@ -42736,6 +42646,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-07 $0.05",
+   "source_url": ""
+  },
+  {
+   "company": "Salesforce, Inc.",
+   "ticker": "CRM",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.44,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-08",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-10-08 $0.44",
    "source_url": ""
   },
   {
@@ -43414,21 +43339,6 @@
    "source_url": ""
   },
   {
-   "company": "IDT CORPORATION",
-   "ticker": "IDT",
-   "exchange": "New York Stock Exchange",
-   "security": "common",
-   "amount_per_share": 0.07,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-14",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-14 $0.07",
-   "source_url": ""
-  },
-  {
    "company": "Kimco Realty Corporation",
    "ticker": "KIM",
    "exchange": "NYSE",
@@ -44089,21 +43999,6 @@
    "source_url": ""
   },
   {
-   "company": "Redwood Trust, Inc.",
-   "ticker": "RWT",
-   "exchange": "NYSE",
-   "security": "preferred",
-   "amount_per_share": 0.625,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-15",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-15 $0.625",
-   "source_url": ""
-  },
-  {
    "company": "Safehold Inc.",
    "ticker": "SAFE",
    "exchange": "NYSE",
@@ -44311,6 +44206,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-15 $0.3",
+   "source_url": ""
+  },
+  {
+   "company": "Boyd Gaming Corporation",
+   "ticker": "BYD",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.2,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.2",
    "source_url": ""
   },
   {
@@ -44761,6 +44671,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-15 $0.45",
+   "source_url": ""
+  },
+  {
+   "company": "Redwood Trust, Inc.",
+   "ticker": "RWT",
+   "exchange": "NYSE",
+   "security": "preferred",
+   "amount_per_share": 0.625,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.625",
    "source_url": ""
   },
   {
@@ -45255,7 +45180,7 @@
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-10-20 $0.59",
+   "basis": "last confirmed 2027-01-19 $0.59",
    "source_url": ""
   },
   {
@@ -45870,7 +45795,7 @@
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-10-26 $0.12",
+   "basis": "last confirmed 2027-01-25 $0.12",
    "source_url": ""
   },
   {
@@ -46129,21 +46054,6 @@
    "source_url": ""
   },
   {
-   "company": "Boyd Group Services Inc.",
-   "ticker": "BYD",
-   "exchange": "TSX",
-   "security": "common",
-   "amount_per_share": 0.156,
-   "currency": "CAD",
-   "record_date": "",
-   "payable_date": "2027-07-28",
-   "frequency": "quarterly",
-   "us_listed": false,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-28 $0.156",
-   "source_url": ""
-  },
-  {
    "company": "Quest Diagnostics",
    "ticker": "DGX",
    "exchange": "NYSE",
@@ -46396,6 +46306,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-30 $0.09",
+   "source_url": ""
+  },
+  {
+   "company": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
+   "ticker": "SAIC",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.37,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-28",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-27 $0.37",
    "source_url": ""
   },
   {
@@ -47119,21 +47044,6 @@
    "source_url": ""
   },
   {
-   "company": "Argan, Inc.",
-   "ticker": "AGX",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.7,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-30",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-30 $0.7",
-   "source_url": ""
-  },
-  {
    "company": "Saul Centers, Inc.",
    "ticker": "BFS",
    "exchange": "NYSE",
@@ -47446,6 +47356,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-30 $3.3",
+   "source_url": ""
+  },
+  {
+   "company": "ARGAN INC",
+   "ticker": "AGX",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.7,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-31",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-10-31 $0.7",
    "source_url": ""
   },
   {
@@ -59074,6 +58999,21 @@
    "source_url": ""
   },
   {
+   "company": "Meta Platforms, Inc.",
+   "ticker": "META",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.525,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-21",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-22 $0.525",
+   "source_url": ""
+  },
+  {
    "company": "UnitedHealth Group",
    "ticker": "UNH",
    "exchange": "NYSE",
@@ -59191,6 +59131,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-23 $0.1875",
+   "source_url": ""
+  },
+  {
+   "company": "IDT Corporation",
+   "ticker": "IDT",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.07,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-22",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-23 $0.07",
    "source_url": ""
   },
   {
@@ -59314,6 +59269,21 @@
    "source_url": ""
   },
   {
+   "company": "DICK’S SPORTING GOODS, INC.",
+   "ticker": "DKS",
+   "exchange": "NYSE",
+   "security": "Class B common",
+   "amount_per_share": 1.25,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-23",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-24 $1.25",
+   "source_url": ""
+  },
+  {
    "company": "FS KKR Capital Corp.",
    "ticker": "FSK",
    "exchange": "NYSE",
@@ -59371,21 +59341,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-28 $0.14583",
-   "source_url": ""
-  },
-  {
-   "company": "DICK’S SPORTING GOODS, INC.",
-   "ticker": "DKS",
-   "exchange": "NYSE",
-   "security": "Class B common",
-   "amount_per_share": 1.25,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-09-24",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-09-25 $1.25",
    "source_url": ""
   },
   {
@@ -61335,7 +61290,7 @@
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-09-30 $0.08",
+   "basis": "last confirmed 2026-12-30 $0.08",
    "source_url": ""
   },
   {
@@ -61381,21 +61336,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-09-30 $0.235",
-   "source_url": ""
-  },
-  {
-   "company": "Redwood Trust, Inc.",
-   "ticker": "RWT",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.18,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-09-29",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-09-30 $0.18",
    "source_url": ""
   },
   {
@@ -61801,21 +61741,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $0.25",
-   "source_url": ""
-  },
-  {
-   "company": "Salesforce, Inc.",
-   "ticker": "CRM",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.44,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-09-30",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-07-02 $0.44",
    "source_url": ""
   },
   {
@@ -62494,6 +62419,21 @@
    "source_url": ""
   },
   {
+   "company": "Redwood Trust, Inc.",
+   "ticker": "RWT",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.02,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-30",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.02",
+   "source_url": ""
+  },
+  {
    "company": "Service Corporation International",
    "ticker": "SCI",
    "exchange": "NYSE",
@@ -62581,21 +62521,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $1.046875",
-   "source_url": ""
-  },
-  {
-   "company": "SMITH & WESSON BRANDS, INC.",
-   "ticker": "SWBI",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.13,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-09-30",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-01 $0.13",
    "source_url": ""
   },
   {
@@ -63349,6 +63274,21 @@
    "source_url": ""
   },
   {
+   "company": "SMITH & WESSON BRANDS, INC.",
+   "ticker": "SWBI",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.13,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-04",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-04 $0.13",
+   "source_url": ""
+  },
+  {
    "company": "TELUS Corporation",
    "ticker": "T",
    "exchange": "TSX",
@@ -63946,6 +63886,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-07 $0.05",
+   "source_url": ""
+  },
+  {
+   "company": "Salesforce, Inc.",
+   "ticker": "CRM",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.44,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-07",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-10-08 $0.44",
    "source_url": ""
   },
   {
@@ -64639,21 +64594,6 @@
    "source_url": ""
   },
   {
-   "company": "IDT CORPORATION",
-   "ticker": "IDT",
-   "exchange": "New York Stock Exchange",
-   "security": "common",
-   "amount_per_share": 0.07,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-13",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-14 $0.07",
-   "source_url": ""
-  },
-  {
    "company": "Kimco Realty Corporation",
    "ticker": "KIM",
    "exchange": "NYSE",
@@ -65314,21 +65254,6 @@
    "source_url": ""
   },
   {
-   "company": "Redwood Trust, Inc.",
-   "ticker": "RWT",
-   "exchange": "NYSE",
-   "security": "preferred",
-   "amount_per_share": 0.625,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-14",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-15 $0.625",
-   "source_url": ""
-  },
-  {
    "company": "Safehold Inc.",
    "ticker": "SAFE",
    "exchange": "NYSE",
@@ -65536,6 +65461,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-15 $0.3",
+   "source_url": ""
+  },
+  {
+   "company": "Boyd Gaming Corporation",
+   "ticker": "BYD",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.2,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.2",
    "source_url": ""
   },
   {
@@ -65971,6 +65911,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-15 $0.45",
+   "source_url": ""
+  },
+  {
+   "company": "Redwood Trust, Inc.",
+   "ticker": "RWT",
+   "exchange": "NYSE",
+   "security": "preferred",
+   "amount_per_share": 0.625,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.625",
    "source_url": ""
   },
   {
@@ -66465,7 +66420,7 @@
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-10-20 $0.59",
+   "basis": "last confirmed 2027-01-19 $0.59",
    "source_url": ""
   },
   {
@@ -67080,7 +67035,7 @@
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-10-26 $0.12",
+   "basis": "last confirmed 2027-01-25 $0.12",
    "source_url": ""
   },
   {
@@ -67624,21 +67579,6 @@
    "source_url": ""
   },
   {
-   "company": "Boyd Group Services Inc.",
-   "ticker": "BYD",
-   "exchange": "TSX",
-   "security": "common",
-   "amount_per_share": 0.156,
-   "currency": "CAD",
-   "record_date": "",
-   "payable_date": "2027-10-27",
-   "frequency": "quarterly",
-   "us_listed": false,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-28 $0.156",
-   "source_url": ""
-  },
-  {
    "company": "DoubleLine Opportunistic Credit Fund",
    "ticker": "DBL",
    "exchange": "NYSE",
@@ -68059,6 +67999,21 @@
    "source_url": ""
   },
   {
+   "company": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
+   "ticker": "SAIC",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.37,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-27",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-27 $0.37",
+   "source_url": ""
+  },
+  {
    "company": "TOMPKINS FINANCIAL CORPORATION",
    "ticker": "TMP",
    "exchange": "NYSE",
@@ -68359,21 +68314,6 @@
    "source_url": ""
   },
   {
-   "company": "Argan, Inc.",
-   "ticker": "AGX",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.7,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-29",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-30 $0.7",
-   "source_url": ""
-  },
-  {
    "company": "Saul Centers, Inc.",
    "ticker": "BFS",
    "exchange": "NYSE",
@@ -68671,6 +68611,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-30 $3.3",
+   "source_url": ""
+  },
+  {
+   "company": "ARGAN INC",
+   "ticker": "AGX",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.7,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-30",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-10-31 $0.7",
    "source_url": ""
   },
   {
