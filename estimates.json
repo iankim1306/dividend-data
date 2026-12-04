@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-05 00:17",
+ "updatedAt": "2026-12-05 03:17",
  "note": "Estimated from each company's own confirmed declaration history. Amounts = most recent declared amount. Not declarations.",
- "count": 5058,
+ "count": 5057,
  "items": [
   {
    "company": "Blackstone Real Estate Income Trust, Inc.",
@@ -10576,21 +10576,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-01 $171.88",
-   "source_url": ""
-  },
-  {
-   "company": "American Water Works Company, Inc.",
-   "ticker": "AWK",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.895,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-03-02",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-01 $0.895",
    "source_url": ""
   },
   {
@@ -31369,6 +31354,21 @@
    "source_url": ""
   },
   {
+   "company": "American Water Works Company, Inc.",
+   "ticker": "AWK",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.895,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-05-31",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-01 $0.895",
+   "source_url": ""
+  },
+  {
    "company": "Best Buy Co., Inc.",
    "ticker": "BBY",
    "exchange": "NYSE",
@@ -31771,21 +31771,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-01 $171.88",
-   "source_url": ""
-  },
-  {
-   "company": "American Water Works Company, Inc.",
-   "ticker": "AWK",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.895,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-06-01",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-01 $0.895",
    "source_url": ""
   },
   {
@@ -52744,6 +52729,21 @@
    "source_url": ""
   },
   {
+   "company": "American Water Works Company, Inc.",
+   "ticker": "AWK",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.895,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-08-30",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-01 $0.895",
+   "source_url": ""
+  },
+  {
    "company": "Best Buy Co., Inc.",
    "ticker": "BBY",
    "exchange": "NYSE",
@@ -53131,21 +53131,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-01 $171.88",
-   "source_url": ""
-  },
-  {
-   "company": "American Water Works Company, Inc.",
-   "ticker": "AWK",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.895,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-08-31",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-01 $0.895",
    "source_url": ""
   },
   {
@@ -74044,6 +74029,21 @@
    "source_url": ""
   },
   {
+   "company": "American Water Works Company, Inc.",
+   "ticker": "AWK",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.895,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-11-29",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-01 $0.895",
+   "source_url": ""
+  },
+  {
    "company": "Best Buy Co., Inc.",
    "ticker": "BBY",
    "exchange": "NYSE",
@@ -74446,21 +74446,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-01 $171.88",
-   "source_url": ""
-  },
-  {
-   "company": "American Water Works Company, Inc.",
-   "ticker": "AWK",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.895,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-11-30",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-01 $0.895",
    "source_url": ""
   },
   {
