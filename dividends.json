@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05 06:17",
+ "updatedAt": "2026-12-05 09:31",
  "source": "company press releases via GNW/PRN newswires",
  "items": [
   {
@@ -690,6 +690,21 @@
    "wire": "EDGAR",
    "source_url": "https://www.sec.gov/Archives/edgar/data/72205/000119312526391553/ck0000072205-20260801.htm",
    "collected_at": "2026-09-16 09:22"
+  },
+  {
+   "company": "PVH Corp.",
+   "exchange": "NYSE",
+   "ticker": "PVH",
+   "security": "common",
+   "amount_per_share": 0.075,
+   "currency": "USD",
+   "record_date": null,
+   "payable_date": "2025-02-02",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/78239/000007823926000069/pvh-20261101.htm",
+   "collected_at": "2026-12-05 09:20"
   },
   {
    "company": "American Tower Corporation",
@@ -5490,6 +5505,21 @@
    "collected_at": "2026-08-18 15:31"
   },
   {
+   "company": "PVH Corp.",
+   "exchange": "NYSE",
+   "ticker": "PVH",
+   "security": "common",
+   "amount_per_share": 0.075,
+   "currency": "USD",
+   "record_date": null,
+   "payable_date": "2025-08-03",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/78239/000007823926000069/pvh-20261101.htm",
+   "collected_at": "2026-12-05 09:20"
+  },
+  {
    "company": "WILLIAMS-SONOMA, INC.",
    "exchange": "NYSE",
    "ticker": "WSM",
@@ -10212,6 +10242,21 @@
    "wire": "EDGAR",
    "source_url": "https://www.sec.gov/Archives/edgar/data/354950/000162828026075287/hd-20261101.htm",
    "collected_at": "2026-11-21 09:25"
+  },
+  {
+   "company": "PVH Corp.",
+   "exchange": "NYSE",
+   "ticker": "PVH",
+   "security": "common",
+   "amount_per_share": 0.075,
+   "currency": "USD",
+   "record_date": null,
+   "payable_date": "2026-02-01",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/78239/000007823926000069/pvh-20261101.htm",
+   "collected_at": "2026-12-05 09:20"
   },
   {
    "company": "Rithm Property Trust Inc.",
@@ -17565,6 +17610,21 @@
    "wire": "EDGAR",
    "source_url": "https://www.sec.gov/Archives/edgar/data/764478/000076447826000042/bby-20260801.htm",
    "collected_at": "2026-09-05 09:20"
+  },
+  {
+   "company": "PVH Corp.",
+   "exchange": "NYSE",
+   "ticker": "PVH",
+   "security": "common",
+   "amount_per_share": 0.075,
+   "currency": "USD",
+   "record_date": null,
+   "payable_date": "2026-05-03",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/78239/000007823926000069/pvh-20261101.htm",
+   "collected_at": "2026-12-05 09:20"
   },
   {
    "company": "Sempra",
@@ -31415,6 +31475,21 @@
    "wire": "EDGAR",
    "source_url": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000042/tgt-20260801.htm",
    "collected_at": "2026-08-29 09:25"
+  },
+  {
+   "company": "PVH Corp.",
+   "exchange": "NYSE",
+   "ticker": "PVH",
+   "security": "common",
+   "amount_per_share": 0.075,
+   "currency": "USD",
+   "record_date": null,
+   "payable_date": "2026-08-02",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/78239/000007823926000069/pvh-20261101.htm",
+   "collected_at": "2026-12-05 09:20"
   },
   {
    "company": "WILLIAMS-SONOMA, INC.",
@@ -54599,6 +54674,21 @@
    "collected_at": "2026-10-31 09:41"
   },
   {
+   "company": "AMERICAN EAGLE OUTFITTERS, INC.",
+   "exchange": "NYSE",
+   "ticker": "AEO",
+   "security": "common",
+   "amount_per_share": 0.125,
+   "currency": "USD",
+   "record_date": "2026-10-09",
+   "payable_date": "2026-10-28",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/919012/000119312526488505/aeo-20261031.htm",
+   "collected_at": "2026-12-05 09:26"
+  },
+  {
    "company": "American Electric Power Company, Inc.",
    "exchange": "Nasdaq",
    "ticker": "AEP",
@@ -56653,6 +56743,21 @@
    "collected_at": "2026-11-25 09:19"
   },
   {
+   "company": "HP INC.",
+   "exchange": "NYSE",
+   "ticker": "HPQ",
+   "security": "common",
+   "amount_per_share": 1.2,
+   "currency": "USD",
+   "record_date": null,
+   "payable_date": "2026-10-31",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm",
+   "collected_at": "2026-12-05 09:19"
+  },
+  {
    "company": "JPMorgan Chase & Co.",
    "exchange": "NYSE",
    "ticker": "JPM",
@@ -56816,6 +56921,21 @@
    "wire": "PRN",
    "source_url": "https://www.prnewswire.com/news-releases/pnc-declares-dividend-of-2-00-on-common-stock-302897280.html",
    "collected_at": "2026-10-03 03:18"
+  },
+  {
+   "company": "PVH Corp.",
+   "exchange": "NYSE",
+   "ticker": "PVH",
+   "security": "common",
+   "amount_per_share": 0.075,
+   "currency": "USD",
+   "record_date": null,
+   "payable_date": "2026-11-01",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/78239/000007823926000069/pvh-20261101.htm",
+   "collected_at": "2026-12-05 09:20"
   },
   {
    "company": "REVVITY, INC",
@@ -74346,6 +74466,21 @@
    "collected_at": "2026-11-04 09:17"
   },
   {
+   "company": "Midland States Bancorp, Inc.",
+   "exchange": "The Nasdaq Stock Market LLC",
+   "ticker": "MSBIP",
+   "security": "preferred",
+   "amount_per_share": 0.4844,
+   "currency": "USD",
+   "record_date": "2026-12-15",
+   "payable_date": "2026-12-30",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1466026/000110465926134850/tm2631332d1_8ka.htm",
+   "collected_at": "2026-12-05 09:17"
+  },
+  {
    "company": "Quanex Building Products Corporation",
    "exchange": "NYSE",
    "ticker": "NX",
@@ -74884,6 +75019,21 @@
    "wire": "PRN",
    "source_url": "https://www.prnewswire.com/news-releases/fg-annuities--life-announces-4-increase-in-quarterly-common-stock-dividend-and-declares-dividend-on-preferred-stock-302931541.html",
    "collected_at": "2026-11-07 00:17"
+  },
+  {
+   "company": "FIRST GUARANTY BANCSHARES, INC.",
+   "exchange": "The Nasdaq Stock Market LLC",
+   "ticker": "FGBI",
+   "security": "common",
+   "amount_per_share": 0.01,
+   "currency": "USD",
+   "record_date": "2026-12-28",
+   "payable_date": "2026-12-31",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1408534/000140853426000086/fgbi-20261204.htm",
+   "collected_at": "2026-12-05 09:17"
   },
   {
    "company": "Fidelity National Financial, Inc.",
@@ -76566,6 +76716,21 @@
    "collected_at": "2026-11-20 00:17"
   },
   {
+   "company": "Dillard’s, Inc.",
+   "exchange": "TXSE",
+   "ticker": "DDS",
+   "security": "common",
+   "amount_per_share": 35.0,
+   "currency": "USD",
+   "record_date": "2026-12-11",
+   "payable_date": "2027-01-04",
+   "frequency": "special",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/28917/000002891726000032/dds-20261031x10q.htm",
+   "collected_at": "2026-12-05 09:18"
+  },
+  {
    "company": "Allspring Income Opportunities Fund",
    "exchange": "NYSE American",
    "ticker": "EAD",
@@ -77344,6 +77509,21 @@
    "wire": "PRN",
    "source_url": "https://www.prnewswire.com/news-releases/mcrae-industries-inc-dividend-declared-302957125.html",
    "collected_at": "2026-12-04 06:17"
+  },
+  {
+   "company": "Omega Flex, Inc.",
+   "exchange": "Nasdaq",
+   "ticker": "OFLX",
+   "security": "common",
+   "amount_per_share": 0.34,
+   "currency": "USD",
+   "record_date": "2026-12-18",
+   "payable_date": "2027-01-06",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1317945/000149315226055396/ex99-1.htm",
+   "collected_at": "2026-12-05 09:30"
   },
   {
    "company": "PepsiCo, Inc.",
@@ -80751,5 +80931,5 @@
    "collected_at": "2026-11-06 09:37"
   }
  ],
- "count": 5404
+ "count": 5416
 }

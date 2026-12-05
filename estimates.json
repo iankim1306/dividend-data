@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-05 06:17",
+ "updatedAt": "2026-12-05 09:31",
  "note": "Estimated from each company's own confirmed declaration history. Amounts = most recent declared amount. Not declarations.",
- "count": 5055,
+ "count": 5059,
  "items": [
   {
    "company": "Blackstone Real Estate Income Trust, Inc.",
@@ -916,21 +916,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-09-30 $0.7875",
-   "source_url": ""
-  },
-  {
-   "company": "FIRST GUARANTY BANCSHARES, INC.",
-   "ticker": "FGBI",
-   "exchange": "The Nasdaq Stock Market LLC",
-   "security": "common",
-   "amount_per_share": 0.01,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2026-12-30",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-09-30 $0.01",
    "source_url": ""
   },
   {
@@ -2269,21 +2254,6 @@
    "source_url": ""
   },
   {
-   "company": "Omega Flex, Inc.",
-   "ticker": "OFLX",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.34,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-13",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-14 $0.34",
-   "source_url": ""
-  },
-  {
    "company": "PermRock Royalty Trust",
    "ticker": "PRT",
    "exchange": "NYSE",
@@ -3619,21 +3589,6 @@
    "source_url": ""
   },
   {
-   "company": "AMERICAN EAGLE OUTFITTERS, INC.",
-   "ticker": "AEO",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.125,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-22",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-07-24 $0.125",
-   "source_url": ""
-  },
-  {
    "company": "American Financial Group, Inc.",
    "ticker": "AFG",
    "exchange": "NYSE",
@@ -3961,6 +3916,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-28 $0.3",
+   "source_url": ""
+  },
+  {
+   "company": "AMERICAN EAGLE OUTFITTERS, INC.",
+   "ticker": "AEO",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.125,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-01-27",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-10-28 $0.125",
    "source_url": ""
   },
   {
@@ -17809,21 +17779,6 @@
    "source_url": ""
   },
   {
-   "company": "FIRST GUARANTY BANCSHARES, INC.",
-   "ticker": "FGBI",
-   "exchange": "The Nasdaq Stock Market LLC",
-   "security": "common",
-   "amount_per_share": 0.01,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-03-31",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-09-30 $0.01",
-   "source_url": ""
-  },
-  {
    "company": "First Keystone Corporation",
    "ticker": "FKYS",
    "exchange": "OTC",
@@ -18232,6 +18187,21 @@
    "company": "Midland States Bancorp, Inc.",
    "ticker": "MSBI",
    "exchange": "Nasdaq",
+   "security": "preferred",
+   "amount_per_share": 0.4844,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-31",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-30 $0.4844",
+   "source_url": ""
+  },
+  {
+   "company": "Midland States Bancorp, Inc.",
+   "ticker": "MSBIP",
+   "exchange": "The Nasdaq Stock Market LLC",
    "security": "preferred",
    "amount_per_share": 0.4844,
    "currency": "USD",
@@ -19156,6 +19126,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $0.26",
+   "source_url": ""
+  },
+  {
+   "company": "FIRST GUARANTY BANCSHARES, INC.",
+   "ticker": "FGBI",
+   "exchange": "The Nasdaq Stock Market LLC",
+   "security": "common",
+   "amount_per_share": 0.01,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-01",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.01",
    "source_url": ""
   },
   {
@@ -20944,6 +20929,21 @@
    "source_url": ""
   },
   {
+   "company": "HP Inc.",
+   "ticker": "HPQ",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.31,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-07",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-06 $0.31",
+   "source_url": ""
+  },
+  {
    "company": "H&R BLOCK, INC.",
    "ticker": "HRB",
    "exchange": "New York Stock Exchange",
@@ -21046,6 +21046,21 @@
    "us_listed": false,
    "status": "estimated",
    "basis": "last confirmed 2027-01-06 $0.29",
+   "source_url": ""
+  },
+  {
+   "company": "Omega Flex, Inc.",
+   "ticker": "OFLX",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.34,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-07",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-06 $0.34",
    "source_url": ""
   },
   {
@@ -21856,21 +21871,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-15 $0.274",
-   "source_url": ""
-  },
-  {
-   "company": "Omega Flex, Inc.",
-   "ticker": "OFLX",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.34,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-14",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-14 $0.34",
    "source_url": ""
   },
   {
@@ -24004,21 +24004,6 @@
    "source_url": ""
   },
   {
-   "company": "AMERICAN EAGLE OUTFITTERS, INC.",
-   "ticker": "AEO",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.125,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-23",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-07-24 $0.125",
-   "source_url": ""
-  },
-  {
    "company": "American Financial Group, Inc.",
    "ticker": "AFG",
    "exchange": "NYSE",
@@ -24436,6 +24421,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-28 $0.3",
+   "source_url": ""
+  },
+  {
+   "company": "AMERICAN EAGLE OUTFITTERS, INC.",
+   "ticker": "AEO",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.125,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-28",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-10-28 $0.125",
    "source_url": ""
   },
   {
@@ -39679,21 +39679,6 @@
    "source_url": ""
   },
   {
-   "company": "FIRST GUARANTY BANCSHARES, INC.",
-   "ticker": "FGBI",
-   "exchange": "The Nasdaq Stock Market LLC",
-   "security": "common",
-   "amount_per_share": 0.01,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-06-30",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-09-30 $0.01",
-   "source_url": ""
-  },
-  {
    "company": "First Keystone Corporation",
    "ticker": "FKYS",
    "exchange": "OTC",
@@ -39937,6 +39922,21 @@
    "company": "Midland States Bancorp, Inc.",
    "ticker": "MSBI",
    "exchange": "Nasdaq",
+   "security": "preferred",
+   "amount_per_share": 0.4844,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-30",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-30 $0.4844",
+   "source_url": ""
+  },
+  {
+   "company": "Midland States Bancorp, Inc.",
+   "ticker": "MSBIP",
+   "exchange": "The Nasdaq Stock Market LLC",
    "security": "preferred",
    "amount_per_share": 0.4844,
    "currency": "USD",
@@ -40576,6 +40576,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $0.26",
+   "source_url": ""
+  },
+  {
+   "company": "FIRST GUARANTY BANCSHARES, INC.",
+   "ticker": "FGBI",
+   "exchange": "The Nasdaq Stock Market LLC",
+   "security": "common",
+   "amount_per_share": 0.01,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-01",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.01",
    "source_url": ""
   },
   {
@@ -42364,6 +42379,21 @@
    "source_url": ""
   },
   {
+   "company": "HP Inc.",
+   "ticker": "HPQ",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.31,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-07",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-06 $0.31",
+   "source_url": ""
+  },
+  {
    "company": "H&R BLOCK, INC.",
    "ticker": "HRB",
    "exchange": "New York Stock Exchange",
@@ -42481,6 +42511,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-03-09 $0.11",
+   "source_url": ""
+  },
+  {
+   "company": "Omega Flex, Inc.",
+   "ticker": "OFLX",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.34,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-07",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-06 $0.34",
    "source_url": ""
   },
   {
@@ -43336,21 +43381,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-07-15 $0.460938",
-   "source_url": ""
-  },
-  {
-   "company": "Omega Flex, Inc.",
-   "ticker": "OFLX",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.34,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-14",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-14 $0.34",
    "source_url": ""
   },
   {
@@ -45439,21 +45469,6 @@
    "source_url": ""
   },
   {
-   "company": "AMERICAN EAGLE OUTFITTERS, INC.",
-   "ticker": "AEO",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.125,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-23",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-07-24 $0.125",
-   "source_url": ""
-  },
-  {
    "company": "American Financial Group, Inc.",
    "ticker": "AFG",
    "exchange": "NYSE",
@@ -45901,6 +45916,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-28 $0.3",
+   "source_url": ""
+  },
+  {
+   "company": "AMERICAN EAGLE OUTFITTERS, INC.",
+   "ticker": "AEO",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.125,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-28",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-10-28 $0.125",
    "source_url": ""
   },
   {
@@ -60964,21 +60994,6 @@
    "source_url": ""
   },
   {
-   "company": "FIRST GUARANTY BANCSHARES, INC.",
-   "ticker": "FGBI",
-   "exchange": "The Nasdaq Stock Market LLC",
-   "security": "common",
-   "amount_per_share": 0.01,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-09-29",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-09-30 $0.01",
-   "source_url": ""
-  },
-  {
    "company": "First Keystone Corporation",
    "ticker": "FKYS",
    "exchange": "OTC",
@@ -61207,6 +61222,21 @@
    "company": "Midland States Bancorp, Inc.",
    "ticker": "MSBI",
    "exchange": "Nasdaq",
+   "security": "preferred",
+   "amount_per_share": 0.4844,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-29",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-30 $0.4844",
+   "source_url": ""
+  },
+  {
+   "company": "Midland States Bancorp, Inc.",
+   "ticker": "MSBIP",
+   "exchange": "The Nasdaq Stock Market LLC",
    "security": "preferred",
    "amount_per_share": 0.4844,
    "currency": "USD",
@@ -61831,6 +61861,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $0.26",
+   "source_url": ""
+  },
+  {
+   "company": "FIRST GUARANTY BANCSHARES, INC.",
+   "ticker": "FGBI",
+   "exchange": "The Nasdaq Stock Market LLC",
+   "security": "common",
+   "amount_per_share": 0.01,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-30",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.01",
    "source_url": ""
   },
   {
@@ -63634,6 +63679,21 @@
    "source_url": ""
   },
   {
+   "company": "HP Inc.",
+   "ticker": "HPQ",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.31,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-06",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-06 $0.31",
+   "source_url": ""
+  },
+  {
    "company": "H&R BLOCK, INC.",
    "ticker": "HRB",
    "exchange": "New York Stock Exchange",
@@ -63736,6 +63796,21 @@
    "us_listed": false,
    "status": "estimated",
    "basis": "last confirmed 2027-01-06 $0.29",
+   "source_url": ""
+  },
+  {
+   "company": "Omega Flex, Inc.",
+   "ticker": "OFLX",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.34,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-06",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-06 $0.34",
    "source_url": ""
   },
   {
@@ -64606,21 +64681,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-07-15 $0.460938",
-   "source_url": ""
-  },
-  {
-   "company": "Omega Flex, Inc.",
-   "ticker": "OFLX",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.34,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-13",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-14 $0.34",
    "source_url": ""
   },
   {
@@ -66679,21 +66739,6 @@
    "source_url": ""
   },
   {
-   "company": "AMERICAN EAGLE OUTFITTERS, INC.",
-   "ticker": "AEO",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.125,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-22",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-07-24 $0.125",
-   "source_url": ""
-  },
-  {
    "company": "American Financial Group, Inc.",
    "ticker": "AFG",
    "exchange": "NYSE",
@@ -67531,6 +67576,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-28 $0.3",
+   "source_url": ""
+  },
+  {
+   "company": "AMERICAN EAGLE OUTFITTERS, INC.",
+   "ticker": "AEO",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.125,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-27",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-10-28 $0.125",
    "source_url": ""
   },
   {
