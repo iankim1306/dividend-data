@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-05 09:31",
+ "updatedAt": "2026-12-05 12:17",
  "note": "Estimated from each company's own confirmed declaration history. Amounts = most recent declared amount. Not declarations.",
- "count": 5059,
+ "count": 5057,
  "items": [
   {
    "company": "Blackstone Real Estate Income Trust, Inc.",
@@ -3361,21 +3361,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-21 $0.1",
-   "source_url": ""
-  },
-  {
-   "company": "CENTERPOINT ENERGY, INC.",
-   "ticker": "CNP",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.48,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-20",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-21 $0.48",
    "source_url": ""
   },
   {
@@ -23734,21 +23719,6 @@
    "source_url": ""
   },
   {
-   "company": "CENTERPOINT ENERGY, INC.",
-   "ticker": "CNP",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.48,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-21",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-21 $0.48",
-   "source_url": ""
-  },
-  {
    "company": "Cisco",
    "ticker": "CSCO",
    "exchange": "NASDAQ",
@@ -33736,6 +33706,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-10 $0.68",
+   "source_url": ""
+  },
+  {
+   "company": "CenterPoint Energy, Inc.",
+   "ticker": "CNP",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.25,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-10",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-11 $0.25",
    "source_url": ""
   },
   {
@@ -45214,21 +45199,6 @@
    "source_url": ""
   },
   {
-   "company": "CENTERPOINT ENERGY, INC.",
-   "ticker": "CNP",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.48,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-21",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-21 $0.48",
-   "source_url": ""
-  },
-  {
    "company": "Cisco",
    "ticker": "CSCO",
    "exchange": "NASDAQ",
@@ -55141,6 +55111,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-10 $0.68",
+   "source_url": ""
+  },
+  {
+   "company": "CenterPoint Energy, Inc.",
+   "ticker": "CNP",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.25,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-09",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-11 $0.25",
    "source_url": ""
   },
   {
@@ -66496,21 +66481,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-23 $0.1534",
-   "source_url": ""
-  },
-  {
-   "company": "CENTERPOINT ENERGY, INC.",
-   "ticker": "CNP",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.48,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-20",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-21 $0.48",
    "source_url": ""
   },
   {
