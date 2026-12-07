@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-08 00:17",
+ "updatedAt": "2026-12-08 03:17",
  "note": "Estimated from each company's own confirmed declaration history. Amounts = most recent declared amount. Not declarations.",
- "count": 5090,
+ "count": 5104,
  "items": [
   {
    "company": "HNI Corporation",
@@ -3721,6 +3721,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-23 $0.24",
+   "source_url": ""
+  },
+  {
+   "company": "JLL Income Property Trust",
+   "ticker": "ZIPTAX",
+   "exchange": "NASDAQ",
+   "security": "fund",
+   "amount_per_share": 0.0525,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-01-22",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-23 $0.0525",
    "source_url": ""
   },
   {
@@ -7936,6 +7951,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-23 $0.1534",
+   "source_url": ""
+  },
+  {
+   "company": "JLL Income Property Trust",
+   "ticker": "ZIPTAX",
+   "exchange": "NASDAQ",
+   "security": "fund",
+   "amount_per_share": 0.0525,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-02-21",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-23 $0.0525",
    "source_url": ""
   },
   {
@@ -16294,6 +16324,21 @@
    "source_url": ""
   },
   {
+   "company": "JLL Income Property Trust",
+   "ticker": "ZIPTAX",
+   "exchange": "NASDAQ",
+   "security": "fund",
+   "amount_per_share": 0.0525,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-23",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-23 $0.0525",
+   "source_url": ""
+  },
+  {
    "company": "CNO Financial Group",
    "ticker": "CNO",
    "exchange": "NYSE",
@@ -16801,6 +16846,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-28 $0.129648",
+   "source_url": ""
+  },
+  {
+   "company": "NASB Financial, Inc.",
+   "ticker": "NASB",
+   "exchange": "OTCQX",
+   "security": "common",
+   "amount_per_share": 0.5,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-29",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-28 $0.5",
    "source_url": ""
   },
   {
@@ -23914,6 +23974,21 @@
    "source_url": ""
   },
   {
+   "company": "JLL Income Property Trust",
+   "ticker": "ZIPTAX",
+   "exchange": "NASDAQ",
+   "security": "fund",
+   "amount_per_share": 0.0525,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-22",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-23 $0.0525",
+   "source_url": ""
+  },
+  {
    "company": "Advance Auto Parts, Inc.",
    "ticker": "AAP",
    "exchange": "NYSE",
@@ -29011,6 +29086,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-02-20 $17.5",
+   "source_url": ""
+  },
+  {
+   "company": "JLL Income Property Trust",
+   "ticker": "ZIPTAX",
+   "exchange": "NASDAQ",
+   "security": "fund",
+   "amount_per_share": 0.0525,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-05-22",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-23 $0.0525",
    "source_url": ""
   },
   {
@@ -37549,6 +37639,21 @@
    "source_url": ""
   },
   {
+   "company": "JLL Income Property Trust",
+   "ticker": "ZIPTAX",
+   "exchange": "NASDAQ",
+   "security": "fund",
+   "amount_per_share": 0.0525,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-21",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-23 $0.0525",
+   "source_url": ""
+  },
+  {
    "company": "Donaldson Company, Inc.",
    "ticker": "DCI",
    "exchange": "NYSE",
@@ -38446,6 +38551,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-30 $0.16",
+   "source_url": ""
+  },
+  {
+   "company": "NASB Financial, Inc.",
+   "ticker": "NASB",
+   "exchange": "OTCQX",
+   "security": "common",
+   "amount_per_share": 0.5,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-28",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-28 $0.5",
    "source_url": ""
   },
   {
@@ -45289,6 +45409,21 @@
    "source_url": ""
   },
   {
+   "company": "JLL Income Property Trust",
+   "ticker": "ZIPTAX",
+   "exchange": "NASDAQ",
+   "security": "fund",
+   "amount_per_share": 0.0525,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-21",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-23 $0.0525",
+   "source_url": ""
+  },
+  {
    "company": "The Andersons, Inc.",
    "ticker": "ANDE",
    "exchange": "Nasdaq",
@@ -50401,6 +50536,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-20 $0.2",
+   "source_url": ""
+  },
+  {
+   "company": "JLL Income Property Trust",
+   "ticker": "ZIPTAX",
+   "exchange": "NASDAQ",
+   "security": "fund",
+   "amount_per_share": 0.0525,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-08-20",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-23 $0.0525",
    "source_url": ""
   },
   {
@@ -58774,6 +58924,21 @@
    "source_url": ""
   },
   {
+   "company": "JLL Income Property Trust",
+   "ticker": "ZIPTAX",
+   "exchange": "NASDAQ",
+   "security": "fund",
+   "amount_per_share": 0.0525,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-19",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-23 $0.0525",
+   "source_url": ""
+  },
+  {
    "company": "Analog Devices, Inc.",
    "ticker": "ADI",
    "exchange": "Nasdaq",
@@ -60166,6 +60331,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-28 $0.129648",
+   "source_url": ""
+  },
+  {
+   "company": "NASB Financial, Inc.",
+   "ticker": "NASB",
+   "exchange": "OTCQX",
+   "security": "common",
+   "amount_per_share": 0.5,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-27",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-28 $0.5",
    "source_url": ""
   },
   {
@@ -66484,6 +66664,21 @@
    "source_url": ""
   },
   {
+   "company": "JLL Income Property Trust",
+   "ticker": "ZIPTAX",
+   "exchange": "NASDAQ",
+   "security": "fund",
+   "amount_per_share": 0.0525,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-19",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-23 $0.0525",
+   "source_url": ""
+  },
+  {
    "company": "Cisco",
    "ticker": "CSCO",
    "exchange": "NASDAQ",
@@ -71431,6 +71626,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-19 $0.48",
+   "source_url": ""
+  },
+  {
+   "company": "JLL Income Property Trust",
+   "ticker": "ZIPTAX",
+   "exchange": "NASDAQ",
+   "security": "fund",
+   "amount_per_share": 0.0525,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-11-18",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-23 $0.0525",
    "source_url": ""
   },
   {
