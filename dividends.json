@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07 21:17",
+ "updatedAt": "2026-12-08 00:17",
  "source": "company press releases via GNW/PRN newswires",
  "items": [
   {
@@ -74076,6 +74076,21 @@
    "collected_at": "2026-11-20 06:17"
   },
   {
+   "company": "OppFi Inc.",
+   "exchange": "NYSE",
+   "ticker": "OPFI",
+   "security": "common",
+   "amount_per_share": 0.3,
+   "currency": "USD",
+   "record_date": "2026-12-18",
+   "payable_date": "2026-12-29",
+   "frequency": "special",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/oppfi-announces-0-30-per-share-special-dividend-302959155.html",
+   "collected_at": "2026-12-08 00:17"
+  },
+  {
    "company": "Royce Global Trust, Inc.",
    "exchange": "NYSE",
    "ticker": "RGT",
@@ -78276,6 +78291,21 @@
    "collected_at": "2026-11-02 09:25"
   },
   {
+   "company": "Alexandria Real Estate Equities, Inc.",
+   "exchange": "NYSE",
+   "ticker": "ARE",
+   "security": "common",
+   "amount_per_share": 0.72,
+   "currency": "USD",
+   "record_date": "2026-12-31",
+   "payable_date": "2027-01-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/alexandria-real-estate-equities-inc-declares-cash-dividend-of-0-72-per-common-share-for-4q26--302958654.html",
+   "collected_at": "2026-12-08 00:17"
+  },
+  {
    "company": "ARES COMMERCIAL REAL ESTATE CORPORATION",
    "exchange": "NYSE",
    "ticker": "ARES",
@@ -79594,6 +79624,21 @@
    "wire": "EDGAR",
    "source_url": "https://www.sec.gov/Archives/edgar/data/2067876/000206787626000052/vsnt-20260930.htm",
    "collected_at": "2026-11-04 09:38"
+  },
+  {
+   "company": "The Bank of Nova Scotia",
+   "exchange": "TSX",
+   "ticker": "BNS",
+   "security": "common",
+   "amount_per_share": 1.14,
+   "currency": "CAD",
+   "record_date": null,
+   "payable_date": "2027-01-27",
+   "frequency": "quarterly",
+   "us_listed": false,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/four-of-canadas-big-banks-raise-dividends-as-the-bank-of-canada-prepares-its-final-2026-rate-call-302959292.html",
+   "collected_at": "2026-12-08 00:17"
   },
   {
    "company": "Quest Diagnostics",
@@ -80946,5 +80991,5 @@
    "collected_at": "2026-11-06 09:37"
   }
  ],
- "count": 5417
+ "count": 5420
 }
