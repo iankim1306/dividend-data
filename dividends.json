@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09 03:17",
+ "updatedAt": "2026-12-09 06:17",
  "source": "company press releases via GNW/PRN newswires",
  "items": [
   {
@@ -78246,6 +78246,21 @@
    "collected_at": "2026-11-05 21:17"
   },
   {
+   "company": "SEI Investments Company",
+   "exchange": "NASDAQ",
+   "ticker": "SEIC",
+   "security": "common",
+   "amount_per_share": 0.56,
+   "currency": "USD",
+   "record_date": "2026-12-22",
+   "payable_date": "2027-01-11",
+   "frequency": "semiannual",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/sei-declares-dividend-of-0-56-per-share-302961061.html",
+   "collected_at": "2026-12-09 06:17"
+  },
+  {
    "company": "Benchmark Electronics, Inc.",
    "exchange": "NYSE",
    "ticker": "BHE",
@@ -78499,6 +78514,51 @@
    "wire": "EDGAR",
    "source_url": "https://www.sec.gov/Archives/edgar/data/34903/000003490326000054/frt-9302026xex991.htm",
    "collected_at": "2026-11-02 09:25"
+  },
+  {
+   "company": "The Allstate Corporation",
+   "exchange": "NYSE",
+   "ticker": "ALL",
+   "security": "preferred",
+   "amount_per_share": 0.31875,
+   "currency": "USD",
+   "record_date": "2026-12-31",
+   "payable_date": "2027-01-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/allstate-announces-preferred-dividends-payable-jan-15-2027-302960968.html",
+   "collected_at": "2026-12-09 06:17"
+  },
+  {
+   "company": "The Allstate Corporation",
+   "exchange": "NYSE",
+   "ticker": "ALL",
+   "security": "preferred",
+   "amount_per_share": 0.296875,
+   "currency": "USD",
+   "record_date": "2026-12-31",
+   "payable_date": "2027-01-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/allstate-announces-preferred-dividends-payable-jan-15-2027-302960968.html",
+   "collected_at": "2026-12-09 06:17"
+  },
+  {
+   "company": "The Allstate Corporation",
+   "exchange": "NYSE",
+   "ticker": "ALL",
+   "security": "preferred",
+   "amount_per_share": 0.4609375,
+   "currency": "USD",
+   "record_date": "2026-12-31",
+   "payable_date": "2027-01-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/allstate-announces-preferred-dividends-payable-jan-15-2027-302960968.html",
+   "collected_at": "2026-12-09 06:17"
   },
   {
    "company": "Alexandria Real Estate Equities, Inc.",
@@ -79174,6 +79234,21 @@
    "wire": "PRN",
    "source_url": "https://www.prnewswire.com/news-releases/medtronic-announces-cash-dividend-for-third-quarter-of-fiscal-year-2027-302957269.html",
    "collected_at": "2026-12-04 06:17"
+  },
+  {
+   "company": "Realty Income Corporation",
+   "exchange": "NYSE",
+   "ticker": "O",
+   "security": "common",
+   "amount_per_share": 0.2745,
+   "currency": "USD",
+   "record_date": "2026-12-31",
+   "payable_date": "2027-01-15",
+   "frequency": "monthly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/138th-common-stock-monthly-dividend-increase-declared-by-realty-income-302961057.html",
+   "collected_at": "2026-12-09 06:17"
   },
   {
    "company": "Oakworth Capital Inc.",
@@ -79986,6 +80061,21 @@
    "collected_at": "2026-11-06 09:51"
   },
   {
+   "company": "Danaher Corporation",
+   "exchange": "NYSE",
+   "ticker": "DHR",
+   "security": "common",
+   "amount_per_share": 0.4,
+   "currency": "USD",
+   "record_date": "2026-12-23",
+   "payable_date": "2027-01-29",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/danaher-announces-quarterly-dividend-302961029.html",
+   "collected_at": "2026-12-09 06:17"
+  },
+  {
    "company": "EOG Resources, Inc.",
    "exchange": "NYSE",
    "ticker": "EOG",
@@ -80029,6 +80119,21 @@
    "wire": "PRN",
    "source_url": "https://www.prnewswire.com/news-releases/quaker-houghton-announces-quarterly-dividend-302944251.html",
    "collected_at": "2026-11-19 09:17"
+  },
+  {
+   "company": "Mid-America Apartment Communities, Inc.",
+   "exchange": "NYSE",
+   "ticker": "MAA",
+   "security": "common",
+   "amount_per_share": 1.535,
+   "currency": "USD",
+   "record_date": "2027-01-15",
+   "payable_date": "2027-01-29",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/maa-announces-increase-to-quarterly-common-dividend-302961071.html",
+   "collected_at": "2026-12-09 06:17"
   },
   {
    "company": "National Health Investors, Inc.",
@@ -81261,5 +81366,5 @@
    "collected_at": "2026-11-06 09:37"
   }
  ],
- "count": 5438
+ "count": 5445
 }

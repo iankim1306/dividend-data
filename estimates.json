@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-09 03:17",
+ "updatedAt": "2026-12-09 06:17",
  "note": "Estimated from each company's own confirmed declaration history. Amounts = most recent declared amount. Not declarations.",
- "count": 5170,
+ "count": 5175,
  "items": [
   {
    "company": "HNI Corporation",
@@ -2254,21 +2254,6 @@
    "source_url": ""
   },
   {
-   "company": "The Allstate Corporation",
-   "ticker": "ALL",
-   "exchange": "NYSE",
-   "security": "preferred",
-   "amount_per_share": 0.4609375,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-14",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-15 $0.4609375",
-   "source_url": ""
-  },
-  {
    "company": "Saul Centers, Inc.",
    "ticker": "BFS",
    "exchange": "NYSE",
@@ -2626,21 +2611,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-07-16 $2.47",
-   "source_url": ""
-  },
-  {
-   "company": "Realty Income Corporation",
-   "ticker": "O",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.274,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-14",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-15 $0.274",
    "source_url": ""
   },
   {
@@ -6604,21 +6574,6 @@
    "source_url": ""
   },
   {
-   "company": "Realty Income Corporation",
-   "ticker": "O",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.274,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-02-13",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-15 $0.274",
-   "source_url": ""
-  },
-  {
    "company": "The PNC Financial Services Group, Inc.",
    "ticker": "PNC",
    "exchange": "NYSE",
@@ -6736,6 +6691,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-15 $0.69",
+   "source_url": ""
+  },
+  {
+   "company": "Realty Income Corporation",
+   "ticker": "O",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.2745,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-02-14",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.2745",
    "source_url": ""
   },
   {
@@ -13279,21 +13249,6 @@
    "source_url": ""
   },
   {
-   "company": "Realty Income Corporation",
-   "ticker": "O",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.274,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-03-15",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-15 $0.274",
-   "source_url": ""
-  },
-  {
    "company": "The PNC Financial Services Group, Inc.",
    "ticker": "PNC",
    "exchange": "NYSE",
@@ -14296,6 +14251,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-15 $0.225",
+   "source_url": ""
+  },
+  {
+   "company": "Realty Income Corporation",
+   "ticker": "O",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.2745,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-16",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.2745",
    "source_url": ""
   },
   {
@@ -21919,21 +21889,6 @@
    "source_url": ""
   },
   {
-   "company": "Realty Income Corporation",
-   "ticker": "O",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.274,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-14",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-15 $0.274",
-   "source_url": ""
-  },
-  {
    "company": "The PNC Financial Services Group, Inc.",
    "ticker": "PNC",
    "exchange": "NYSE",
@@ -22021,21 +21976,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-15 $0.421875",
-   "source_url": ""
-  },
-  {
-   "company": "The Allstate Corporation",
-   "ticker": "ALL",
-   "exchange": "NYSE",
-   "security": "preferred",
-   "amount_per_share": 0.4609375,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-15",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-15 $0.4609375",
    "source_url": ""
   },
   {
@@ -22474,6 +22414,21 @@
    "source_url": ""
   },
   {
+   "company": "Realty Income Corporation",
+   "ticker": "O",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.2745,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-15",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.2745",
+   "source_url": ""
+  },
+  {
    "company": "Permian Basin Royalty Trust",
    "ticker": "PBT",
    "exchange": "NYSE",
@@ -22711,6 +22666,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-15 $0.96",
+   "source_url": ""
+  },
+  {
+   "company": "The Allstate Corporation",
+   "ticker": "ALL",
+   "exchange": "NYSE",
+   "security": "preferred",
+   "amount_per_share": 0.4609375,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.4609375",
    "source_url": ""
   },
   {
@@ -25219,6 +25189,21 @@
    "source_url": ""
   },
   {
+   "company": "Danaher Corporation",
+   "ticker": "DHR",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.4,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-30",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.4",
+   "source_url": ""
+  },
+  {
    "company": "DoubleLine Yield Opportunities Fund",
    "ticker": "DLY",
    "exchange": "NYSE",
@@ -25516,6 +25501,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $0.19",
+   "source_url": ""
+  },
+  {
+   "company": "Mid-America Apartment Communities, Inc.",
+   "ticker": "MAA",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 1.535,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-30",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $1.535",
    "source_url": ""
   },
   {
@@ -27679,21 +27679,6 @@
    "source_url": ""
   },
   {
-   "company": "Realty Income Corporation",
-   "ticker": "O",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.274,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-05-14",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-15 $0.274",
-   "source_url": ""
-  },
-  {
    "company": "OneMain Holdings, Inc.",
    "ticker": "OMH",
    "exchange": "NYSE",
@@ -27886,6 +27871,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-03-16 $0.06",
+   "source_url": ""
+  },
+  {
+   "company": "Realty Income Corporation",
+   "ticker": "O",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.2745,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-05-15",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.2745",
    "source_url": ""
   },
   {
@@ -34714,21 +34714,6 @@
    "source_url": ""
   },
   {
-   "company": "Realty Income Corporation",
-   "ticker": "O",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.274,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-06-13",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-15 $0.274",
-   "source_url": ""
-  },
-  {
    "company": "The PNC Financial Services Group, Inc.",
    "ticker": "PNC",
    "exchange": "NYSE",
@@ -34921,6 +34906,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-14 $0.21",
+   "source_url": ""
+  },
+  {
+   "company": "Realty Income Corporation",
+   "ticker": "O",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.2745,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-14",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.2745",
    "source_url": ""
   },
   {
@@ -43399,6 +43399,21 @@
    "source_url": ""
   },
   {
+   "company": "SEI Investments Company",
+   "ticker": "SEIC",
+   "exchange": "NASDAQ",
+   "security": "common",
+   "amount_per_share": 0.56,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-12",
+   "frequency": "semiannual",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-11 $0.56",
+   "source_url": ""
+  },
+  {
    "company": "AllianceBernstein National Municipal Income Fund, Inc.",
    "ticker": "AFB",
    "exchange": "NYSE",
@@ -43501,21 +43516,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-15 $0.05417",
-   "source_url": ""
-  },
-  {
-   "company": "Realty Income Corporation",
-   "ticker": "O",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.274,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-13",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-15 $0.274",
    "source_url": ""
   },
   {
@@ -43699,6 +43699,21 @@
    "source_url": ""
   },
   {
+   "company": "Realty Income Corporation",
+   "ticker": "O",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.2745,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-14",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.2745",
+   "source_url": ""
+  },
+  {
    "company": "Permian Basin Royalty Trust",
    "ticker": "PBT",
    "exchange": "NYSE",
@@ -43801,21 +43816,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-15 $0.421875",
-   "source_url": ""
-  },
-  {
-   "company": "The Allstate Corporation",
-   "ticker": "ALL",
-   "exchange": "NYSE",
-   "security": "preferred",
-   "amount_per_share": 0.4609375,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-15",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-15 $0.4609375",
    "source_url": ""
   },
   {
@@ -44416,6 +44416,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-18 $0.067",
+   "source_url": ""
+  },
+  {
+   "company": "The Allstate Corporation",
+   "ticker": "ALL",
+   "exchange": "NYSE",
+   "security": "preferred",
+   "amount_per_share": 0.4609375,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.4609375",
    "source_url": ""
   },
   {
@@ -47464,6 +47479,21 @@
    "source_url": ""
   },
   {
+   "company": "Danaher Corporation",
+   "ticker": "DHR",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.4,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-30",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.4",
+   "source_url": ""
+  },
+  {
    "company": "Ellington Financial Inc.",
    "ticker": "EFC",
    "exchange": "NYSE",
@@ -47536,6 +47566,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-29 $0.53",
+   "source_url": ""
+  },
+  {
+   "company": "Mid-America Apartment Communities, Inc.",
+   "ticker": "MAA",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 1.535,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-30",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $1.535",
    "source_url": ""
   },
   {
@@ -48994,21 +49039,6 @@
    "source_url": ""
   },
   {
-   "company": "Realty Income Corporation",
-   "ticker": "O",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.274,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-08-12",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-15 $0.274",
-   "source_url": ""
-  },
-  {
    "company": "The PNC Financial Services Group, Inc.",
    "ticker": "PNC",
    "exchange": "NYSE",
@@ -49441,6 +49471,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-13 $0.5",
+   "source_url": ""
+  },
+  {
+   "company": "Realty Income Corporation",
+   "ticker": "O",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.2745,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-08-13",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.2745",
    "source_url": ""
   },
   {
@@ -56344,21 +56389,6 @@
    "source_url": ""
   },
   {
-   "company": "Realty Income Corporation",
-   "ticker": "O",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.274,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-09-11",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-15 $0.274",
-   "source_url": ""
-  },
-  {
    "company": "The PNC Financial Services Group, Inc.",
    "ticker": "PNC",
    "exchange": "NYSE",
@@ -56431,6 +56461,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-03-16 $0.06",
+   "source_url": ""
+  },
+  {
+   "company": "Realty Income Corporation",
+   "ticker": "O",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.2745,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-12",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.2745",
    "source_url": ""
   },
   {
@@ -64999,21 +65044,6 @@
    "source_url": ""
   },
   {
-   "company": "Realty Income Corporation",
-   "ticker": "O",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.274,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-11",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-15 $0.274",
-   "source_url": ""
-  },
-  {
    "company": "The PNC Financial Services Group, Inc.",
    "ticker": "PNC",
    "exchange": "NYSE",
@@ -65116,6 +65146,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-13 $0.15",
+   "source_url": ""
+  },
+  {
+   "company": "Realty Income Corporation",
+   "ticker": "O",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.2745,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-12",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.2745",
    "source_url": ""
   },
   {
@@ -65341,21 +65386,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-15 $0.421875",
-   "source_url": ""
-  },
-  {
-   "company": "The Allstate Corporation",
-   "ticker": "ALL",
-   "exchange": "NYSE",
-   "security": "preferred",
-   "amount_per_share": 0.4609375,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-14",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-15 $0.4609375",
    "source_url": ""
   },
   {
@@ -65986,6 +66016,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-15 $0.96",
+   "source_url": ""
+  },
+  {
+   "company": "The Allstate Corporation",
+   "ticker": "ALL",
+   "exchange": "NYSE",
+   "security": "preferred",
+   "amount_per_share": 0.4609375,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.4609375",
    "source_url": ""
   },
   {
@@ -69034,6 +69079,21 @@
    "source_url": ""
   },
   {
+   "company": "Danaher Corporation",
+   "ticker": "DHR",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.4,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-29",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.4",
+   "source_url": ""
+  },
+  {
    "company": "Ellington Financial Inc.",
    "ticker": "EFC",
    "exchange": "NYSE",
@@ -69106,6 +69166,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-29 $0.53",
+   "source_url": ""
+  },
+  {
+   "company": "Mid-America Apartment Communities, Inc.",
+   "ticker": "MAA",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 1.535,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-29",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $1.535",
    "source_url": ""
   },
   {
@@ -70459,21 +70534,6 @@
    "source_url": ""
   },
   {
-   "company": "Realty Income Corporation",
-   "ticker": "O",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.274,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-11-10",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-15 $0.274",
-   "source_url": ""
-  },
-  {
    "company": "The PNC Financial Services Group, Inc.",
    "ticker": "PNC",
    "exchange": "NYSE",
@@ -70636,6 +70696,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-12 $0.07",
+   "source_url": ""
+  },
+  {
+   "company": "Realty Income Corporation",
+   "ticker": "O",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.2745,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-11-11",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.2745",
    "source_url": ""
   },
   {
