@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08 18:17",
+ "updatedAt": "2026-12-08 21:17",
  "source": "company press releases via GNW/PRN newswires",
  "items": [
   {
@@ -73387,6 +73387,21 @@
    "collected_at": "2026-11-25 06:17"
   },
   {
+   "company": "Maple Leaf Foods Inc.",
+   "exchange": "TSX",
+   "ticker": "MFI",
+   "security": "common",
+   "amount_per_share": 0.8,
+   "currency": "CAD",
+   "record_date": "2026-12-17",
+   "payable_date": "2026-12-23",
+   "frequency": "special",
+   "us_listed": false,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/maple-leaf-foods-announces-special-dividend-of-0-80-per-share-302959880.html",
+   "collected_at": "2026-12-08 21:17"
+  },
+  {
    "company": "MSC Income Fund, Inc.",
    "exchange": "NYSE",
    "ticker": "MSIF",
@@ -81231,5 +81246,5 @@
    "collected_at": "2026-11-06 09:37"
   }
  ],
- "count": 5436
+ "count": 5437
 }
