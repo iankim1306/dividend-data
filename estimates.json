@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-08 06:17",
+ "updatedAt": "2026-12-08 09:32",
  "note": "Estimated from each company's own confirmed declaration history. Amounts = most recent declared amount. Not declarations.",
- "count": 5104,
+ "count": 5136,
  "items": [
   {
    "company": "HNI Corporation",
@@ -976,21 +976,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-09-30 $0.08",
-   "source_url": ""
-  },
-  {
-   "company": "Hooker Furnishings Corporation",
-   "ticker": "HOFT",
-   "exchange": "Nasdaq-GS",
-   "security": "common",
-   "amount_per_share": 0.115,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2026-12-30",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-09-30 $0.115",
    "source_url": ""
   },
   {
@@ -2044,21 +2029,6 @@
    "source_url": ""
   },
   {
-   "company": "Benchmark Electronics, Inc.",
-   "ticker": "BHE",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.17,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-12",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-13 $0.17",
-   "source_url": ""
-  },
-  {
    "company": "Iridium Communications Inc.",
    "ticker": "IRDM",
    "exchange": "Nasdaq",
@@ -2101,21 +2071,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-14 $0.118138",
-   "source_url": ""
-  },
-  {
-   "company": "Essential Properties Realty Trust, Inc.",
-   "ticker": "EPRT",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.32,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-13",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-14 $0.32",
    "source_url": ""
   },
   {
@@ -2569,21 +2524,6 @@
    "source_url": ""
   },
   {
-   "company": "Korn Ferry",
-   "ticker": "KFY",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.55,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-14",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-15 $0.55",
-   "source_url": ""
-  },
-  {
    "company": "KKR Real Estate Finance Trust Inc.",
    "ticker": "KREF",
    "exchange": "NYSE",
@@ -2776,21 +2716,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-15 $1.2",
-   "source_url": ""
-  },
-  {
-   "company": "Raymond James Financial, Inc.",
-   "ticker": "RJF",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.54,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-14",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-15 $0.54",
    "source_url": ""
   },
   {
@@ -4981,6 +4906,36 @@
    "us_listed": false,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $0.0291",
+   "source_url": ""
+  },
+  {
+   "company": "Pearl Diver Credit Company Inc.",
+   "ticker": "PDCC",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.13,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-01-30",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.13",
+   "source_url": ""
+  },
+  {
+   "company": "Pearl Diver Credit Company Inc.",
+   "ticker": "PDPA",
+   "exchange": "NYSE",
+   "security": "preferred",
+   "amount_per_share": 0.1667,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-01-30",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.1667",
    "source_url": ""
   },
   {
@@ -10126,6 +10081,36 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-30 $0.57",
+   "source_url": ""
+  },
+  {
+   "company": "Pearl Diver Credit Company Inc.",
+   "ticker": "PDCC",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.13,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-01",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.13",
+   "source_url": ""
+  },
+  {
+   "company": "Pearl Diver Credit Company Inc.",
+   "ticker": "PDPA",
+   "exchange": "NYSE",
+   "security": "preferred",
+   "amount_per_share": 0.1667,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-01",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.1667",
    "source_url": ""
   },
   {
@@ -16744,6 +16729,21 @@
    "source_url": ""
   },
   {
+   "company": "Espey Mfg. & Electronics Corp.",
+   "ticker": "ESP",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.25,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-29",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-28 $0.25",
+   "source_url": ""
+  },
+  {
    "company": "FIDELITY NATIONAL INFORMATION SERVICES, INC.",
    "ticker": "FIS",
    "exchange": "NYSE",
@@ -18000,7 +18000,7 @@
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-09-30 $0.115",
+   "basis": "last confirmed 2026-12-30 $0.115",
    "source_url": ""
   },
   {
@@ -18331,6 +18331,36 @@
    "us_listed": false,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $0.0291",
+   "source_url": ""
+  },
+  {
+   "company": "Pearl Diver Credit Company Inc.",
+   "ticker": "PDCC",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.13,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-31",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.13",
+   "source_url": ""
+  },
+  {
+   "company": "Pearl Diver Credit Company Inc.",
+   "ticker": "PDPA",
+   "exchange": "NYSE",
+   "security": "preferred",
+   "amount_per_share": 0.1667,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-31",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.1667",
    "source_url": ""
   },
   {
@@ -19696,6 +19726,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-01 $0.07",
+   "source_url": ""
+  },
+  {
+   "company": "Ross Stores, Inc.",
+   "ticker": "ROST",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.445,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-01",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.445",
    "source_url": ""
   },
   {
@@ -21499,6 +21544,21 @@
    "source_url": ""
   },
   {
+   "company": "Virco Mfg. Corporation",
+   "ticker": "VIRC",
+   "exchange": "NASDAQ",
+   "security": "common",
+   "amount_per_share": 0.025,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-09",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-08 $0.025",
+   "source_url": ""
+  },
+  {
    "company": "Weyco Group, Inc.",
    "ticker": "WEYS",
    "exchange": "Nasdaq",
@@ -21600,7 +21660,7 @@
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-10-13 $0.17",
+   "basis": "last confirmed 2027-01-12 $0.17",
    "source_url": ""
   },
   {
@@ -21736,21 +21796,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-15 $0.31",
-   "source_url": ""
-  },
-  {
-   "company": "Essential Properties Realty Trust, Inc.",
-   "ticker": "EPRT",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.32,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-14",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-14 $0.32",
    "source_url": ""
   },
   {
@@ -22189,6 +22234,21 @@
    "source_url": ""
   },
   {
+   "company": "Essential Properties Realty Trust, Inc.",
+   "ticker": "EPRT",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.33,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-14 $0.33",
+   "source_url": ""
+  },
+  {
    "company": "Energy Services of America Corporation",
    "ticker": "ESOA",
    "exchange": "The Nasdaq Stock Market LLC",
@@ -22306,21 +22366,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-15 $0.06",
-   "source_url": ""
-  },
-  {
-   "company": "Korn Ferry",
-   "ticker": "KFY",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.55,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-15",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-15 $0.55",
    "source_url": ""
   },
   {
@@ -22486,21 +22531,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-15 $1.2",
-   "source_url": ""
-  },
-  {
-   "company": "Raymond James Financial, Inc.",
-   "ticker": "RJF",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.54,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-15",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-15 $0.54",
    "source_url": ""
   },
   {
@@ -23059,6 +23089,21 @@
    "source_url": ""
   },
   {
+   "company": "Korn Ferry",
+   "ticker": "KFY",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.55,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.55",
+   "source_url": ""
+  },
+  {
    "company": "Kite Realty Group Trust",
    "ticker": "KRG",
    "exchange": "NYSE",
@@ -23176,6 +23221,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-15 $0.45",
+   "source_url": ""
+  },
+  {
+   "company": "Raymond James Financial, Inc.",
+   "ticker": "RJF",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.6,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.6",
    "source_url": ""
   },
   {
@@ -25624,6 +25684,36 @@
    "source_url": ""
   },
   {
+   "company": "Pearl Diver Credit Company Inc.",
+   "ticker": "PDCC",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.13,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-30",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.13",
+   "source_url": ""
+  },
+  {
+   "company": "Pearl Diver Credit Company Inc.",
+   "ticker": "PDPA",
+   "exchange": "NYSE",
+   "security": "preferred",
+   "amount_per_share": 0.1667,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-30",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.1667",
+   "source_url": ""
+  },
+  {
    "company": "John Hancock Premium Dividend Fund",
    "ticker": "PDT",
    "exchange": "",
@@ -26491,6 +26581,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-02-03 $1.25",
+   "source_url": ""
+  },
+  {
+   "company": "West Pharmaceutical Services, Inc.",
+   "ticker": "WST",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.26,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-05-05",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-03 $0.26",
    "source_url": ""
   },
   {
@@ -31069,6 +31174,36 @@
    "source_url": ""
   },
   {
+   "company": "Pearl Diver Credit Company Inc.",
+   "ticker": "PDCC",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.13,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-05-30",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.13",
+   "source_url": ""
+  },
+  {
+   "company": "Pearl Diver Credit Company Inc.",
+   "ticker": "PDPA",
+   "exchange": "NYSE",
+   "security": "preferred",
+   "amount_per_share": 0.1667,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-05-30",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.1667",
+   "source_url": ""
+  },
+  {
    "company": "John Hancock Premium Dividend Fund",
    "ticker": "PDT",
    "exchange": "",
@@ -33661,6 +33796,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-09 $0.31",
+   "source_url": ""
+  },
+  {
+   "company": "ELI LILLY AND COMPANY",
+   "ticker": "LLY",
+   "exchange": "New York Stock Exchange",
+   "security": "common",
+   "amount_per_share": 1.99,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-09",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-10 $1.99",
    "source_url": ""
   },
   {
@@ -38359,6 +38509,21 @@
    "source_url": ""
   },
   {
+   "company": "Espey Mfg. & Electronics Corp.",
+   "ticker": "ESP",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.25,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-28",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-28 $0.25",
+   "source_url": ""
+  },
+  {
    "company": "FIDELITY NATIONAL INFORMATION SERVICES, INC.",
    "ticker": "FIS",
    "exchange": "NYSE",
@@ -39229,6 +39394,36 @@
    "source_url": ""
   },
   {
+   "company": "Pearl Diver Credit Company Inc.",
+   "ticker": "PDCC",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.13,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-29",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.13",
+   "source_url": ""
+  },
+  {
+   "company": "Pearl Diver Credit Company Inc.",
+   "ticker": "PDPA",
+   "exchange": "NYSE",
+   "security": "preferred",
+   "amount_per_share": 0.1667,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-29",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.1667",
+   "source_url": ""
+  },
+  {
    "company": "John Hancock Premium Dividend Fund",
    "ticker": "PDT",
    "exchange": "",
@@ -39885,7 +40080,7 @@
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-09-30 $0.115",
+   "basis": "last confirmed 2026-12-30 $0.115",
    "source_url": ""
   },
   {
@@ -41191,6 +41386,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-01 $0.07",
+   "source_url": ""
+  },
+  {
+   "company": "Ross Stores, Inc.",
+   "ticker": "ROST",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.445,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-01",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.445",
    "source_url": ""
   },
   {
@@ -43009,6 +43219,21 @@
    "source_url": ""
   },
   {
+   "company": "Virco Mfg. Corporation",
+   "ticker": "VIRC",
+   "exchange": "NASDAQ",
+   "security": "common",
+   "amount_per_share": 0.025,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-09",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-08 $0.025",
+   "source_url": ""
+  },
+  {
    "company": "Weyco Group, Inc.",
    "ticker": "WEYS",
    "exchange": "Nasdaq",
@@ -43185,7 +43410,7 @@
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-10-13 $0.17",
+   "basis": "last confirmed 2027-01-12 $0.17",
    "source_url": ""
   },
   {
@@ -43336,21 +43561,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-14 $0.16",
-   "source_url": ""
-  },
-  {
-   "company": "Essential Properties Realty Trust, Inc.",
-   "ticker": "EPRT",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.32,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-14",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-14 $0.32",
    "source_url": ""
   },
   {
@@ -43759,6 +43969,21 @@
    "source_url": ""
   },
   {
+   "company": "Essential Properties Realty Trust, Inc.",
+   "ticker": "EPRT",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.33,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-14 $0.33",
+   "source_url": ""
+  },
+  {
    "company": "Energy Services of America Corporation",
    "ticker": "ESOA",
    "exchange": "The Nasdaq Stock Market LLC",
@@ -43846,21 +44071,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-15 $0.06",
-   "source_url": ""
-  },
-  {
-   "company": "Korn Ferry",
-   "ticker": "KFY",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.55,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-15",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-15 $0.55",
    "source_url": ""
   },
   {
@@ -44026,21 +44236,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-15 $1.2",
-   "source_url": ""
-  },
-  {
-   "company": "Raymond James Financial, Inc.",
-   "ticker": "RJF",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.54,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-15",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-15 $0.54",
    "source_url": ""
   },
   {
@@ -44614,6 +44809,21 @@
    "source_url": ""
   },
   {
+   "company": "Korn Ferry",
+   "ticker": "KFY",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.55,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.55",
+   "source_url": ""
+  },
+  {
    "company": "Kite Realty Group Trust",
    "ticker": "KRG",
    "exchange": "NYSE",
@@ -44731,6 +44941,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-15 $0.45",
+   "source_url": ""
+  },
+  {
+   "company": "Raymond James Financial, Inc.",
+   "ticker": "RJF",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.6,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.6",
    "source_url": ""
   },
   {
@@ -46864,6 +47089,36 @@
    "source_url": ""
   },
   {
+   "company": "Pearl Diver Credit Company Inc.",
+   "ticker": "PDCC",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.13,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-29",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.13",
+   "source_url": ""
+  },
+  {
+   "company": "Pearl Diver Credit Company Inc.",
+   "ticker": "PDPA",
+   "exchange": "NYSE",
+   "security": "preferred",
+   "amount_per_share": 0.1667,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-29",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.1667",
+   "source_url": ""
+  },
+  {
    "company": "John Hancock Premium Dividend Fund",
    "ticker": "PDT",
    "exchange": "",
@@ -48001,6 +48256,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-02-03 $1.25",
+   "source_url": ""
+  },
+  {
+   "company": "West Pharmaceutical Services, Inc.",
+   "ticker": "WST",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.26,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-08-04",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-03 $0.26",
    "source_url": ""
   },
   {
@@ -52534,6 +52804,36 @@
    "source_url": ""
   },
   {
+   "company": "Pearl Diver Credit Company Inc.",
+   "ticker": "PDCC",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.13,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-08-28",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.13",
+   "source_url": ""
+  },
+  {
+   "company": "Pearl Diver Credit Company Inc.",
+   "ticker": "PDPA",
+   "exchange": "NYSE",
+   "security": "preferred",
+   "amount_per_share": 0.1667,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-08-28",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.1667",
+   "source_url": ""
+  },
+  {
    "company": "John Hancock Premium Dividend Fund",
    "ticker": "PDT",
    "exchange": "",
@@ -55126,6 +55426,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-09 $0.31",
+   "source_url": ""
+  },
+  {
+   "company": "ELI LILLY AND COMPANY",
+   "ticker": "LLY",
+   "exchange": "New York Stock Exchange",
+   "security": "common",
+   "amount_per_share": 1.99,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-08",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-10 $1.99",
    "source_url": ""
   },
   {
@@ -60079,6 +60394,21 @@
    "source_url": ""
   },
   {
+   "company": "Espey Mfg. & Electronics Corp.",
+   "ticker": "ESP",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.25,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-27",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-28 $0.25",
+   "source_url": ""
+  },
+  {
    "company": "FIDELITY NATIONAL INFORMATION SERVICES, INC.",
    "ticker": "FIS",
    "exchange": "NYSE",
@@ -60466,6 +60796,36 @@
    "us_listed": false,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $0.0291",
+   "source_url": ""
+  },
+  {
+   "company": "Pearl Diver Credit Company Inc.",
+   "ticker": "PDCC",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.13,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-27",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.13",
+   "source_url": ""
+  },
+  {
+   "company": "Pearl Diver Credit Company Inc.",
+   "ticker": "PDPA",
+   "exchange": "NYSE",
+   "security": "preferred",
+   "amount_per_share": 0.1667,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-27",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.1667",
    "source_url": ""
   },
   {
@@ -61275,7 +61635,7 @@
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-09-30 $0.115",
+   "basis": "last confirmed 2026-12-30 $0.115",
    "source_url": ""
   },
   {
@@ -62566,6 +62926,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-01 $0.07",
+   "source_url": ""
+  },
+  {
+   "company": "Ross Stores, Inc.",
+   "ticker": "ROST",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.445,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-30",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.445",
    "source_url": ""
   },
   {
@@ -64354,6 +64729,21 @@
    "source_url": ""
   },
   {
+   "company": "Virco Mfg. Corporation",
+   "ticker": "VIRC",
+   "exchange": "NASDAQ",
+   "security": "common",
+   "amount_per_share": 0.025,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-08",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-08 $0.025",
+   "source_url": ""
+  },
+  {
    "company": "Weyco Group, Inc.",
    "ticker": "WEYS",
    "exchange": "Nasdaq",
@@ -64620,7 +65010,7 @@
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-10-13 $0.17",
+   "basis": "last confirmed 2027-01-12 $0.17",
    "source_url": ""
   },
   {
@@ -64741,21 +65131,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-14 $0.16",
-   "source_url": ""
-  },
-  {
-   "company": "Essential Properties Realty Trust, Inc.",
-   "ticker": "EPRT",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.32,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-13",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-14 $0.32",
    "source_url": ""
   },
   {
@@ -65134,6 +65509,21 @@
    "source_url": ""
   },
   {
+   "company": "Essential Properties Realty Trust, Inc.",
+   "ticker": "EPRT",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.33,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-14",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-14 $0.33",
+   "source_url": ""
+  },
+  {
    "company": "Energy Services of America Corporation",
    "ticker": "ESOA",
    "exchange": "The Nasdaq Stock Market LLC",
@@ -65236,21 +65626,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-15 $0.06",
-   "source_url": ""
-  },
-  {
-   "company": "Korn Ferry",
-   "ticker": "KFY",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.55,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-14",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-15 $0.55",
    "source_url": ""
   },
   {
@@ -65401,21 +65776,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-15 $1.2",
-   "source_url": ""
-  },
-  {
-   "company": "Raymond James Financial, Inc.",
-   "ticker": "RJF",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.54,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-14",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-15 $0.54",
    "source_url": ""
   },
   {
@@ -65974,6 +66334,21 @@
    "source_url": ""
   },
   {
+   "company": "Korn Ferry",
+   "ticker": "KFY",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.55,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.55",
+   "source_url": ""
+  },
+  {
    "company": "Kite Realty Group Trust",
    "ticker": "KRG",
    "exchange": "NYSE",
@@ -66091,6 +66466,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-15 $0.45",
+   "source_url": ""
+  },
+  {
+   "company": "Raymond James Financial, Inc.",
+   "ticker": "RJF",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.6,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.6",
    "source_url": ""
   },
   {
@@ -68164,6 +68554,36 @@
    "source_url": ""
   },
   {
+   "company": "Pearl Diver Credit Company Inc.",
+   "ticker": "PDCC",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.13,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-27",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.13",
+   "source_url": ""
+  },
+  {
+   "company": "Pearl Diver Credit Company Inc.",
+   "ticker": "PDPA",
+   "exchange": "NYSE",
+   "security": "preferred",
+   "amount_per_share": 0.1667,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-27",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.1667",
+   "source_url": ""
+  },
+  {
    "company": "John Hancock Premium Dividend Fund",
    "ticker": "PDT",
    "exchange": "",
@@ -69361,6 +69781,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-02-03 $1.25",
+   "source_url": ""
+  },
+  {
+   "company": "West Pharmaceutical Services, Inc.",
+   "ticker": "WST",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.26,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-11-03",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-03 $0.26",
    "source_url": ""
   },
   {
@@ -73789,6 +74224,36 @@
    "source_url": ""
   },
   {
+   "company": "Pearl Diver Credit Company Inc.",
+   "ticker": "PDCC",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.13,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-11-26",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.13",
+   "source_url": ""
+  },
+  {
+   "company": "Pearl Diver Credit Company Inc.",
+   "ticker": "PDPA",
+   "exchange": "NYSE",
+   "security": "preferred",
+   "amount_per_share": 0.1667,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-11-26",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.1667",
+   "source_url": ""
+  },
+  {
    "company": "John Hancock Premium Dividend Fund",
    "ticker": "PDT",
    "exchange": "",
@@ -76531,6 +76996,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-09 $0.31",
+   "source_url": ""
+  },
+  {
+   "company": "ELI LILLY AND COMPANY",
+   "ticker": "LLY",
+   "exchange": "New York Stock Exchange",
+   "security": "common",
+   "amount_per_share": 1.99,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-08",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-10 $1.99",
    "source_url": ""
   },
   {

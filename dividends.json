@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08 06:17",
+ "updatedAt": "2026-12-08 09:32",
  "source": "company press releases via GNW/PRN newswires",
  "items": [
   {
@@ -73641,6 +73641,21 @@
    "collected_at": "2026-11-24 09:17"
   },
   {
+   "company": "Espey Mfg. & Electronics Corp.",
+   "exchange": "NYSE",
+   "ticker": "ESP",
+   "security": "common",
+   "amount_per_share": 0.25,
+   "currency": "USD",
+   "record_date": "2026-12-18",
+   "payable_date": "2026-12-28",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/33533/000207709626000373/ea031469501ex99-1.htm",
+   "collected_at": "2026-12-08 09:19"
+  },
+  {
    "company": "FIDELITY NATIONAL INFORMATION SERVICES, INC.",
    "exchange": "NYSE",
    "ticker": "FIS",
@@ -74494,6 +74509,21 @@
    "wire": "EDGAR",
    "source_url": "https://www.sec.gov/Archives/edgar/data/886982/000088698226000532/gs-20260930.htm",
    "collected_at": "2026-11-03 09:29"
+  },
+  {
+   "company": "Hooker Furnishings Corporation",
+   "exchange": "Nasdaq-GS",
+   "ticker": "HOFT",
+   "security": "common",
+   "amount_per_share": 0.115,
+   "currency": "USD",
+   "record_date": "2026-12-18",
+   "payable_date": "2026-12-30",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1077688/000117184326007945/exh_991.htm",
+   "collected_at": "2026-12-08 09:17"
   },
   {
    "company": "Jackson Financial Inc.",
@@ -75756,6 +75786,36 @@
    "collected_at": "2026-11-04 09:37"
   },
   {
+   "company": "Pearl Diver Credit Company Inc.",
+   "exchange": "NYSE",
+   "ticker": "PDCC",
+   "security": "common",
+   "amount_per_share": 0.13,
+   "currency": "USD",
+   "record_date": "2026-12-17",
+   "payable_date": "2026-12-31",
+   "frequency": "monthly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/pearl-diver-credit-company-inc-declares-monthly-dividends-302959604.html",
+   "collected_at": "2026-12-08 09:17"
+  },
+  {
+   "company": "Pearl Diver Credit Company Inc.",
+   "exchange": "NYSE",
+   "ticker": "PDPA",
+   "security": "preferred",
+   "amount_per_share": 0.1667,
+   "currency": "USD",
+   "record_date": "2026-12-17",
+   "payable_date": "2026-12-31",
+   "frequency": "monthly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/pearl-diver-credit-company-inc-declares-monthly-dividends-302959604.html",
+   "collected_at": "2026-12-08 09:17"
+  },
+  {
    "company": "John Hancock Premium Dividend Fund",
    "exchange": null,
    "ticker": "PDT",
@@ -75904,6 +75964,21 @@
    "wire": "PRN",
    "source_url": "https://www.prnewswire.com/news-releases/cohen--steers-closed-end-funds-declare-distributions-for-october-november-and-december-2026-302886752.html",
    "collected_at": "2026-09-23 06:18"
+  },
+  {
+   "company": "Ross Stores, Inc.",
+   "exchange": "Nasdaq",
+   "ticker": "ROST",
+   "security": "common",
+   "amount_per_share": 0.445,
+   "currency": "USD",
+   "record_date": null,
+   "payable_date": "2026-12-31",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/745732/000074573226000050/rost-20261031.htm",
+   "collected_at": "2026-12-08 09:22"
   },
   {
    "company": "Redwood Trust, Inc.",
@@ -77916,6 +77991,21 @@
    "collected_at": "2026-11-05 09:38"
   },
   {
+   "company": "Virco Mfg. Corporation",
+   "exchange": "NASDAQ",
+   "ticker": "VIRC",
+   "security": "common",
+   "amount_per_share": 0.025,
+   "currency": "USD",
+   "record_date": "2026-12-18",
+   "payable_date": "2027-01-08",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/751365/000162828026077670/exhibit991q310312026pressr.htm",
+   "collected_at": "2026-12-08 09:17"
+  },
+  {
    "company": "Weyco Group, Inc.",
    "exchange": "Nasdaq",
    "ticker": "WEYS",
@@ -78126,6 +78216,21 @@
    "collected_at": "2026-11-05 21:17"
   },
   {
+   "company": "Benchmark Electronics, Inc.",
+   "exchange": "NYSE",
+   "ticker": "BHE",
+   "security": "common",
+   "amount_per_share": 0.17,
+   "currency": "USD",
+   "record_date": "2026-12-31",
+   "payable_date": "2027-01-12",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/863436/000119312526489836/bhe-ex99_1.htm",
+   "collected_at": "2026-12-08 09:24"
+  },
+  {
    "company": "Schneider National, Inc.",
    "exchange": "NYSE",
    "ticker": "SNDR",
@@ -78214,6 +78319,21 @@
    "wire": "PRN",
    "source_url": "https://www.prnewswire.com/news-releases/diamondrock-hospitality-declares-fourth-quarter-dividend-302955840.html",
    "collected_at": "2026-12-03 06:17"
+  },
+  {
+   "company": "Essential Properties Realty Trust, Inc.",
+   "exchange": "NYSE",
+   "ticker": "EPRT",
+   "security": "common",
+   "amount_per_share": 0.33,
+   "currency": "USD",
+   "record_date": "2026-12-31",
+   "payable_date": "2027-01-14",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1728951/000172895126000083/ex991-dividendq42026.htm",
+   "collected_at": "2026-12-08 09:17"
   },
   {
    "company": "Regal Rexnord Corporation",
@@ -78921,6 +79041,21 @@
    "collected_at": "2026-11-20 09:29"
   },
   {
+   "company": "Korn Ferry",
+   "exchange": "NYSE",
+   "ticker": "KFY",
+   "security": "common",
+   "amount_per_share": 0.55,
+   "currency": "USD",
+   "record_date": "2026-12-18",
+   "payable_date": "2027-01-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/56679/000005667926000039/kfy-20261031xex991q2fy27di.htm",
+   "collected_at": "2026-12-08 09:19"
+  },
+  {
    "company": "Kimco Realty Corporation",
    "exchange": "NYSE",
    "ticker": "KIM",
@@ -79144,6 +79279,21 @@
    "wire": "EDGAR",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1571283/000157128326000064/rexr-20260930.htm",
    "collected_at": "2026-10-28 09:34"
+  },
+  {
+   "company": "Raymond James Financial, Inc.",
+   "exchange": "NYSE",
+   "ticker": "RJF",
+   "security": "common",
+   "amount_per_share": 0.6,
+   "currency": "USD",
+   "record_date": "2027-01-04",
+   "payable_date": "2027-01-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/720005/000072000526000091/ex991_rjf20261202prdivandr.htm",
+   "collected_at": "2026-12-08 09:17"
   },
   {
    "company": "Redwood Trust, Inc.",
@@ -80076,6 +80226,21 @@
    "collected_at": "2026-11-14 09:17"
   },
   {
+   "company": "West Pharmaceutical Services, Inc.",
+   "exchange": "NYSE",
+   "ticker": "WST",
+   "security": "common",
+   "amount_per_share": 0.26,
+   "currency": "USD",
+   "record_date": "2027-01-27",
+   "payable_date": "2027-02-03",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/west-declares-quarterly-dividend-302959687.html",
+   "collected_at": "2026-12-08 09:17"
+  },
+  {
    "company": "General Dynamics",
    "exchange": "NYSE",
    "ticker": "GD",
@@ -80826,6 +80991,21 @@
    "collected_at": "2026-11-05 21:17"
   },
   {
+   "company": "ELI LILLY AND COMPANY",
+   "exchange": "New York Stock Exchange",
+   "ticker": "LLY",
+   "security": "common",
+   "amount_per_share": 1.99,
+   "currency": "USD",
+   "record_date": "2027-02-12",
+   "payable_date": "2027-03-10",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000127/lly-20261207.htm",
+   "collected_at": "2026-12-08 09:18"
+  },
+  {
    "company": "CenterPoint Energy, Inc.",
    "exchange": "NYSE",
    "ticker": "CNP",
@@ -81051,5 +81231,5 @@
    "collected_at": "2026-11-06 09:37"
   }
  ],
- "count": 5424
+ "count": 5436
 }
