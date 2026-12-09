@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-09 06:17",
+ "updatedAt": "2026-12-09 09:32",
  "note": "Estimated from each company's own confirmed declaration history. Amounts = most recent declared amount. Not declarations.",
- "count": 5175,
+ "count": 5180,
  "items": [
   {
    "company": "HNI Corporation",
@@ -1039,21 +1039,6 @@
    "source_url": ""
   },
   {
-   "company": "Lamar Advertising Company",
-   "ticker": "LAMR",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 1.65,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2026-12-30",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-09-30 $1.65",
-   "source_url": ""
-  },
-  {
    "company": "MFA Financial, Inc.",
    "ticker": "MFA",
    "exchange": "NYSE",
@@ -1756,21 +1741,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-07 $0.0066",
-   "source_url": ""
-  },
-  {
-   "company": "ONE LIBERTY PROPERTIES INC",
-   "ticker": "OLP",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.45,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-05",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-06 $0.45",
    "source_url": ""
   },
   {
@@ -3049,21 +3019,6 @@
    "source_url": ""
   },
   {
-   "company": "Shoe Station Group, Inc.",
-   "ticker": "SHOE",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.17,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-18",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-07-20 $0.17",
-   "source_url": ""
-  },
-  {
    "company": "AMKOR TECHNOLOGY, INC.",
    "ticker": "AMKR",
    "exchange": "Nasdaq",
@@ -3136,6 +3091,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-07-21 $9.0",
+   "source_url": ""
+  },
+  {
+   "company": "Shoe Station Group, Inc.",
+   "ticker": "SHOE",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.17,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-01-19",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-10-20 $0.17",
    "source_url": ""
   },
   {
@@ -6481,21 +6451,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-13 $1.03",
-   "source_url": ""
-  },
-  {
-   "company": "TXNM Energy, Inc.",
-   "ticker": "TXNM",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.4225,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-02-12",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-13 $0.4225",
    "source_url": ""
   },
   {
@@ -12049,21 +12004,6 @@
    "source_url": ""
   },
   {
-   "company": "Landstar System, Inc.",
-   "ticker": "LSTR",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.44,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-03-09",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-08 $0.44",
-   "source_url": ""
-  },
-  {
    "company": "Microchip Technology Incorporated",
    "ticker": "MCHP",
    "exchange": "NASDAQ",
@@ -12736,21 +12676,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-10 $0.05",
-   "source_url": ""
-  },
-  {
-   "company": "Amgen",
-   "ticker": "AMGN",
-   "exchange": "NASDAQ",
-   "security": "common",
-   "amount_per_share": 2.52,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-03-12",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-11 $2.52",
    "source_url": ""
   },
   {
@@ -16144,6 +16069,21 @@
    "source_url": ""
   },
   {
+   "company": "Designer Brands Inc.",
+   "ticker": "DBI",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.05,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-23",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-22 $0.05",
+   "source_url": ""
+  },
+  {
    "company": "Donaldson Company, Inc.",
    "ticker": "DCI",
    "exchange": "NYSE",
@@ -18109,21 +18049,6 @@
    "source_url": ""
   },
   {
-   "company": "Lamar Advertising Company",
-   "ticker": "LAMR",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 1.65,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-03-31",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-09-30 $1.65",
-   "source_url": ""
-  },
-  {
    "company": "LTC PROPERTIES INC",
    "ticker": "LTC",
    "exchange": "NYSE",
@@ -19291,6 +19216,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $0.01",
+   "source_url": ""
+  },
+  {
+   "company": "Lamar Advertising Company",
+   "ticker": "LAMR",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 1.65,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-01",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $1.65",
    "source_url": ""
   },
   {
@@ -20809,21 +20749,6 @@
    "source_url": ""
   },
   {
-   "company": "ONE LIBERTY PROPERTIES INC",
-   "ticker": "OLP",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.45,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-06",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-06 $0.45",
-   "source_url": ""
-  },
-  {
    "company": "Restaurant Brands International Inc.",
    "ticker": "QSR",
    "exchange": "NYSE",
@@ -21091,6 +21016,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-06 $0.34",
+   "source_url": ""
+  },
+  {
+   "company": "One Liberty Properties, Inc.",
+   "ticker": "OLP",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.45,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-07",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-06 $0.45",
    "source_url": ""
   },
   {
@@ -21511,6 +21451,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-08 $0.53",
+   "source_url": ""
+  },
+  {
+   "company": "Sunbelt Rentals Holdings, Inc.",
+   "ticker": "SUNB",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.3,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-09",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-08 $0.3",
    "source_url": ""
   },
   {
@@ -23539,21 +23494,6 @@
    "source_url": ""
   },
   {
-   "company": "Shoe Station Group, Inc.",
-   "ticker": "SHOE",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.17,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-19",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-07-20 $0.17",
-   "source_url": ""
-  },
-  {
    "company": "AMKOR TECHNOLOGY, INC.",
    "ticker": "AMKR",
    "exchange": "Nasdaq",
@@ -23776,6 +23716,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-19 $0.4",
+   "source_url": ""
+  },
+  {
+   "company": "Shoe Station Group, Inc.",
+   "ticker": "SHOE",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.17,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-20",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-10-20 $0.17",
    "source_url": ""
   },
   {
@@ -24751,6 +24706,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-30 $0.3425",
+   "source_url": ""
+  },
+  {
+   "company": "Barnes & Noble Education, Inc.",
+   "ticker": "BNED",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.1,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-29",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-28 $0.1",
    "source_url": ""
   },
   {
@@ -27773,14 +27743,14 @@
    "ticker": "TXNM",
    "exchange": "NYSE",
    "security": "common",
-   "amount_per_share": 0.4225,
+   "amount_per_share": 0.435175,
    "currency": "USD",
    "record_date": "",
    "payable_date": "2027-05-14",
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-13 $0.4225",
+   "basis": "last confirmed 2027-02-12 $0.435175",
    "source_url": ""
   },
   {
@@ -32974,6 +32944,21 @@
    "source_url": ""
   },
   {
+   "company": "Amgen",
+   "ticker": "AMGN",
+   "exchange": "NASDAQ",
+   "security": "common",
+   "amount_per_share": 2.64,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-04",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-05 $2.64",
+   "source_url": ""
+  },
+  {
    "company": "Barrett Business Services, Inc.",
    "ticker": "BBSI",
    "exchange": "Nasdaq",
@@ -33559,21 +33544,6 @@
    "source_url": ""
   },
   {
-   "company": "Landstar System, Inc.",
-   "ticker": "LSTR",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.44,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-06-08",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-08 $0.44",
-   "source_url": ""
-  },
-  {
    "company": "Microchip Technology Incorporated",
    "ticker": "MCHP",
    "exchange": "NASDAQ",
@@ -33826,6 +33796,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-03-10 $1.99",
+   "source_url": ""
+  },
+  {
+   "company": "Landstar System, Inc.",
+   "ticker": "LSTR",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.5,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-09",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-10 $0.5",
    "source_url": ""
   },
   {
@@ -34291,21 +34276,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-13 $0.271",
-   "source_url": ""
-  },
-  {
-   "company": "Amgen",
-   "ticker": "AMGN",
-   "exchange": "NASDAQ",
-   "security": "common",
-   "amount_per_share": 2.52,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-06-11",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-11 $2.52",
    "source_url": ""
   },
   {
@@ -37819,6 +37789,21 @@
    "source_url": ""
   },
   {
+   "company": "Designer Brands Inc.",
+   "ticker": "DBI",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.05,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-22",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-22 $0.05",
+   "source_url": ""
+  },
+  {
    "company": "Donaldson Company, Inc.",
    "ticker": "DCI",
    "exchange": "NYSE",
@@ -40159,21 +40144,6 @@
    "source_url": ""
   },
   {
-   "company": "Lamar Advertising Company",
-   "ticker": "LAMR",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 1.65,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-06-30",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-09-30 $1.65",
-   "source_url": ""
-  },
-  {
    "company": "MFA Financial, Inc.",
    "ticker": "MFA",
    "exchange": "NYSE",
@@ -41026,6 +40996,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $0.01",
+   "source_url": ""
+  },
+  {
+   "company": "Lamar Advertising Company",
+   "ticker": "LAMR",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 1.65,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-01",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $1.65",
    "source_url": ""
   },
   {
@@ -42529,21 +42514,6 @@
    "source_url": ""
   },
   {
-   "company": "ONE LIBERTY PROPERTIES INC",
-   "ticker": "OLP",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.45,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-06",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-06 $0.45",
-   "source_url": ""
-  },
-  {
    "company": "Restaurant Brands International Inc.",
    "ticker": "QSR",
    "exchange": "NYSE",
@@ -42841,6 +42811,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-06 $0.34",
+   "source_url": ""
+  },
+  {
+   "company": "One Liberty Properties, Inc.",
+   "ticker": "OLP",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.45,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-07",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-06 $0.45",
    "source_url": ""
   },
   {
@@ -43231,6 +43216,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-08 $0.53",
+   "source_url": ""
+  },
+  {
+   "company": "Sunbelt Rentals Holdings, Inc.",
+   "ticker": "SUNB",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.3,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-09",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-08 $0.3",
    "source_url": ""
   },
   {
@@ -45394,21 +45394,6 @@
    "source_url": ""
   },
   {
-   "company": "Shoe Station Group, Inc.",
-   "ticker": "SHOE",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.17,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-19",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-07-20 $0.17",
-   "source_url": ""
-  },
-  {
    "company": "Thornburg Income Builder Opportunities Trust",
    "ticker": "TBLD",
    "exchange": "NASDAQ",
@@ -45556,6 +45541,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-22 $0.25",
+   "source_url": ""
+  },
+  {
+   "company": "Shoe Station Group, Inc.",
+   "ticker": "SHOE",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.17,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-20",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-10-20 $0.17",
    "source_url": ""
   },
   {
@@ -46771,6 +46771,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-30 $0.165",
+   "source_url": ""
+  },
+  {
+   "company": "Barnes & Noble Education, Inc.",
+   "ticker": "BNED",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.1,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-29",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-28 $0.1",
    "source_url": ""
   },
   {
@@ -49583,14 +49598,14 @@
    "ticker": "TXNM",
    "exchange": "NYSE",
    "security": "common",
-   "amount_per_share": 0.4225,
+   "amount_per_share": 0.435175,
    "currency": "USD",
    "record_date": "",
    "payable_date": "2027-08-13",
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-13 $0.4225",
+   "basis": "last confirmed 2027-02-12 $0.435175",
    "source_url": ""
   },
   {
@@ -54709,6 +54724,21 @@
    "source_url": ""
   },
   {
+   "company": "Amgen",
+   "ticker": "AMGN",
+   "exchange": "NASDAQ",
+   "security": "common",
+   "amount_per_share": 2.64,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-03",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-05 $2.64",
+   "source_url": ""
+  },
+  {
    "company": "Barrett Business Services, Inc.",
    "ticker": "BBSI",
    "exchange": "Nasdaq",
@@ -55249,21 +55279,6 @@
    "source_url": ""
   },
   {
-   "company": "Landstar System, Inc.",
-   "ticker": "LSTR",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.44,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-09-07",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-08 $0.44",
-   "source_url": ""
-  },
-  {
    "company": "Microchip Technology Incorporated",
    "ticker": "MCHP",
    "exchange": "NASDAQ",
@@ -55516,6 +55531,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-03-10 $1.99",
+   "source_url": ""
+  },
+  {
+   "company": "Landstar System, Inc.",
+   "ticker": "LSTR",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.5,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-08",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-10 $0.5",
    "source_url": ""
   },
   {
@@ -55981,21 +56011,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-10 $0.05",
-   "source_url": ""
-  },
-  {
-   "company": "Amgen",
-   "ticker": "AMGN",
-   "exchange": "NASDAQ",
-   "security": "common",
-   "amount_per_share": 2.52,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-09-10",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-11 $2.52",
    "source_url": ""
   },
   {
@@ -59464,6 +59479,21 @@
    "source_url": ""
   },
   {
+   "company": "Designer Brands Inc.",
+   "ticker": "DBI",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.05,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-21",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-22 $0.05",
+   "source_url": ""
+  },
+  {
    "company": "Donaldson Company, Inc.",
    "ticker": "DCI",
    "exchange": "NYSE",
@@ -61774,21 +61804,6 @@
    "source_url": ""
   },
   {
-   "company": "Lamar Advertising Company",
-   "ticker": "LAMR",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 1.65,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-09-29",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-09-30 $1.65",
-   "source_url": ""
-  },
-  {
    "company": "MFA Financial, Inc.",
    "ticker": "MFA",
    "exchange": "NYSE",
@@ -62626,6 +62641,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $0.01",
+   "source_url": ""
+  },
+  {
+   "company": "Lamar Advertising Company",
+   "ticker": "LAMR",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 1.65,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-30",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $1.65",
    "source_url": ""
   },
   {
@@ -64129,21 +64159,6 @@
    "source_url": ""
   },
   {
-   "company": "ONE LIBERTY PROPERTIES INC",
-   "ticker": "OLP",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.45,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-05",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-06 $0.45",
-   "source_url": ""
-  },
-  {
    "company": "Restaurant Brands International Inc.",
    "ticker": "QSR",
    "exchange": "NYSE",
@@ -64426,6 +64441,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-06 $0.34",
+   "source_url": ""
+  },
+  {
+   "company": "One Liberty Properties, Inc.",
+   "ticker": "OLP",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.45,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-06",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-06 $0.45",
    "source_url": ""
   },
   {
@@ -64801,6 +64831,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-08 $0.53",
+   "source_url": ""
+  },
+  {
+   "company": "Sunbelt Rentals Holdings, Inc.",
+   "ticker": "SUNB",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.3,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-08",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-08 $0.3",
    "source_url": ""
   },
   {
@@ -66979,21 +67024,6 @@
    "source_url": ""
   },
   {
-   "company": "Shoe Station Group, Inc.",
-   "ticker": "SHOE",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.17,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-18",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-07-20 $0.17",
-   "source_url": ""
-  },
-  {
    "company": "AMKOR TECHNOLOGY, INC.",
    "ticker": "AMKR",
    "exchange": "Nasdaq",
@@ -67141,6 +67171,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-23 $0.1534",
+   "source_url": ""
+  },
+  {
+   "company": "Shoe Station Group, Inc.",
+   "ticker": "SHOE",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.17,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-19",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-10-20 $0.17",
    "source_url": ""
   },
   {
@@ -68926,6 +68971,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-02 $0.08854",
+   "source_url": ""
+  },
+  {
+   "company": "Barnes & Noble Education, Inc.",
+   "ticker": "BNED",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.1,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-28",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-28 $0.1",
    "source_url": ""
   },
   {
@@ -71183,14 +71243,14 @@
    "ticker": "TXNM",
    "exchange": "NYSE",
    "security": "common",
-   "amount_per_share": 0.4225,
+   "amount_per_share": 0.435175,
    "currency": "USD",
    "record_date": "",
    "payable_date": "2027-11-12",
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-13 $0.4225",
+   "basis": "last confirmed 2027-02-12 $0.435175",
    "source_url": ""
   },
   {
@@ -76324,6 +76384,21 @@
    "source_url": ""
   },
   {
+   "company": "Amgen",
+   "ticker": "AMGN",
+   "exchange": "NASDAQ",
+   "security": "common",
+   "amount_per_share": 2.64,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-03",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-05 $2.64",
+   "source_url": ""
+  },
+  {
    "company": "Barrett Business Services, Inc.",
    "ticker": "BBSI",
    "exchange": "Nasdaq",
@@ -76864,21 +76939,6 @@
    "source_url": ""
   },
   {
-   "company": "Landstar System, Inc.",
-   "ticker": "LSTR",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.44,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-12-07",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-08 $0.44",
-   "source_url": ""
-  },
-  {
    "company": "Microchip Technology Incorporated",
    "ticker": "MCHP",
    "exchange": "NASDAQ",
@@ -77131,6 +77191,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-03-10 $1.99",
+   "source_url": ""
+  },
+  {
+   "company": "Landstar System, Inc.",
+   "ticker": "LSTR",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.5,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-08",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-10 $0.5",
    "source_url": ""
   },
   {

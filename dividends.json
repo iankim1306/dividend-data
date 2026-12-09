@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09 06:17",
+ "updatedAt": "2026-12-09 09:32",
  "source": "company press releases via GNW/PRN newswires",
  "items": [
   {
@@ -7737,6 +7737,21 @@
    "wire": "EDGAR",
    "source_url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104745/agx-20260731x10q.htm",
    "collected_at": "2026-09-03 09:29"
+  },
+  {
+   "company": "Dell Technologies Inc.",
+   "exchange": "NYSE",
+   "ticker": "DELL",
+   "security": "common",
+   "amount_per_share": 0.525,
+   "currency": "USD",
+   "record_date": "2025-10-21",
+   "payable_date": "2025-10-31",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000054/dell-20261030.htm",
+   "collected_at": "2026-12-09 09:24"
   },
   {
    "company": "Amplify CWP Enhanced Dividend Income ETF",
@@ -53401,6 +53416,21 @@
    "collected_at": "2026-09-18 06:18"
   },
   {
+   "company": "Shoe Station Group, Inc.",
+   "exchange": "Nasdaq",
+   "ticker": "SHOE",
+   "security": "common",
+   "amount_per_share": 0.17,
+   "currency": "USD",
+   "record_date": "2026-10-06",
+   "payable_date": "2026-10-20",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/895447/000119312526491007/shoe-20261031.htm",
+   "collected_at": "2026-12-09 09:25"
+  },
+  {
    "company": "Thornburg Income Builder Opportunities Trust",
    "exchange": "NASDAQ",
    "ticker": "TBLD",
@@ -73162,6 +73192,21 @@
    "collected_at": "2026-10-29 09:34"
   },
   {
+   "company": "Designer Brands Inc.",
+   "exchange": "NYSE",
+   "ticker": "DBI",
+   "security": "common",
+   "amount_per_share": 0.05,
+   "currency": "USD",
+   "record_date": "2026-12-09",
+   "payable_date": "2026-12-22",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1319947/000131994726000057/dsw-20261031.htm",
+   "collected_at": "2026-12-09 09:30"
+  },
+  {
    "company": "Donaldson Company, Inc.",
    "exchange": "NYSE",
    "ticker": "DCI",
@@ -75456,6 +75501,36 @@
    "collected_at": "2026-11-10 09:25"
   },
   {
+   "company": "Lamar Advertising Company",
+   "exchange": "Nasdaq",
+   "ticker": "LAMR",
+   "security": "common",
+   "amount_per_share": 1.65,
+   "currency": "USD",
+   "record_date": "2026-12-21",
+   "payable_date": "2026-12-31",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1090425/000119312526491037/d204517dex991.htm",
+   "collected_at": "2026-12-09 09:17"
+  },
+  {
+   "company": "Lamar Advertising Company",
+   "exchange": "Nasdaq",
+   "ticker": "LAMR",
+   "security": "common",
+   "amount_per_share": 0.4,
+   "currency": "USD",
+   "record_date": "2026-12-21",
+   "payable_date": "2026-12-31",
+   "frequency": "special",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1090425/000119312526491037/d204517dex991.htm",
+   "collected_at": "2026-12-09 09:17"
+  },
+  {
    "company": "Leidos Holdings, Inc.",
    "exchange": "NYSE",
    "ticker": "LDOS",
@@ -77706,6 +77781,21 @@
    "collected_at": "2026-12-05 09:30"
   },
   {
+   "company": "One Liberty Properties, Inc.",
+   "exchange": "NYSE",
+   "ticker": "OLP",
+   "security": "common",
+   "amount_per_share": 0.45,
+   "currency": "USD",
+   "record_date": "2026-12-22",
+   "payable_date": "2027-01-06",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/712770/000121390026127665/ea031475501ex99-2.htm",
+   "collected_at": "2026-12-09 09:21"
+  },
+  {
    "company": "PepsiCo, Inc.",
    "exchange": "NASDAQ",
    "ticker": "PEP",
@@ -78004,6 +78094,21 @@
    "wire": "PRN",
    "source_url": "https://www.prnewswire.com/news-releases/steel-dynamics-announces-additional-3-0-billion-share-repurchase-authorization-and-fourth-quarter-2026-cash-dividend-302933762.html",
    "collected_at": "2026-11-10 09:17"
+  },
+  {
+   "company": "Sunbelt Rentals Holdings, Inc.",
+   "exchange": "NYSE",
+   "ticker": "SUNB",
+   "security": "common",
+   "amount_per_share": 0.3,
+   "currency": "USD",
+   "record_date": "2026-12-18",
+   "payable_date": "2027-01-08",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2083785/000162828026077802/sunbeltpressrelease-q2fy27.htm",
+   "collected_at": "2026-12-09 09:18"
   },
   {
    "company": "Terreno Realty Corporation",
@@ -80016,6 +80121,21 @@
    "collected_at": "2026-12-04 09:23"
   },
   {
+   "company": "Barnes & Noble Education, Inc.",
+   "exchange": "NYSE",
+   "ticker": "BNED",
+   "security": "common",
+   "amount_per_share": 0.1,
+   "currency": "USD",
+   "record_date": "2027-01-12",
+   "payable_date": "2027-01-28",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1634117/000163411726000124/exhibit991-fy27ytdq2earnin.htm",
+   "collected_at": "2026-12-09 09:17"
+  },
+  {
    "company": "Simpson Manufacturing Co., Inc.",
    "exchange": "NYSE",
    "ticker": "SSD",
@@ -80509,6 +80629,21 @@
    "wire": "PRN",
    "source_url": "https://www.prnewswire.com/news-releases/main-street-announces-first-quarter-2027-regular-monthly-dividends-including-a-monthly-dividend-increase-and-supplemental-dividend-payable-in-december-2026-302927197.html",
    "collected_at": "2026-11-03 21:17"
+  },
+  {
+   "company": "TXNM Energy, Inc.",
+   "exchange": "NYSE",
+   "ticker": "TXNM",
+   "security": "common",
+   "amount_per_share": 0.435175,
+   "currency": "USD",
+   "record_date": "2027-01-29",
+   "payable_date": "2027-02-12",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/txnm-energy-board-increases-annual-common-stock-dividend-and-declares-quarterly-dividend-payment-302961008.html",
+   "collected_at": "2026-12-09 09:17"
   },
   {
    "company": "Boardwalk REIT",
@@ -81111,6 +81246,21 @@
    "collected_at": "2026-12-04 06:17"
   },
   {
+   "company": "Amgen",
+   "exchange": "NASDAQ",
+   "ticker": "AMGN",
+   "security": "common",
+   "amount_per_share": 2.64,
+   "currency": "USD",
+   "record_date": "2027-02-12",
+   "payable_date": "2027-03-05",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/amgen-announces-2027-first-quarter-dividend-302961155.html",
+   "collected_at": "2026-12-09 09:17"
+  },
+  {
    "company": "MSC Income Fund, Inc.",
    "exchange": "NYSE",
    "ticker": "MSIF",
@@ -81139,6 +81289,21 @@
    "wire": "EDGAR",
    "source_url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000127/lly-20261207.htm",
    "collected_at": "2026-12-08 09:18"
+  },
+  {
+   "company": "Landstar System, Inc.",
+   "exchange": "Nasdaq",
+   "ticker": "LSTR",
+   "security": "common",
+   "amount_per_share": 0.5,
+   "currency": "USD",
+   "record_date": "2027-02-17",
+   "payable_date": "2027-03-10",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/853816/000119312526491101/d63324dex991.htm",
+   "collected_at": "2026-12-09 09:24"
   },
   {
    "company": "CenterPoint Energy, Inc.",
@@ -81366,5 +81531,5 @@
    "collected_at": "2026-11-06 09:37"
   }
  ],
- "count": 5445
+ "count": 5456
 }
