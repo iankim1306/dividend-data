@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-10 03:17",
+ "updatedAt": "2026-12-10 06:17",
  "note": "Estimated from each company's own confirmed declaration history. Amounts = most recent declared amount. Not declarations.",
- "count": 5205,
+ "count": 5218,
  "items": [
   {
    "company": "HNI Corporation",
@@ -784,21 +784,6 @@
    "source_url": ""
   },
   {
-   "company": "Broadcom Inc.",
-   "ticker": "AVGO",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.65,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2026-12-30",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-09-30 $0.65",
-   "source_url": ""
-  },
-  {
    "company": "abrdn Global Premier Properties Fund",
    "ticker": "AWP",
    "exchange": "NYSE",
@@ -1339,21 +1324,6 @@
    "source_url": ""
   },
   {
-   "company": "Universal Health Realty Income Trust",
-   "ticker": "UHT",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.75,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2026-12-30",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-09-30 $0.75",
-   "source_url": ""
-  },
-  {
    "company": "UL Solutions Inc.",
    "ticker": "ULS",
    "exchange": "NYSE",
@@ -1876,21 +1846,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-08 $0.46",
-   "source_url": ""
-  },
-  {
-   "company": "AGNC Investment Corp.",
-   "ticker": "AGNC",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.12,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-08",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-09 $0.12",
    "source_url": ""
   },
   {
@@ -3904,21 +3859,6 @@
    "source_url": ""
   },
   {
-   "company": "ACRES Commercial Realty Corp.",
-   "ticker": "ACR",
-   "exchange": "NYSE",
-   "security": "preferred",
-   "amount_per_share": 0.4921875,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-29",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-30 $0.4921875",
-   "source_url": ""
-  },
-  {
    "company": "abrdn Global Dynamic Dividend Fund",
    "ticker": "AGD",
    "exchange": "NYSE",
@@ -5689,21 +5629,6 @@
    "source_url": ""
   },
   {
-   "company": "AGNC Investment Corp.",
-   "ticker": "AGNC",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.12,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-02-07",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-09 $0.12",
-   "source_url": ""
-  },
-  {
    "company": "The Bank of New York Mellon Corporation",
    "ticker": "BNY",
    "exchange": "NYSE",
@@ -5941,6 +5866,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-13 $0.271",
+   "source_url": ""
+  },
+  {
+   "company": "AGNC Investment Corp.",
+   "ticker": "AGNC",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.12,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-02-11",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-12 $0.12",
    "source_url": ""
   },
   {
@@ -6631,21 +6571,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-15 $0.1265",
-   "source_url": ""
-  },
-  {
-   "company": "Keurig Dr Pepper Inc.",
-   "ticker": "KDP",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.69,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-02-14",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-15 $0.69",
    "source_url": ""
   },
   {
@@ -11929,21 +11854,6 @@
    "source_url": ""
   },
   {
-   "company": "AGNC Investment Corp.",
-   "ticker": "AGNC",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.12,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-03-09",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-09 $0.12",
-   "source_url": ""
-  },
-  {
    "company": "CompX International Inc.",
    "ticker": "CIX",
    "exchange": "NYSE",
@@ -12961,6 +12871,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-13 $0.271",
+   "source_url": ""
+  },
+  {
+   "company": "AGNC Investment Corp.",
+   "ticker": "AGNC",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.12,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-13",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-12 $0.12",
    "source_url": ""
   },
   {
@@ -17509,21 +17434,6 @@
    "source_url": ""
   },
   {
-   "company": "Broadcom Inc.",
-   "ticker": "AVGO",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.65,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-03-31",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-09-30 $0.65",
-   "source_url": ""
-  },
-  {
    "company": "Brookfield Property Partners",
    "ticker": "BPY",
    "exchange": "Nasdaq",
@@ -18469,21 +18379,6 @@
    "source_url": ""
   },
   {
-   "company": "Universal Health Realty Income Trust",
-   "ticker": "UHT",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.75,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-03-31",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-09-30 $0.75",
-   "source_url": ""
-  },
-  {
    "company": "UL Solutions Inc.",
    "ticker": "ULS",
    "exchange": "NYSE",
@@ -18781,6 +18676,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $0.39063",
+   "source_url": ""
+  },
+  {
+   "company": "Broadcom Inc.",
+   "ticker": "AVGO",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.72,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-01",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.72",
    "source_url": ""
   },
   {
@@ -19831,6 +19741,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $1.05",
+   "source_url": ""
+  },
+  {
+   "company": "Universal Health Realty Income Trust",
+   "ticker": "UHT",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.755,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-01",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.755",
    "source_url": ""
   },
   {
@@ -21079,21 +21004,6 @@
    "source_url": ""
   },
   {
-   "company": "AGNC Investment Corp.",
-   "ticker": "AGNC",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.12,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-08",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-09 $0.12",
-   "source_url": ""
-  },
-  {
    "company": "AH Realty Trust, Inc.",
    "ticker": "AHRT",
    "exchange": "NYSE",
@@ -21526,6 +21436,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-13 $0.271",
+   "source_url": ""
+  },
+  {
+   "company": "AGNC Investment Corp.",
+   "ticker": "AGNC",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.12,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-12",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-12 $0.12",
    "source_url": ""
   },
   {
@@ -22624,6 +22549,96 @@
    "source_url": ""
   },
   {
+   "company": "AGNC Investment Corp.",
+   "ticker": "AGNC",
+   "exchange": "Nasdaq",
+   "security": "preferred",
+   "amount_per_share": 0.60271,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.60271",
+   "source_url": ""
+  },
+  {
+   "company": "AGNC Investment Corp.",
+   "ticker": "AGNCL",
+   "exchange": "Nasdaq",
+   "security": "preferred",
+   "amount_per_share": 0.48438,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.48438",
+   "source_url": ""
+  },
+  {
+   "company": "AGNC Investment Corp.",
+   "ticker": "AGNCM",
+   "exchange": "Nasdaq",
+   "security": "preferred",
+   "amount_per_share": 0.55294,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.55294",
+   "source_url": ""
+  },
+  {
+   "company": "AGNC Investment Corp.",
+   "ticker": "AGNCO",
+   "exchange": "Nasdaq",
+   "security": "preferred",
+   "amount_per_share": 0.59517,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.59517",
+   "source_url": ""
+  },
+  {
+   "company": "AGNC Investment Corp.",
+   "ticker": "AGNCP",
+   "exchange": "Nasdaq",
+   "security": "preferred",
+   "amount_per_share": 0.57626,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.57626",
+   "source_url": ""
+  },
+  {
+   "company": "AGNC Investment Corp.",
+   "ticker": "AGNCZ",
+   "exchange": "Nasdaq",
+   "security": "preferred",
+   "amount_per_share": 0.54688,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.54688",
+   "source_url": ""
+  },
+  {
    "company": "The Allstate Corporation",
    "ticker": "ALL",
    "exchange": "NYSE",
@@ -23041,6 +23056,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-15 $0.4",
+   "source_url": ""
+  },
+  {
+   "company": "Keurig Dr Pepper",
+   "ticker": "KDP",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.23,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.23",
    "source_url": ""
   },
   {
@@ -25084,21 +25114,6 @@
    "source_url": ""
   },
   {
-   "company": "ACRES Commercial Realty Corp.",
-   "ticker": "ACR",
-   "exchange": "NYSE",
-   "security": "preferred",
-   "amount_per_share": 0.4921875,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-30",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-30 $0.4921875",
-   "source_url": ""
-  },
-  {
    "company": "Saul Centers, Inc.",
    "ticker": "BFS",
    "exchange": "NYSE",
@@ -26179,6 +26194,21 @@
    "source_url": ""
   },
   {
+   "company": "ACRES Commercial Realty Corp.",
+   "ticker": "ACR",
+   "exchange": "NYSE",
+   "security": "preferred",
+   "amount_per_share": 0.4921875,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-05-03",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-01 $0.4921875",
+   "source_url": ""
+  },
+  {
    "company": "California BanCorp",
    "ticker": "BCAL",
    "exchange": "Nasdaq",
@@ -26764,21 +26794,6 @@
    "source_url": ""
   },
   {
-   "company": "AGNC Investment Corp.",
-   "ticker": "AGNC",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.12,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-05-08",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-09 $0.12",
-   "source_url": ""
-  },
-  {
    "company": "MSC Income Fund, Inc.",
    "ticker": "MSIF",
    "exchange": "NYSE",
@@ -27061,6 +27076,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-13 $0.271",
+   "source_url": ""
+  },
+  {
+   "company": "AGNC Investment Corp.",
+   "ticker": "AGNC",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.12,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-05-12",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-12 $0.12",
    "source_url": ""
   },
   {
@@ -27946,21 +27976,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-15 $1000",
-   "source_url": ""
-  },
-  {
-   "company": "Keurig Dr Pepper Inc.",
-   "ticker": "KDP",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.69,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-05-16",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-15 $0.69",
    "source_url": ""
   },
   {
@@ -33349,21 +33364,6 @@
    "source_url": ""
   },
   {
-   "company": "AGNC Investment Corp.",
-   "ticker": "AGNC",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.12,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-06-07",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-09 $0.12",
-   "source_url": ""
-  },
-  {
    "company": "Company",
    "ticker": "CHRD",
    "exchange": "Nasdaq",
@@ -34291,6 +34291,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-13 $0.271",
+   "source_url": ""
+  },
+  {
+   "company": "AGNC Investment Corp.",
+   "ticker": "AGNC",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.12,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-11",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-12 $0.12",
    "source_url": ""
   },
   {
@@ -39814,21 +39829,6 @@
    "source_url": ""
   },
   {
-   "company": "Broadcom Inc.",
-   "ticker": "AVGO",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.65,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-06-30",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-09-30 $0.65",
-   "source_url": ""
-  },
-  {
    "company": "Brookfield Property Partners",
    "ticker": "BPY",
    "exchange": "Nasdaq",
@@ -40429,21 +40429,6 @@
    "source_url": ""
   },
   {
-   "company": "Universal Health Realty Income Trust",
-   "ticker": "UHT",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.75,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-06-30",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-09-30 $0.75",
-   "source_url": ""
-  },
-  {
    "company": "UL Solutions Inc.",
    "ticker": "ULS",
    "exchange": "NYSE",
@@ -40576,6 +40561,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $0.39063",
+   "source_url": ""
+  },
+  {
+   "company": "Broadcom Inc.",
+   "ticker": "AVGO",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.72,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-01",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.72",
    "source_url": ""
   },
   {
@@ -41614,6 +41614,21 @@
    "source_url": ""
   },
   {
+   "company": "Universal Health Realty Income Trust",
+   "ticker": "UHT",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.755,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-01",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.755",
+   "source_url": ""
+  },
+  {
    "company": "Verisk Analytics, Inc.",
    "ticker": "VRSK",
    "exchange": "Nasdaq",
@@ -42619,21 +42634,6 @@
    "source_url": ""
   },
   {
-   "company": "AGNC Investment Corp.",
-   "ticker": "AGNC",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.12,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-07",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-09 $0.12",
-   "source_url": ""
-  },
-  {
    "company": "Bank7 Corp.",
    "ticker": "BSVN",
    "exchange": "NASDAQ",
@@ -43306,6 +43306,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-13 $0.271",
+   "source_url": ""
+  },
+  {
+   "company": "AGNC Investment Corp.",
+   "ticker": "AGNC",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.12,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-11",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-12 $0.12",
    "source_url": ""
   },
   {
@@ -44434,6 +44449,96 @@
    "source_url": ""
   },
   {
+   "company": "AGNC Investment Corp.",
+   "ticker": "AGNC",
+   "exchange": "Nasdaq",
+   "security": "preferred",
+   "amount_per_share": 0.60271,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.60271",
+   "source_url": ""
+  },
+  {
+   "company": "AGNC Investment Corp.",
+   "ticker": "AGNCL",
+   "exchange": "Nasdaq",
+   "security": "preferred",
+   "amount_per_share": 0.48438,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.48438",
+   "source_url": ""
+  },
+  {
+   "company": "AGNC Investment Corp.",
+   "ticker": "AGNCM",
+   "exchange": "Nasdaq",
+   "security": "preferred",
+   "amount_per_share": 0.55294,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.55294",
+   "source_url": ""
+  },
+  {
+   "company": "AGNC Investment Corp.",
+   "ticker": "AGNCO",
+   "exchange": "Nasdaq",
+   "security": "preferred",
+   "amount_per_share": 0.59517,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.59517",
+   "source_url": ""
+  },
+  {
+   "company": "AGNC Investment Corp.",
+   "ticker": "AGNCP",
+   "exchange": "Nasdaq",
+   "security": "preferred",
+   "amount_per_share": 0.57626,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.57626",
+   "source_url": ""
+  },
+  {
+   "company": "AGNC Investment Corp.",
+   "ticker": "AGNCZ",
+   "exchange": "Nasdaq",
+   "security": "preferred",
+   "amount_per_share": 0.54688,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.54688",
+   "source_url": ""
+  },
+  {
    "company": "The Allstate Corporation",
    "ticker": "ALL",
    "exchange": "NYSE",
@@ -44881,6 +44986,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-15 $0.4",
+   "source_url": ""
+  },
+  {
+   "company": "Keurig Dr Pepper",
+   "ticker": "KDP",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.23,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.23",
    "source_url": ""
   },
   {
@@ -47434,21 +47554,6 @@
    "source_url": ""
   },
   {
-   "company": "ACRES Commercial Realty Corp.",
-   "ticker": "ACR",
-   "exchange": "NYSE",
-   "security": "preferred",
-   "amount_per_share": 0.4921875,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-30",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-30 $0.4921875",
-   "source_url": ""
-  },
-  {
    "company": "Agree Realty Corporation",
    "ticker": "ADC",
    "exchange": "NYSE",
@@ -47974,6 +48079,21 @@
    "source_url": ""
   },
   {
+   "company": "ACRES Commercial Realty Corp.",
+   "ticker": "ACR",
+   "exchange": "NYSE",
+   "security": "preferred",
+   "amount_per_share": 0.4921875,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-08-02",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-01 $0.4921875",
+   "source_url": ""
+  },
+  {
    "company": "California BanCorp",
    "ticker": "BCAL",
    "exchange": "Nasdaq",
@@ -48469,21 +48589,6 @@
    "source_url": ""
   },
   {
-   "company": "AGNC Investment Corp.",
-   "ticker": "AGNC",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.12,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-08-06",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-09 $0.12",
-   "source_url": ""
-  },
-  {
    "company": "Ennis, Inc.",
    "ticker": "EBF",
    "exchange": "NYSE",
@@ -48766,6 +48871,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-13 $0.271",
+   "source_url": ""
+  },
+  {
+   "company": "AGNC Investment Corp.",
+   "ticker": "AGNC",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.12,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-08-10",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-12 $0.12",
    "source_url": ""
   },
   {
@@ -49756,21 +49876,6 @@
    "us_listed": false,
    "status": "estimated",
    "basis": "last confirmed 2026-12-18 $0.1235",
-   "source_url": ""
-  },
-  {
-   "company": "Keurig Dr Pepper Inc.",
-   "ticker": "KDP",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.69,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-08-15",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-15 $0.69",
    "source_url": ""
   },
   {
@@ -55084,21 +55189,6 @@
    "source_url": ""
   },
   {
-   "company": "AGNC Investment Corp.",
-   "ticker": "AGNC",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.12,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-09-05",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-09 $0.12",
-   "source_url": ""
-  },
-  {
    "company": "MSC Income Fund, Inc.",
    "ticker": "MSIF",
    "exchange": "NYSE",
@@ -55636,6 +55726,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-10 $0.97",
+   "source_url": ""
+  },
+  {
+   "company": "AGNC Investment Corp.",
+   "ticker": "AGNC",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.12,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-09",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-12 $0.12",
    "source_url": ""
   },
   {
@@ -61504,21 +61609,6 @@
    "source_url": ""
   },
   {
-   "company": "Broadcom Inc.",
-   "ticker": "AVGO",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.65,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-09-29",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-09-30 $0.65",
-   "source_url": ""
-  },
-  {
    "company": "Brookfield Property Partners",
    "ticker": "BPY",
    "exchange": "Nasdaq",
@@ -62074,21 +62164,6 @@
    "source_url": ""
   },
   {
-   "company": "Universal Health Realty Income Trust",
-   "ticker": "UHT",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.75,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-09-29",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-09-30 $0.75",
-   "source_url": ""
-  },
-  {
    "company": "UL Solutions Inc.",
    "ticker": "ULS",
    "exchange": "NYSE",
@@ -62221,6 +62296,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $0.39063",
+   "source_url": ""
+  },
+  {
+   "company": "Broadcom Inc.",
+   "ticker": "AVGO",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.72,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-30",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.72",
    "source_url": ""
   },
   {
@@ -63259,6 +63349,21 @@
    "source_url": ""
   },
   {
+   "company": "Universal Health Realty Income Trust",
+   "ticker": "UHT",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.755,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-30",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.755",
+   "source_url": ""
+  },
+  {
    "company": "Verisk Analytics, Inc.",
    "ticker": "VRSK",
    "exchange": "Nasdaq",
@@ -64051,21 +64156,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-04 $18.4375",
-   "source_url": ""
-  },
-  {
-   "company": "AGNC Investment Corp.",
-   "ticker": "AGNC",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.12,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-05",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-09 $0.12",
    "source_url": ""
   },
   {
@@ -64936,6 +65026,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-13 $0.271",
+   "source_url": ""
+  },
+  {
+   "company": "AGNC Investment Corp.",
+   "ticker": "AGNC",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.12,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-09",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-12 $0.12",
    "source_url": ""
   },
   {
@@ -66094,6 +66199,96 @@
    "source_url": ""
   },
   {
+   "company": "AGNC Investment Corp.",
+   "ticker": "AGNC",
+   "exchange": "Nasdaq",
+   "security": "preferred",
+   "amount_per_share": 0.60271,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.60271",
+   "source_url": ""
+  },
+  {
+   "company": "AGNC Investment Corp.",
+   "ticker": "AGNCL",
+   "exchange": "Nasdaq",
+   "security": "preferred",
+   "amount_per_share": 0.48438,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.48438",
+   "source_url": ""
+  },
+  {
+   "company": "AGNC Investment Corp.",
+   "ticker": "AGNCM",
+   "exchange": "Nasdaq",
+   "security": "preferred",
+   "amount_per_share": 0.55294,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.55294",
+   "source_url": ""
+  },
+  {
+   "company": "AGNC Investment Corp.",
+   "ticker": "AGNCO",
+   "exchange": "Nasdaq",
+   "security": "preferred",
+   "amount_per_share": 0.59517,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.59517",
+   "source_url": ""
+  },
+  {
+   "company": "AGNC Investment Corp.",
+   "ticker": "AGNCP",
+   "exchange": "Nasdaq",
+   "security": "preferred",
+   "amount_per_share": 0.57626,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.57626",
+   "source_url": ""
+  },
+  {
+   "company": "AGNC Investment Corp.",
+   "ticker": "AGNCZ",
+   "exchange": "Nasdaq",
+   "security": "preferred",
+   "amount_per_share": 0.54688,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.54688",
+   "source_url": ""
+  },
+  {
    "company": "The Allstate Corporation",
    "ticker": "ALL",
    "exchange": "NYSE",
@@ -66511,6 +66706,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-15 $0.4",
+   "source_url": ""
+  },
+  {
+   "company": "Keurig Dr Pepper",
+   "ticker": "KDP",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.23,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.23",
    "source_url": ""
   },
   {
@@ -69109,21 +69319,6 @@
    "source_url": ""
   },
   {
-   "company": "ACRES Commercial Realty Corp.",
-   "ticker": "ACR",
-   "exchange": "NYSE",
-   "security": "preferred",
-   "amount_per_share": 0.4921875,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-29",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-30 $0.4921875",
-   "source_url": ""
-  },
-  {
    "company": "Saul Centers, Inc.",
    "ticker": "BFS",
    "exchange": "NYSE",
@@ -69664,6 +69859,21 @@
    "source_url": ""
   },
   {
+   "company": "ACRES Commercial Realty Corp.",
+   "ticker": "ACR",
+   "exchange": "NYSE",
+   "security": "preferred",
+   "amount_per_share": 0.4921875,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-11-01",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-01 $0.4921875",
+   "source_url": ""
+  },
+  {
    "company": "California BanCorp",
    "ticker": "BCAL",
    "exchange": "Nasdaq",
@@ -70024,21 +70234,6 @@
    "source_url": ""
   },
   {
-   "company": "AGNC Investment Corp.",
-   "ticker": "AGNC",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.12,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-11-04",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-09 $0.12",
-   "source_url": ""
-  },
-  {
    "company": "AZZ Inc.",
    "ticker": "AZZ",
    "exchange": "NYSE",
@@ -70246,6 +70441,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-13 $0.271",
+   "source_url": ""
+  },
+  {
+   "company": "AGNC Investment Corp.",
+   "ticker": "AGNC",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.12,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-11-08",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-12 $0.12",
    "source_url": ""
   },
   {
@@ -71416,21 +71626,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-15 $1000",
-   "source_url": ""
-  },
-  {
-   "company": "Keurig Dr Pepper Inc.",
-   "ticker": "KDP",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.69,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-11-14",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-15 $0.69",
    "source_url": ""
   },
   {
@@ -76759,21 +76954,6 @@
    "source_url": ""
   },
   {
-   "company": "AGNC Investment Corp.",
-   "ticker": "AGNC",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.12,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-12-04",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-09 $0.12",
-   "source_url": ""
-  },
-  {
    "company": "MSC Income Fund, Inc.",
    "ticker": "MSIF",
    "exchange": "NYSE",
@@ -77041,6 +77221,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-09 $0.075",
+   "source_url": ""
+  },
+  {
+   "company": "AGNC Investment Corp.",
+   "ticker": "AGNC",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.12,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-08",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-12 $0.12",
    "source_url": ""
   },
   {
