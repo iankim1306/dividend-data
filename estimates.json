@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-11 03:17",
+ "updatedAt": "2026-12-11 06:17",
  "note": "Estimated from each company's own confirmed declaration history. Amounts = most recent declared amount. Not declarations.",
- "count": 5227,
+ "count": 5225,
  "items": [
   {
    "company": "Agree Realty Corporation",
@@ -3076,21 +3076,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-21 $0.10417",
-   "source_url": ""
-  },
-  {
-   "company": "The Andersons, Inc.",
-   "ticker": "ANDE",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.2,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-21",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-22 $0.2",
    "source_url": ""
   },
   {
@@ -18334,21 +18319,6 @@
    "source_url": ""
   },
   {
-   "company": "John Hancock Financial Opportunities Fund",
-   "ticker": "BTO",
-   "exchange": "",
-   "security": "fund",
-   "amount_per_share": 0.65,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-01",
-   "frequency": "quarterly",
-   "us_listed": false,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-31 $0.65",
-   "source_url": ""
-  },
-  {
    "company": "CBL Properties",
    "ticker": "CBL",
    "exchange": "NYSE",
@@ -23749,21 +23719,6 @@
    "source_url": ""
   },
   {
-   "company": "The Andersons, Inc.",
-   "ticker": "ANDE",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.2,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-22",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-22 $0.2",
-   "source_url": ""
-  },
-  {
    "company": "AllianceBernstein Global High Income Fund, Inc.",
    "ticker": "AWF",
    "exchange": "NYSE",
@@ -23926,6 +23881,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-23 $0.97",
+   "source_url": ""
+  },
+  {
+   "company": "The Andersons, Inc.",
+   "ticker": "ANDE",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.205,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-23",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-22 $0.205",
    "source_url": ""
   },
   {
@@ -39529,6 +39499,21 @@
    "source_url": ""
   },
   {
+   "company": "John Hancock Financial Opportunities Fund",
+   "ticker": "BTO",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.715,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-30",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-31 $0.715",
+   "source_url": ""
+  },
+  {
    "company": "Commercial Bancgroup, Inc.",
    "ticker": "CBK",
    "exchange": "The Nasdaq Stock Market LLC",
@@ -40306,21 +40291,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $0.42",
-   "source_url": ""
-  },
-  {
-   "company": "John Hancock Financial Opportunities Fund",
-   "ticker": "BTO",
-   "exchange": "",
-   "security": "fund",
-   "amount_per_share": 0.65,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-01",
-   "frequency": "quarterly",
-   "us_listed": false,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-31 $0.65",
    "source_url": ""
   },
   {
@@ -45784,21 +45754,6 @@
    "source_url": ""
   },
   {
-   "company": "The Andersons, Inc.",
-   "ticker": "ANDE",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.2,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-22",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-22 $0.2",
-   "source_url": ""
-  },
-  {
    "company": "BELDEN INC.",
    "ticker": "BDC",
    "exchange": "NYSE",
@@ -45931,6 +45886,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-23 $0.97",
+   "source_url": ""
+  },
+  {
+   "company": "The Andersons, Inc.",
+   "ticker": "ANDE",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.205,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-23",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-22 $0.205",
    "source_url": ""
   },
   {
@@ -61399,6 +61369,21 @@
    "source_url": ""
   },
   {
+   "company": "John Hancock Financial Opportunities Fund",
+   "ticker": "BTO",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.715,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-29",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-31 $0.715",
+   "source_url": ""
+  },
+  {
    "company": "Commercial Bancgroup, Inc.",
    "ticker": "CBK",
    "exchange": "The Nasdaq Stock Market LLC",
@@ -62131,21 +62116,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $0.42",
-   "source_url": ""
-  },
-  {
-   "company": "John Hancock Financial Opportunities Fund",
-   "ticker": "BTO",
-   "exchange": "",
-   "security": "fund",
-   "amount_per_share": 0.65,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-09-30",
-   "frequency": "quarterly",
-   "us_listed": false,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-31 $0.65",
    "source_url": ""
   },
   {
@@ -67594,21 +67564,6 @@
    "source_url": ""
   },
   {
-   "company": "The Andersons, Inc.",
-   "ticker": "ANDE",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.2,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-21",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-22 $0.2",
-   "source_url": ""
-  },
-  {
    "company": "BELDEN INC.",
    "ticker": "BDC",
    "exchange": "NYSE",
@@ -67726,6 +67681,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-23 $0.97",
+   "source_url": ""
+  },
+  {
+   "company": "The Andersons, Inc.",
+   "ticker": "ANDE",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.205,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-22",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-22 $0.205",
    "source_url": ""
   },
   {

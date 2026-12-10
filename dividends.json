@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11 03:17",
+ "updatedAt": "2026-12-11 06:17",
  "source": "company press releases via GNW/PRN newswires",
  "items": [
   {
@@ -80406,6 +80406,36 @@
    "collected_at": "2026-11-13 09:20"
   },
   {
+   "company": "Erie Indemnity Company",
+   "exchange": "NASDAQ",
+   "ticker": "ERIE",
+   "security": "common",
+   "amount_per_share": 1.5675,
+   "currency": "USD",
+   "record_date": "2027-01-05",
+   "payable_date": "2027-01-20",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/erie-indemnity-approves-management-fee-rate-and-dividend-increase-declares-regular-dividends-302963845.html",
+   "collected_at": "2026-12-11 06:17"
+  },
+  {
+   "company": "Erie Indemnity Company",
+   "exchange": "NASDAQ",
+   "ticker": "ERIE",
+   "security": "preferred",
+   "amount_per_share": 235.125,
+   "currency": "USD",
+   "record_date": "2027-01-05",
+   "payable_date": "2027-01-20",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/erie-indemnity-approves-management-fee-rate-and-dividend-increase-declares-regular-dividends-302963845.html",
+   "collected_at": "2026-12-11 06:17"
+  },
+  {
    "company": "Match Group",
    "exchange": "Nasdaq",
    "ticker": "MTCH",
@@ -80449,6 +80479,21 @@
    "wire": "EDGAR",
    "source_url": "https://www.sec.gov/Archives/edgar/data/868857/000110465926128300/tm2629784d1_8k.htm",
    "collected_at": "2026-11-17 09:18"
+  },
+  {
+   "company": "The Andersons, Inc.",
+   "exchange": "Nasdaq",
+   "ticker": "ANDE",
+   "security": "common",
+   "amount_per_share": 0.205,
+   "currency": "USD",
+   "record_date": "2027-01-04",
+   "payable_date": "2027-01-22",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/the-andersons-inc-declares-cash-dividend-for-first-quarter-2027-302963812.html",
+   "collected_at": "2026-12-11 06:17"
   },
   {
    "company": "AllianceBernstein Global High Income Fund, Inc.",
@@ -82116,6 +82161,21 @@
    "collected_at": "2026-11-06 09:50"
   },
   {
+   "company": "John Hancock Financial Opportunities Fund",
+   "exchange": "NYSE",
+   "ticker": "BTO",
+   "security": "fund",
+   "amount_per_share": 0.715,
+   "currency": "USD",
+   "record_date": "2027-03-11",
+   "payable_date": "2027-03-31",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/john-hancock-financial-opportunities-fund-announces-amendment-to-managed-distribution-plan-and-declares-an-increased-quarterly-distribution-302963691.html",
+   "collected_at": "2026-12-11 06:17"
+  },
+  {
    "company": "Diversified Energy",
    "exchange": "NYSE",
    "ticker": "DEC",
@@ -82221,5 +82281,5 @@
    "collected_at": "2026-11-06 09:37"
   }
  ],
- "count": 5502
+ "count": 5506
 }
