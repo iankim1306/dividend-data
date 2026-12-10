@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10 06:17",
+ "updatedAt": "2026-12-10 09:32",
  "source": "company press releases via GNW/PRN newswires",
  "items": [
   {
@@ -7662,6 +7662,36 @@
    "wire": "EDGAR",
    "source_url": "https://www.sec.gov/Archives/edgar/data/57131/000005713126000043/lzb-20261024.htm",
    "collected_at": "2026-11-18 09:21"
+  },
+  {
+   "company": "NVIDIA Corporation",
+   "exchange": "Nasdaq",
+   "ticker": "NVDA",
+   "security": "common",
+   "amount_per_share": 0.01,
+   "currency": "USD",
+   "record_date": null,
+   "payable_date": "2025-10-26",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+   "collected_at": "2026-12-10 09:28"
+  },
+  {
+   "company": "NVIDIA Corporation",
+   "exchange": "Nasdaq",
+   "ticker": "NVDA",
+   "security": "common",
+   "amount_per_share": 0.03,
+   "currency": "USD",
+   "record_date": null,
+   "payable_date": "2025-10-26",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+   "collected_at": "2026-12-10 09:28"
   },
   {
    "company": "ACRES COMMERCIAL REALTY CORP.",
@@ -54314,6 +54344,36 @@
    "collected_at": "2026-11-18 09:21"
   },
   {
+   "company": "NVIDIA Corporation",
+   "exchange": "Nasdaq",
+   "ticker": "NVDA",
+   "security": "common",
+   "amount_per_share": 0.25,
+   "currency": "USD",
+   "record_date": null,
+   "payable_date": "2026-10-25",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+   "collected_at": "2026-12-10 09:28"
+  },
+  {
+   "company": "NVIDIA Corporation",
+   "exchange": "Nasdaq",
+   "ticker": "NVDA",
+   "security": "common",
+   "amount_per_share": 0.51,
+   "currency": "USD",
+   "record_date": null,
+   "payable_date": "2026-10-25",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+   "collected_at": "2026-12-10 09:28"
+  },
+  {
    "company": "Bank of America Corporation",
    "exchange": "NYSE",
    "ticker": "BAC",
@@ -61688,6 +61748,21 @@
    "wire": "EDGAR",
    "source_url": "https://www.sec.gov/Archives/edgar/data/2035149/000119312526439872/floc-20261030.htm",
    "collected_at": "2026-10-31 09:18"
+  },
+  {
+   "company": "Hennessy Advisors, Inc.",
+   "exchange": "Nasdaq",
+   "ticker": "HNNA",
+   "security": "common",
+   "amount_per_share": 0.15,
+   "currency": "USD",
+   "record_date": "2026-11-10",
+   "payable_date": "2026-11-24",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1145255/000143774926039250/hnna20260930_10k.htm",
+   "collected_at": "2026-12-10 09:30"
   },
   {
    "company": "Lazard Global Total Return and Income Fund, Inc.",
@@ -74751,6 +74826,21 @@
    "collected_at": "2026-10-15 06:17"
   },
   {
+   "company": "abrdn Income Credit Strategies Fund",
+   "exchange": "NYSE",
+   "ticker": "ACP PRA",
+   "security": "preferred",
+   "amount_per_share": 0.328125,
+   "currency": "USD",
+   "record_date": "2026-12-21",
+   "payable_date": "2026-12-31",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/abrdn-income-credit-strategies-fund-5-25-series-a-perpetual-preferred-shares-declare-quarterly-dividend-302962377.html",
+   "collected_at": "2026-12-10 09:17"
+  },
+  {
    "company": "Ameren Corporation",
    "exchange": "NYSE",
    "ticker": "AEE",
@@ -78396,6 +78486,51 @@
    "collected_at": "2026-12-09 06:17"
   },
   {
+   "company": "abrdn Income Credit Strategies Fund",
+   "exchange": "NYSE",
+   "ticker": "ACP",
+   "security": "fund",
+   "amount_per_share": 0.22,
+   "currency": "USD",
+   "record_date": "2026-12-31",
+   "payable_date": "2027-01-12",
+   "frequency": null,
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/certain-aberdeen-investments-us-closed-end-funds-declare-distribution-dates-and-amounts-302962378.html",
+   "collected_at": "2026-12-10 09:17"
+  },
+  {
+   "company": "abrdn Emerging Markets ex-China Fund, Inc.",
+   "exchange": "NYSE American",
+   "ticker": "AEF",
+   "security": "fund",
+   "amount_per_share": 0.24,
+   "currency": "USD",
+   "record_date": "2026-12-31",
+   "payable_date": "2027-01-12",
+   "frequency": null,
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/certain-aberdeen-investments-us-closed-end-funds-declare-distribution-dates-and-amounts-302962378.html",
+   "collected_at": "2026-12-10 09:17"
+  },
+  {
+   "company": "abrdn Global Dynamic Dividend Fund",
+   "exchange": "NYSE",
+   "ticker": "AGD",
+   "security": "fund",
+   "amount_per_share": 0.11,
+   "currency": "USD",
+   "record_date": "2026-12-31",
+   "payable_date": "2027-01-12",
+   "frequency": null,
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/certain-aberdeen-investments-us-closed-end-funds-declare-distribution-dates-and-amounts-302962378.html",
+   "collected_at": "2026-12-10 09:17"
+  },
+  {
    "company": "AGNC Investment Corp.",
    "exchange": "Nasdaq",
    "ticker": "AGNC",
@@ -78409,6 +78544,51 @@
    "wire": "PRN",
    "source_url": "https://www.prnewswire.com/news-releases/agnc-investment-corp-declares-monthly-common-stock-dividend-of-0-12-per-common-share-for-december-2026--302962467.html",
    "collected_at": "2026-12-10 06:17"
+  },
+  {
+   "company": "abrdn Total Dynamic Dividend Fund",
+   "exchange": "NYSE",
+   "ticker": "AOD",
+   "security": "fund",
+   "amount_per_share": 0.1,
+   "currency": "USD",
+   "record_date": "2026-12-31",
+   "payable_date": "2027-01-12",
+   "frequency": null,
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/certain-aberdeen-investments-us-closed-end-funds-declare-distribution-dates-and-amounts-302962378.html",
+   "collected_at": "2026-12-10 09:17"
+  },
+  {
+   "company": "abrdn Global Infrastructure Income Fund",
+   "exchange": "NYSE",
+   "ticker": "ASGI",
+   "security": "fund",
+   "amount_per_share": 0.21,
+   "currency": "USD",
+   "record_date": "2026-12-31",
+   "payable_date": "2027-01-12",
+   "frequency": null,
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/certain-aberdeen-investments-us-closed-end-funds-declare-distribution-dates-and-amounts-302962378.html",
+   "collected_at": "2026-12-10 09:17"
+  },
+  {
+   "company": "abrdn Global Premier Properties Fund",
+   "exchange": "NYSE",
+   "ticker": "AWP",
+   "security": "fund",
+   "amount_per_share": 0.11,
+   "currency": "USD",
+   "record_date": "2026-12-31",
+   "payable_date": "2027-01-12",
+   "frequency": null,
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/certain-aberdeen-investments-us-closed-end-funds-declare-distribution-dates-and-amounts-302962378.html",
+   "collected_at": "2026-12-10 09:17"
   },
   {
    "company": "Benchmark Electronics, Inc.",
@@ -78426,6 +78606,96 @@
    "collected_at": "2026-12-08 09:24"
   },
   {
+   "company": "abrdn Asia-Pacific Income Fund, Inc.",
+   "exchange": "NYSE American",
+   "ticker": "FAX",
+   "security": "fund",
+   "amount_per_share": 0.14,
+   "currency": "USD",
+   "record_date": "2026-12-31",
+   "payable_date": "2027-01-12",
+   "frequency": null,
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/certain-aberdeen-investments-us-closed-end-funds-declare-distribution-dates-and-amounts-302962378.html",
+   "collected_at": "2026-12-10 09:17"
+  },
+  {
+   "company": "Aberdeen Municipal Income Fund",
+   "exchange": "NYSE",
+   "ticker": "MFM",
+   "security": "fund",
+   "amount_per_share": 0.03,
+   "currency": "USD",
+   "record_date": "2026-12-31",
+   "payable_date": "2027-01-12",
+   "frequency": null,
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/certain-aberdeen-investments-us-closed-end-funds-declare-distribution-dates-and-amounts-302962378.html",
+   "collected_at": "2026-12-10 09:17"
+  },
+  {
+   "company": "Aberdeen Government Markets Income Fund",
+   "exchange": "NYSE",
+   "ticker": "MGF",
+   "security": "fund",
+   "amount_per_share": 0.09,
+   "currency": "USD",
+   "record_date": "2026-12-31",
+   "payable_date": "2027-01-12",
+   "frequency": null,
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/certain-aberdeen-investments-us-closed-end-funds-declare-distribution-dates-and-amounts-302962378.html",
+   "collected_at": "2026-12-10 09:17"
+  },
+  {
+   "company": "Aberdeen Intermediate Income Fund",
+   "exchange": "NYSE",
+   "ticker": "MIN",
+   "security": "fund",
+   "amount_per_share": 0.11,
+   "currency": "USD",
+   "record_date": "2026-12-31",
+   "payable_date": "2027-01-12",
+   "frequency": null,
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/certain-aberdeen-investments-us-closed-end-funds-declare-distribution-dates-and-amounts-302962378.html",
+   "collected_at": "2026-12-10 09:17"
+  },
+  {
+   "company": "Aberdeen Multi-Market Income Fund",
+   "exchange": "NYSE",
+   "ticker": "MMT",
+   "security": "fund",
+   "amount_per_share": 0.17,
+   "currency": "USD",
+   "record_date": "2026-12-31",
+   "payable_date": "2027-01-12",
+   "frequency": null,
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/certain-aberdeen-investments-us-closed-end-funds-declare-distribution-dates-and-amounts-302962378.html",
+   "collected_at": "2026-12-10 09:17"
+  },
+  {
+   "company": "Vail Resorts, Inc.",
+   "exchange": "NYSE",
+   "ticker": "MTN",
+   "security": "common",
+   "amount_per_share": 2.22,
+   "currency": "USD",
+   "record_date": "2026-12-30",
+   "payable_date": "2027-01-12",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/812011/000081201126000180/a20261031pressrelease.htm",
+   "collected_at": "2026-12-10 09:18"
+  },
+  {
    "company": "Schneider National, Inc.",
    "exchange": "NYSE",
    "ticker": "SNDR",
@@ -78439,6 +78709,36 @@
    "wire": "EDGAR",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1692063/000169206326000054/q426dividendrelease.htm",
    "collected_at": "2026-10-29 09:17"
+  },
+  {
+   "company": "abrdn Healthcare Opportunities Fund",
+   "exchange": "NYSE",
+   "ticker": "THQ",
+   "security": "fund",
+   "amount_per_share": 0.17,
+   "currency": "USD",
+   "record_date": "2026-12-31",
+   "payable_date": "2027-01-12",
+   "frequency": null,
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/certain-aberdeen-investments-us-closed-end-funds-declare-distribution-dates-and-amounts-302962378.html",
+   "collected_at": "2026-12-10 09:17"
+  },
+  {
+   "company": "abrdn World Healthcare Fund",
+   "exchange": "NYSE",
+   "ticker": "THW",
+   "security": "fund",
+   "amount_per_share": 0.11,
+   "currency": "USD",
+   "record_date": "2026-12-31",
+   "payable_date": "2027-01-12",
+   "frequency": null,
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/certain-aberdeen-investments-us-closed-end-funds-declare-distribution-dates-and-amounts-302962378.html",
+   "collected_at": "2026-12-10 09:17"
   },
   {
    "company": "Amphenol Corporation",
@@ -78531,6 +78831,21 @@
    "collected_at": "2026-12-08 09:17"
   },
   {
+   "company": "Royal Caribbean Group",
+   "exchange": "NYSE",
+   "ticker": "RCL",
+   "security": "common",
+   "amount_per_share": 1.5,
+   "currency": "USD",
+   "record_date": "2026-12-24",
+   "payable_date": "2027-01-14",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/royal-caribbean-group-declares-dividend-302962184.html",
+   "collected_at": "2026-12-10 09:17"
+  },
+  {
    "company": "Regal Rexnord Corporation",
    "exchange": "NYSE",
    "ticker": "RRX",
@@ -78544,6 +78859,21 @@
    "wire": "PRN",
    "source_url": "https://www.prnewswire.com/news-releases/regal-rexnord-corporation-declares-quarterly-dividend-of-35-per-share-302915976.html",
    "collected_at": "2026-10-22 06:17"
+  },
+  {
+   "company": "West Fraser Timber Co. Ltd.",
+   "exchange": "TSX and NYSE",
+   "ticker": "WFG",
+   "security": "common",
+   "amount_per_share": 0.32,
+   "currency": "USD",
+   "record_date": "2026-12-29",
+   "payable_date": "2027-01-14",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/west-fraser-announces-2027-guidance-and-declares-dividend-302962487.html",
+   "collected_at": "2026-12-10 09:17"
   },
   {
    "company": "Huntington Bancshares Incorporated",
@@ -80481,6 +80811,21 @@
    "collected_at": "2026-12-03 12:17"
   },
   {
+   "company": "Oxford Industries, Inc.",
+   "exchange": "NYSE",
+   "ticker": "OXM",
+   "security": "common",
+   "amount_per_share": 0.7,
+   "currency": "USD",
+   "record_date": "2027-01-15",
+   "payable_date": "2027-01-29",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/75288/000007528826000106/oxm-12092026xexx991.htm",
+   "collected_at": "2026-12-10 09:18"
+  },
+  {
    "company": "Regency Centers Corporation",
    "exchange": "Nasdaq",
    "ticker": "REG",
@@ -80721,6 +81066,21 @@
    "collected_at": "2026-10-23 03:17"
   },
   {
+   "company": "The Campbell's Company",
+   "exchange": "Nasdaq",
+   "ticker": "CPB",
+   "security": "common",
+   "amount_per_share": 0.25,
+   "currency": "USD",
+   "record_date": "2027-01-14",
+   "payable_date": "2027-02-08",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/16732/000001673226000042/cpb-20261101.htm",
+   "collected_at": "2026-12-10 09:19"
+  },
+  {
    "company": "Deere & Company",
    "exchange": "NYSE",
    "ticker": "DE",
@@ -80916,6 +81276,36 @@
    "collected_at": "2026-10-23 06:17"
   },
   {
+   "company": "Oil-Dri Corporation of America",
+   "exchange": "NYSE",
+   "ticker": "ODC",
+   "security": "common",
+   "amount_per_share": 0.225,
+   "currency": "USD",
+   "record_date": "2027-02-05",
+   "payable_date": "2027-02-19",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/74046/000162828026078223/odcf27q1ex991-dividendrele.htm",
+   "collected_at": "2026-12-10 09:20"
+  },
+  {
+   "company": "Oil-Dri Corporation of America",
+   "exchange": "NYSE",
+   "ticker": "ODC",
+   "security": "other",
+   "amount_per_share": 0.168,
+   "currency": "USD",
+   "record_date": "2027-02-05",
+   "payable_date": "2027-02-19",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/74046/000162828026078223/odcf27q1ex991-dividendrele.htm",
+   "collected_at": "2026-12-10 09:20"
+  },
+  {
    "company": "Signet Jewelers Limited",
    "exchange": "NYSE",
    "ticker": "SIG",
@@ -81019,6 +81409,21 @@
    "wire": "EDGAR",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1534254/000153425426000013/cion-20260930.htm",
    "collected_at": "2026-11-06 09:51"
+  },
+  {
+   "company": "Helmerich & Payne, Inc.",
+   "exchange": "NYSE",
+   "ticker": "HP",
+   "security": "common",
+   "amount_per_share": 0.25,
+   "currency": "USD",
+   "record_date": "2027-02-12",
+   "payable_date": "2027-02-26",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/46765/000004676526000066/hp-20261209.htm",
+   "collected_at": "2026-12-10 09:18"
   },
   {
    "company": "Aflac Incorporated",
@@ -81726,5 +82131,5 @@
    "collected_at": "2026-11-06 09:37"
   }
  ],
- "count": 5469
+ "count": 5496
 }
