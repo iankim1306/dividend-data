@@ -1,23 +1,8 @@
 {
- "updatedAt": "2026-12-10 21:17",
+ "updatedAt": "2026-12-11 00:17",
  "note": "Estimated from each company's own confirmed declaration history. Amounts = most recent declared amount. Not declarations.",
- "count": 5219,
+ "count": 5224,
  "items": [
-  {
-   "company": "HNI Corporation",
-   "ticker": "HNI",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.35,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2026-12-11",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-09-11 $0.35",
-   "source_url": ""
-  },
   {
    "company": "Agree Realty Corporation",
    "ticker": "ADC",
@@ -1246,21 +1231,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-01 $0.255",
-   "source_url": ""
-  },
-  {
-   "company": "Federated Hermes Premier Municipal Income Fund",
-   "ticker": "FMN",
-   "exchange": "NYSE",
-   "security": "fund",
-   "amount_per_share": 0.045,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2026-12-31",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-01 $0.045",
    "source_url": ""
   },
   {
@@ -4174,21 +4144,6 @@
    "source_url": ""
   },
   {
-   "company": "Federated Hermes Premier Municipal Income Fund",
-   "ticker": "FMN",
-   "exchange": "NYSE",
-   "security": "fund",
-   "amount_per_share": 0.045,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-30",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-01 $0.045",
-   "source_url": ""
-  },
-  {
    "company": "FS Credit Opportunities Corp.",
    "ticker": "FSCO",
    "exchange": "NYSE",
@@ -5086,6 +5041,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-04 $0.08594",
+   "source_url": ""
+  },
+  {
+   "company": "Federated Hermes Premier Municipal Income Fund",
+   "ticker": "FMN",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.045,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-02-03",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-04 $0.045",
    "source_url": ""
   },
   {
@@ -9199,21 +9169,6 @@
    "source_url": ""
   },
   {
-   "company": "Federated Hermes Premier Municipal Income Fund",
-   "ticker": "FMN",
-   "exchange": "NYSE",
-   "security": "fund",
-   "amount_per_share": 0.045,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-03-01",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-01 $0.045",
-   "source_url": ""
-  },
-  {
    "company": "FS Credit Opportunities Corp.",
    "ticker": "FSCO",
    "exchange": "NYSE",
@@ -11161,6 +11116,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-04 $0.05",
+   "source_url": ""
+  },
+  {
+   "company": "Federated Hermes Premier Municipal Income Fund",
+   "ticker": "FMN",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.045,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-05",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-04 $0.045",
    "source_url": ""
   },
   {
@@ -17269,21 +17239,6 @@
    "source_url": ""
   },
   {
-   "company": "Federated Hermes Premier Municipal Income Fund",
-   "ticker": "FMN",
-   "exchange": "NYSE",
-   "security": "fund",
-   "amount_per_share": 0.045,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-03-31",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-01 $0.045",
-   "source_url": ""
-  },
-  {
    "company": "FRIEDMAN INDUSTRIES INCORPORATED",
    "ticker": "FRD",
    "exchange": "Nasdaq",
@@ -19711,6 +19666,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-04 $0.08594",
+   "source_url": ""
+  },
+  {
+   "company": "Federated Hermes Premier Municipal Income Fund",
+   "ticker": "FMN",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.045,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-04",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-04 $0.045",
    "source_url": ""
   },
   {
@@ -24979,21 +24949,6 @@
    "source_url": ""
   },
   {
-   "company": "Federated Hermes Premier Municipal Income Fund",
-   "ticker": "FMN",
-   "exchange": "NYSE",
-   "security": "fund",
-   "amount_per_share": 0.045,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-30",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-01 $0.045",
-   "source_url": ""
-  },
-  {
    "company": "FS Credit Opportunities Corp.",
    "ticker": "FSCO",
    "exchange": "NYSE",
@@ -26236,6 +26191,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-04 $0.08594",
+   "source_url": ""
+  },
+  {
+   "company": "Federated Hermes Premier Municipal Income Fund",
+   "ticker": "FMN",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.045,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-05-04",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-04 $0.045",
    "source_url": ""
   },
   {
@@ -30649,21 +30619,6 @@
    "source_url": ""
   },
   {
-   "company": "Federated Hermes Premier Municipal Income Fund",
-   "ticker": "FMN",
-   "exchange": "NYSE",
-   "security": "fund",
-   "amount_per_share": 0.045,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-05-30",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-01 $0.045",
-   "source_url": ""
-  },
-  {
    "company": "FS Credit Opportunities Corp.",
    "ticker": "FSCO",
    "exchange": "NYSE",
@@ -32506,6 +32461,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-03 $0.575",
+   "source_url": ""
+  },
+  {
+   "company": "Federated Hermes Premier Municipal Income Fund",
+   "ticker": "FMN",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.045,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-03",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-04 $0.045",
    "source_url": ""
   },
   {
@@ -38764,21 +38734,6 @@
    "source_url": ""
   },
   {
-   "company": "Federated Hermes Premier Municipal Income Fund",
-   "ticker": "FMN",
-   "exchange": "NYSE",
-   "security": "fund",
-   "amount_per_share": 0.045,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-06-29",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-01 $0.045",
-   "source_url": ""
-  },
-  {
    "company": "FS Credit Opportunities Corp.",
    "ticker": "FSCO",
    "exchange": "NYSE",
@@ -41626,6 +41581,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-04 $0.08594",
+   "source_url": ""
+  },
+  {
+   "company": "Federated Hermes Premier Municipal Income Fund",
+   "ticker": "FMN",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.045,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-03",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-04 $0.045",
    "source_url": ""
   },
   {
@@ -46774,21 +46744,6 @@
    "source_url": ""
   },
   {
-   "company": "Federated Hermes Premier Municipal Income Fund",
-   "ticker": "FMN",
-   "exchange": "NYSE",
-   "security": "fund",
-   "amount_per_share": 0.045,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-29",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-01 $0.045",
-   "source_url": ""
-  },
-  {
    "company": "FS Credit Opportunities Corp.",
    "ticker": "FSCO",
    "exchange": "NYSE",
@@ -48031,6 +47986,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-02 $0.15",
+   "source_url": ""
+  },
+  {
+   "company": "Federated Hermes Premier Municipal Income Fund",
+   "ticker": "FMN",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.045,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-08-02",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-04 $0.045",
    "source_url": ""
   },
   {
@@ -52549,21 +52519,6 @@
    "source_url": ""
   },
   {
-   "company": "Federated Hermes Premier Municipal Income Fund",
-   "ticker": "FMN",
-   "exchange": "NYSE",
-   "security": "fund",
-   "amount_per_share": 0.045,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-08-28",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-01 $0.045",
-   "source_url": ""
-  },
-  {
    "company": "FS Credit Opportunities Corp.",
    "ticker": "FSCO",
    "exchange": "NYSE",
@@ -54136,6 +54091,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-04 $0.08594",
+   "source_url": ""
+  },
+  {
+   "company": "Federated Hermes Premier Municipal Income Fund",
+   "ticker": "FMN",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.045,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-01",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-04 $0.045",
    "source_url": ""
   },
   {
@@ -60454,21 +60424,6 @@
    "source_url": ""
   },
   {
-   "company": "Federated Hermes Premier Municipal Income Fund",
-   "ticker": "FMN",
-   "exchange": "NYSE",
-   "security": "fund",
-   "amount_per_share": 0.045,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-09-27",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-01 $0.045",
-   "source_url": ""
-  },
-  {
    "company": "FS Credit Opportunities Corp.",
    "ticker": "FSCO",
    "exchange": "NYSE",
@@ -63331,6 +63286,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-04 $0.08594",
+   "source_url": ""
+  },
+  {
+   "company": "Federated Hermes Premier Municipal Income Fund",
+   "ticker": "FMN",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.045,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-01",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-04 $0.045",
    "source_url": ""
   },
   {
@@ -68494,21 +68464,6 @@
    "source_url": ""
   },
   {
-   "company": "Federated Hermes Premier Municipal Income Fund",
-   "ticker": "FMN",
-   "exchange": "NYSE",
-   "security": "fund",
-   "amount_per_share": 0.045,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-27",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-01 $0.045",
-   "source_url": ""
-  },
-  {
    "company": "FS Credit Opportunities Corp.",
    "ticker": "FSCO",
    "exchange": "NYSE",
@@ -69661,6 +69616,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-04 $0.08594",
+   "source_url": ""
+  },
+  {
+   "company": "Federated Hermes Premier Municipal Income Fund",
+   "ticker": "FMN",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.045,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-31",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-04 $0.045",
    "source_url": ""
   },
   {
@@ -74149,21 +74119,6 @@
    "source_url": ""
   },
   {
-   "company": "Federated Hermes Premier Municipal Income Fund",
-   "ticker": "FMN",
-   "exchange": "NYSE",
-   "security": "fund",
-   "amount_per_share": 0.045,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-11-26",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-01 $0.045",
-   "source_url": ""
-  },
-  {
    "company": "FS Credit Opportunities Corp.",
    "ticker": "FSCO",
    "exchange": "NYSE",
@@ -75646,6 +75601,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-01 $0.465",
+   "source_url": ""
+  },
+  {
+   "company": "Federated Hermes Premier Municipal Income Fund",
+   "ticker": "FMN",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.045,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-11-30",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-04 $0.045",
    "source_url": ""
   },
   {
@@ -78094,6 +78064,21 @@
    "source_url": ""
   },
   {
+   "company": "HNI Corporation",
+   "ticker": "HNI",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.35,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-10",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-09-11 $0.35",
+   "source_url": ""
+  },
+  {
    "company": "The St. Joe Company",
    "ticker": "JOE",
    "exchange": "NYSE",
@@ -78286,6 +78271,96 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-11 $0.46",
+   "source_url": ""
+  },
+  {
+   "company": "Braemar Hotels & Resorts Inc.",
+   "ticker": "BHR",
+   "exchange": "NYSE",
+   "security": "preferred",
+   "amount_per_share": 0.17708,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-11",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.17708",
+   "source_url": ""
+  },
+  {
+   "company": "FOUR CORNERS PROPERTY TRUST, INC.",
+   "ticker": "FCPT",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.1265,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-11",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.1265",
+   "source_url": ""
+  },
+  {
+   "company": "Horizon Technology Finance Corp",
+   "ticker": "HRZN",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.06,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-11",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-16 $0.06",
+   "source_url": ""
+  },
+  {
+   "company": "Huntsman Corporation",
+   "ticker": "HUN",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.0875,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-11",
+   "frequency": "annual",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-11 $0.0875",
+   "source_url": ""
+  },
+  {
+   "company": "Realty Income Corporation",
+   "ticker": "O",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.2745,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-11",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.2745",
+   "source_url": ""
+  },
+  {
+   "company": "Stellus Capital Investment Corporation",
+   "ticker": "SCM",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.0833,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-11",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.0833",
    "source_url": ""
   }
  ]
