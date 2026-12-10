@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11 00:17",
+ "updatedAt": "2026-12-11 03:17",
  "source": "company press releases via GNW/PRN newswires",
  "items": [
   {
@@ -80331,6 +80331,21 @@
    "collected_at": "2026-12-10 21:17"
   },
   {
+   "company": "Choice Hotels International, Inc.",
+   "exchange": "NYSE",
+   "ticker": "CHH",
+   "security": "common",
+   "amount_per_share": 0.2875,
+   "currency": "USD",
+   "record_date": "2027-01-04",
+   "payable_date": "2027-01-19",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/choice-hotels-international-announces-quarterly-cash-dividend-302963571.html",
+   "collected_at": "2026-12-11 03:17"
+  },
+  {
    "company": "Dollar General Corporation",
    "exchange": "NYSE",
    "ticker": "DG",
@@ -82206,5 +82221,5 @@
    "collected_at": "2026-11-06 09:37"
   }
  ],
- "count": 5501
+ "count": 5502
 }

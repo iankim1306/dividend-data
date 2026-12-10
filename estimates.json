@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-11 00:17",
+ "updatedAt": "2026-12-11 03:17",
  "note": "Estimated from each company's own confirmed declaration history. Amounts = most recent declared amount. Not declarations.",
- "count": 5224,
+ "count": 5227,
  "items": [
   {
    "company": "Agree Realty Corporation",
@@ -23479,6 +23479,21 @@
    "source_url": ""
   },
   {
+   "company": "Choice Hotels International, Inc.",
+   "ticker": "CHH",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.2875,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-20",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-19 $0.2875",
+   "source_url": ""
+  },
+  {
    "company": "Calamos Convertible Opportunities and Income Fund",
    "ticker": "CHI",
    "exchange": "NASDAQ",
@@ -45544,6 +45559,21 @@
    "source_url": ""
   },
   {
+   "company": "Choice Hotels International, Inc.",
+   "ticker": "CHH",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.2875,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-20",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-19 $0.2875",
+   "source_url": ""
+  },
+  {
    "company": "Dollar General Corporation",
    "ticker": "DG",
    "exchange": "NYSE",
@@ -67351,6 +67381,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-07-21 $9.0",
+   "source_url": ""
+  },
+  {
+   "company": "Choice Hotels International, Inc.",
+   "ticker": "CHH",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.2875,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-19",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-19 $0.2875",
    "source_url": ""
   },
   {
