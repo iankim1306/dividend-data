@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11 06:17",
+ "updatedAt": "2026-12-11 09:36",
  "source": "company press releases via GNW/PRN newswires",
  "items": [
   {
@@ -10257,6 +10257,21 @@
    "wire": "EDGAR",
    "source_url": "https://www.sec.gov/Archives/edgar/data/764478/000076447826000042/bby-20260801.htm",
    "collected_at": "2026-09-05 09:20"
+  },
+  {
+   "company": "BUCKLE, INC",
+   "exchange": "NYSE",
+   "ticker": "BKE",
+   "security": "common",
+   "amount_per_share": 1.05,
+   "currency": "USD",
+   "record_date": "2026-01-31",
+   "payable_date": "2026-02-01",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/885245/000088524526000048/bke-20261031.htm",
+   "collected_at": "2026-12-11 09:27"
   },
   {
    "company": "Marsh & McLennan Companies, Inc.",
@@ -66939,6 +66954,21 @@
    "collected_at": "2026-10-13 06:17"
   },
   {
+   "company": "BUCKLE, INC",
+   "exchange": "NYSE",
+   "ticker": "BKE",
+   "security": "common",
+   "amount_per_share": 0.35,
+   "currency": "USD",
+   "record_date": "2026-10-31",
+   "payable_date": "2026-12-04",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/885245/000088524526000048/bke-20261031.htm",
+   "collected_at": "2026-12-11 09:27"
+  },
+  {
    "company": "Bitmine Immersion Technologies, Inc.",
    "exchange": "NYSE",
    "ticker": "BMNP",
@@ -79176,6 +79206,21 @@
    "collected_at": "2026-11-10 09:23"
   },
   {
+   "company": "California Bancorp",
+   "exchange": "Nasdaq",
+   "ticker": "BCAL",
+   "security": "common",
+   "amount_per_share": 0.12,
+   "currency": "USD",
+   "record_date": "2026-12-24",
+   "payable_date": "2027-01-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1795815/000149315226056182/ex99-1.htm",
+   "collected_at": "2026-12-11 09:18"
+  },
+  {
    "company": "Boardwalk REIT",
    "exchange": "TSX",
    "ticker": "BEI.UN",
@@ -79189,6 +79234,36 @@
    "wire": "PRN",
    "source_url": "https://www.prnewswire.com/news-releases/boardwalk-reit-reports-q3-2026-results-302928457.html",
    "collected_at": "2026-11-04 09:17"
+  },
+  {
+   "company": "Saul Centers, Inc.",
+   "exchange": "NYSE",
+   "ticker": "BFS",
+   "security": "preferred",
+   "amount_per_share": 0.3828125,
+   "currency": "USD",
+   "record_date": "2027-01-04",
+   "payable_date": "2027-01-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/saul-centers-declares-quarterly-dividends-302963930.html",
+   "collected_at": "2026-12-11 09:17"
+  },
+  {
+   "company": "Saul Centers, Inc.",
+   "exchange": "NYSE",
+   "ticker": "BFS",
+   "security": "preferred",
+   "amount_per_share": 0.375,
+   "currency": "USD",
+   "record_date": "2027-01-04",
+   "payable_date": "2027-01-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/saul-centers-declares-quarterly-dividends-302963930.html",
+   "collected_at": "2026-12-11 09:17"
   },
   {
    "company": "Braemar Hotels & Resorts Inc.",
@@ -79821,6 +79896,21 @@
    "collected_at": "2026-10-28 09:18"
   },
   {
+   "company": "Lument Finance Trust, Inc.",
+   "exchange": "NYSE",
+   "ticker": "LFT",
+   "security": "preferred",
+   "amount_per_share": 0.4921875,
+   "currency": "USD",
+   "record_date": "2027-01-04",
+   "payable_date": "2027-01-15",
+   "frequency": null,
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/lument-finance-trust-declares-preferred-stock-dividend-302963960.html",
+   "collected_at": "2026-12-11 09:17"
+  },
+  {
    "company": "Main Street Capital Corporation",
    "exchange": "NYSE",
    "ticker": "MAIN",
@@ -80209,6 +80299,21 @@
    "wire": "PRN",
    "source_url": "https://www.prnewswire.com/news-releases/vistra-declares-dividend-on-common-stock-series-b-preferred-stock-and-series-c-preferred-stock-302924208.html",
    "collected_at": "2026-10-30 06:17"
+  },
+  {
+   "company": "W. P. Carey Inc.",
+   "exchange": "NYSE",
+   "ticker": "WPC",
+   "security": "common",
+   "amount_per_share": 0.96,
+   "currency": "USD",
+   "record_date": "2026-12-31",
+   "payable_date": "2027-01-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/w-p-carey-increases-quarterly-dividend-to-0-960-per-share-302963801.html",
+   "collected_at": "2026-12-11 09:17"
   },
   {
    "company": "Xenia Hotels & Resorts, Inc.",
@@ -80616,6 +80721,21 @@
    "collected_at": "2026-12-04 09:17"
   },
   {
+   "company": "TriNet",
+   "exchange": "NYSE",
+   "ticker": "TNET",
+   "security": "common",
+   "amount_per_share": 0.29,
+   "currency": "USD",
+   "record_date": "2027-01-04",
+   "payable_date": "2027-01-25",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/trinet-announces-quarterly-dividend-302963890.html",
+   "collected_at": "2026-12-11 09:17"
+  },
+  {
    "company": "Versant Media Group, Inc.",
    "exchange": "Nasdaq",
    "ticker": "VSNT",
@@ -80721,6 +80841,21 @@
    "collected_at": "2026-12-09 09:17"
   },
   {
+   "company": "Marvell Technology, Inc.",
+   "exchange": "Nasdaq",
+   "ticker": "MRVL",
+   "security": "common",
+   "amount_per_share": 0.06,
+   "currency": "USD",
+   "record_date": "2027-01-08",
+   "payable_date": "2027-01-28",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026078397/a20261210dividendpressrele.htm",
+   "collected_at": "2026-12-11 09:18"
+  },
+  {
    "company": "The Mexico Fund, Inc.",
    "exchange": "NYSE",
    "ticker": "MXF",
@@ -80749,6 +80884,36 @@
    "wire": "PRN",
    "source_url": "https://www.prnewswire.com/news-releases/simpson-manufacturing-co-inc-declares-quarterly-dividend-302917543.html",
    "collected_at": "2026-10-24 00:17"
+  },
+  {
+   "company": "Argan, Inc.",
+   "exchange": "NYSE",
+   "ticker": "AGX",
+   "security": "common",
+   "amount_per_share": 0.7,
+   "currency": "USD",
+   "record_date": "2027-01-21",
+   "payable_date": "2027-01-29",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926136248/agx-ex99d1.htm",
+   "collected_at": "2026-12-11 09:21"
+  },
+  {
+   "company": "Saul Centers, Inc.",
+   "exchange": "NYSE",
+   "ticker": "BFS",
+   "security": "common",
+   "amount_per_share": 0.59,
+   "currency": "USD",
+   "record_date": "2027-01-15",
+   "payable_date": "2027-01-29",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/saul-centers-declares-quarterly-dividends-302963930.html",
+   "collected_at": "2026-12-11 09:17"
   },
   {
    "company": "Baidu, Inc.",
@@ -82071,6 +82236,21 @@
    "collected_at": "2026-12-03 09:17"
   },
   {
+   "company": "TE Connectivity plc",
+   "exchange": "NYSE",
+   "ticker": "TEL",
+   "security": "common",
+   "amount_per_share": 0.78,
+   "currency": "USD",
+   "record_date": "2027-02-19",
+   "payable_date": "2027-03-12",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/te-connectivity-declares-quarterly-dividend-302963915.html",
+   "collected_at": "2026-12-11 09:17"
+  },
+  {
    "company": "Boardwalk REIT",
    "exchange": "TSX",
    "ticker": "BEI.UN",
@@ -82281,5 +82461,5 @@
    "collected_at": "2026-11-06 09:37"
   }
  ],
- "count": 5506
+ "count": 5518
 }
