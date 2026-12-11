@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12 00:17",
+ "updatedAt": "2026-12-12 03:17",
  "source": "company press releases via GNW/PRN newswires",
  "items": [
   {
@@ -79941,6 +79941,21 @@
    "collected_at": "2026-12-11 09:17"
   },
   {
+   "company": "Lennox International Inc.",
+   "exchange": "NYSE",
+   "ticker": "LII",
+   "security": "common",
+   "amount_per_share": 1.36,
+   "currency": "USD",
+   "record_date": "2026-12-31",
+   "payable_date": "2027-01-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/lennox-declares-quarterly-dividend-and-announces-annual-meeting-302964673.html",
+   "collected_at": "2026-12-12 03:17"
+  },
+  {
    "company": "Main Street Capital Corporation",
    "exchange": "NYSE",
    "ticker": "MAIN",
@@ -82611,5 +82626,5 @@
    "collected_at": "2026-11-06 09:37"
   }
  ],
- "count": 5528
+ "count": 5529
 }
