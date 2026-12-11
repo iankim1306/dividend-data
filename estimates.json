@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-11 21:17",
+ "updatedAt": "2026-12-12 00:17",
  "note": "Estimated from each company's own confirmed declaration history. Amounts = most recent declared amount. Not declarations.",
- "count": 5223,
+ "count": 5225,
  "items": [
   {
    "company": "Agree Realty Corporation",
@@ -1576,21 +1576,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-07 $0.2154",
-   "source_url": ""
-  },
-  {
-   "company": "Kulicke and Soffa Industries, Inc.",
-   "ticker": "KLIC",
-   "exchange": "NASDAQ",
-   "security": "common",
-   "amount_per_share": 0.205,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-06",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-07 $0.205",
    "source_url": ""
   },
   {
@@ -20355,7 +20340,7 @@
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-10-07 $0.205",
+   "basis": "last confirmed 2027-01-06 $0.205",
    "source_url": ""
   },
   {
@@ -27991,6 +27976,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-02-16 $1.82",
+   "source_url": ""
+  },
+  {
+   "company": "Abbott",
+   "ticker": "ABT",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.67,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-05-18",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-16 $0.67",
    "source_url": ""
   },
   {
@@ -42345,7 +42345,7 @@
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-10-07 $0.205",
+   "basis": "last confirmed 2027-01-06 $0.205",
    "source_url": ""
   },
   {
@@ -49966,6 +49966,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-02-16 $1.82",
+   "source_url": ""
+  },
+  {
+   "company": "Abbott",
+   "ticker": "ABT",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.67,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-08-17",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-16 $0.67",
    "source_url": ""
   },
   {
@@ -64215,7 +64230,7 @@
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-10-07 $0.205",
+   "basis": "last confirmed 2027-01-06 $0.205",
    "source_url": ""
   },
   {
@@ -71836,6 +71851,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-02-16 $1.82",
+   "source_url": ""
+  },
+  {
+   "company": "Abbott",
+   "ticker": "ABT",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.67,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-11-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-16 $0.67",
    "source_url": ""
   },
   {
