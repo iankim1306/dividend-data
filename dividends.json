@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12 03:17",
+ "updatedAt": "2026-12-12 06:17",
  "source": "company press releases via GNW/PRN newswires",
  "items": [
   {
@@ -82311,6 +82311,21 @@
    "collected_at": "2026-12-04 06:17"
   },
   {
+   "company": "Zoetis Inc.",
+   "exchange": "NYSE",
+   "ticker": "ZTS",
+   "security": "common",
+   "amount_per_share": 0.55,
+   "currency": "USD",
+   "record_date": "2027-01-20",
+   "payable_date": "2027-03-02",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/shareholder-returns-kept-climbing-in-the-week-the-fed-lifted-rates-302964783.html",
+   "collected_at": "2026-12-12 06:17"
+  },
+  {
    "company": "Amgen",
    "exchange": "NASDAQ",
    "ticker": "AMGN",
@@ -82626,5 +82641,5 @@
    "collected_at": "2026-11-06 09:37"
   }
  ],
- "count": 5529
+ "count": 5530
 }

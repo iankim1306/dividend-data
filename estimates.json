@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-12 03:17",
+ "updatedAt": "2026-12-12 06:17",
  "note": "Estimated from each company's own confirmed declaration history. Amounts = most recent declared amount. Not declarations.",
- "count": 5228,
+ "count": 5231,
  "items": [
   {
    "company": "Agree Realty Corporation",
@@ -32014,6 +32014,21 @@
    "source_url": ""
   },
   {
+   "company": "Zoetis Inc.",
+   "ticker": "ZTS",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.55,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-01",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-02 $0.55",
+   "source_url": ""
+  },
+  {
    "company": "TechnipFMC",
    "ticker": "FTI",
    "exchange": "NYSE",
@@ -54019,6 +54034,21 @@
    "source_url": ""
   },
   {
+   "company": "Zoetis Inc.",
+   "ticker": "ZTS",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.55,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-08-31",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-02 $0.55",
+   "source_url": ""
+  },
+  {
    "company": "Allspring Income Opportunities Fund",
    "ticker": "EAD",
    "exchange": "NYSE American",
@@ -75991,6 +76021,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-01 $0.895",
+   "source_url": ""
+  },
+  {
+   "company": "Zoetis Inc.",
+   "ticker": "ZTS",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.55,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-11-30",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-02 $0.55",
    "source_url": ""
   },
   {
