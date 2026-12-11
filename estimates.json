@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-11 18:17",
+ "updatedAt": "2026-12-11 21:17",
  "note": "Estimated from each company's own confirmed declaration history. Amounts = most recent declared amount. Not declarations.",
- "count": 5220,
+ "count": 5223,
  "items": [
   {
    "company": "Agree Realty Corporation",
@@ -22834,6 +22834,21 @@
    "source_url": ""
   },
   {
+   "company": "PG&E Corporation",
+   "ticker": "PCG",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.075,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.075",
+   "source_url": ""
+  },
+  {
    "company": "Park Hotels & Resorts Inc.",
    "ticker": "PK",
    "exchange": "NYSE",
@@ -44869,6 +44884,21 @@
    "source_url": ""
   },
   {
+   "company": "PG&E Corporation",
+   "ticker": "PCG",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.075,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.075",
+   "source_url": ""
+  },
+  {
    "company": "Park Hotels & Resorts Inc.",
    "ticker": "PK",
    "exchange": "NYSE",
@@ -66691,6 +66721,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-15 $0.02",
+   "source_url": ""
+  },
+  {
+   "company": "PG&E Corporation",
+   "ticker": "PCG",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.075,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.075",
    "source_url": ""
   },
   {
