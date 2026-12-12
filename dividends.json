@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12 06:17",
+ "updatedAt": "2026-12-12 09:31",
  "source": "company press releases via GNW/PRN newswires",
  "items": [
   {
@@ -73702,6 +73702,21 @@
    "collected_at": "2026-11-06 09:43"
   },
   {
+   "company": "MCAP Inc.",
+   "exchange": "OTC",
+   "ticker": "MCAP",
+   "security": "common",
+   "amount_per_share": 0.1,
+   "currency": "USD",
+   "record_date": "2026-12-17",
+   "payable_date": "2026-12-24",
+   "frequency": "quarterly",
+   "us_listed": false,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/mcap-inc-announces-0-10-quarterly-dividend-per-share-302964878.html",
+   "collected_at": "2026-12-12 09:17"
+  },
+  {
    "company": "STEVEN MADDEN, LTD.",
    "exchange": "NASDAQ",
    "ticker": "SHOO",
@@ -78139,6 +78154,21 @@
    "wire": "EDGAR",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1137789/000113778926000300/stx-20261027.htm",
    "collected_at": "2026-10-28 09:18"
+  },
+  {
+   "company": "Alerus Financial Corporation",
+   "exchange": "NASDAQ",
+   "ticker": "ALRS",
+   "security": "common",
+   "amount_per_share": 0.22,
+   "currency": "USD",
+   "record_date": "2026-12-23",
+   "payable_date": "2027-01-08",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/903419/000143774926039524/ex_1001102.htm",
+   "collected_at": "2026-12-12 09:18"
   },
   {
    "company": "Dine Brands Global, Inc.",
@@ -82641,5 +82671,5 @@
    "collected_at": "2026-11-06 09:37"
   }
  ],
- "count": 5530
+ "count": 5532
 }
