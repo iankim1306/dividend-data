@@ -1,67 +1,7 @@
 {
- "updatedAt": "2026-12-15 03:17",
+ "updatedAt": "2026-12-15 06:17",
  "source": "company press releases via GNW/PRN newswires",
  "items": [
-  {
-   "company": "Microsoft Corporation",
-   "exchange": "Nasdaq",
-   "ticker": "MSFT",
-   "security": "common",
-   "amount_per_share": 0.83,
-   "currency": "USD",
-   "record_date": "2024-11-21",
-   "payable_date": "2024-12-12",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "wire": "EDGAR",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526191507/msft-20260331.htm",
-   "collected_at": "2026-08-13 12:07"
-  },
-  {
-   "company": "Golub Capital BDC, Inc.",
-   "exchange": "Nasdaq",
-   "ticker": "GBDC",
-   "security": "common",
-   "amount_per_share": 0.04,
-   "currency": "USD",
-   "record_date": "2024-11-29",
-   "payable_date": "2024-12-13",
-   "frequency": "special",
-   "us_listed": true,
-   "wire": "EDGAR",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1476765/000147676526000085/gbdc-20260930.htm",
-   "collected_at": "2026-11-18 09:18"
-  },
-  {
-   "company": "Golub Capital BDC, Inc.",
-   "exchange": "Nasdaq",
-   "ticker": "GBDC",
-   "security": "common",
-   "amount_per_share": 0.05,
-   "currency": "USD",
-   "record_date": "2024-11-29",
-   "payable_date": "2024-12-13",
-   "frequency": "special",
-   "us_listed": true,
-   "wire": "EDGAR",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1476765/000147676526000085/gbdc-20260930.htm",
-   "collected_at": "2026-11-18 09:18"
-  },
-  {
-   "company": "Tetra Tech, Inc.",
-   "exchange": "Nasdaq",
-   "ticker": "TTEK",
-   "security": "common",
-   "amount_per_share": 0.058,
-   "currency": "USD",
-   "record_date": "2024-11-27",
-   "payable_date": "2024-12-13",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "wire": "EDGAR",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/831641/000083164126000011/ttek-20260329.htm",
-   "collected_at": "2026-08-13 12:19"
-  },
   {
    "company": "Red Violet, Inc.",
    "exchange": "Nasdaq",
@@ -74976,6 +74916,21 @@
    "collected_at": "2026-11-12 06:17"
   },
   {
+   "company": "Ares Dynamic Credit Allocation Fund, Inc.",
+   "exchange": "NYSE",
+   "ticker": "ARDC",
+   "security": "common",
+   "amount_per_share": 0.1125,
+   "currency": "USD",
+   "record_date": "2026-12-21",
+   "payable_date": "2026-12-31",
+   "frequency": "monthly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/ares-dynamic-credit-allocation-fund-declares-a-monthly-distribution-of-0-1125-per-share-302966907.html",
+   "collected_at": "2026-12-15 06:17"
+  },
+  {
    "company": "Ares Management Corporation",
    "exchange": "NYSE",
    "ticker": "ARES",
@@ -79851,6 +79806,21 @@
    "collected_at": "2026-11-20 09:29"
   },
   {
+   "company": "Invesco Mortgage Capital Inc.",
+   "exchange": "NYSE",
+   "ticker": "IVR",
+   "security": "common",
+   "amount_per_share": 0.12,
+   "currency": "USD",
+   "record_date": "2026-12-28",
+   "payable_date": "2027-01-15",
+   "frequency": "monthly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/invesco-mortgage-capital-inc-december-2026-dividend-announcement-and-november-financial-update-302966950.html",
+   "collected_at": "2026-12-15 06:17"
+  },
+  {
    "company": "Johnson Controls International plc",
    "exchange": "NYSE",
    "ticker": "JCI",
@@ -82671,5 +82641,5 @@
    "collected_at": "2026-11-06 09:37"
   }
  ],
- "count": 5532
+ "count": 5530
 }

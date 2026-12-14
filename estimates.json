@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-15 03:17",
+ "updatedAt": "2026-12-15 06:17",
  "note": "Estimated from each company's own confirmed declaration history. Amounts = most recent declared amount. Not declarations.",
- "count": 5352,
+ "count": 5350,
  "items": [
   {
    "company": "Apple Hospitality REIT, Inc.",
@@ -541,21 +541,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-06-30 $1.0437",
-   "source_url": ""
-  },
-  {
-   "company": "Ares Dynamic Credit Allocation Fund, Inc.",
-   "ticker": "ARDC",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.1125,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2026-12-30",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.1125",
    "source_url": ""
   },
   {
@@ -1651,21 +1636,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-14 $0.118138",
-   "source_url": ""
-  },
-  {
-   "company": "Invesco Mortgage Capital Inc.",
-   "ticker": "IVR",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.12,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-13",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-14 $0.12",
    "source_url": ""
   },
   {
@@ -3394,21 +3364,6 @@
    "source_url": ""
   },
   {
-   "company": "Ares Dynamic Credit Allocation Fund, Inc.",
-   "ticker": "ARDC",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.1125,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-29",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.1125",
-   "source_url": ""
-  },
-  {
    "company": "Infrastructure Capital Advisors",
    "ticker": "BNDS",
    "exchange": "NYSE Arca",
@@ -3781,6 +3736,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-31 $4.5",
+   "source_url": ""
+  },
+  {
+   "company": "Ares Dynamic Credit Allocation Fund, Inc.",
+   "ticker": "ARDC",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.1125,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-01-30",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.1125",
    "source_url": ""
   },
   {
@@ -5674,21 +5644,6 @@
    "source_url": ""
   },
   {
-   "company": "Invesco Mortgage Capital Inc.",
-   "ticker": "IVR",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.12,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-02-12",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-14 $0.12",
-   "source_url": ""
-  },
-  {
    "company": "Kaiser Aluminum Corporation",
    "ticker": "KALU",
    "exchange": "NASDAQ",
@@ -6046,6 +6001,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-15 $0.1265",
+   "source_url": ""
+  },
+  {
+   "company": "Invesco Mortgage Capital Inc.",
+   "ticker": "IVR",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.12,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-02-14",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.12",
    "source_url": ""
   },
   {
@@ -8434,21 +8404,6 @@
    "source_url": ""
   },
   {
-   "company": "Ares Dynamic Credit Allocation Fund, Inc.",
-   "ticker": "ARDC",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.1125,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-02-28",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.1125",
-   "source_url": ""
-  },
-  {
    "company": "Infrastructure Capital Advisors",
    "ticker": "BNDS",
    "exchange": "NYSE Arca",
@@ -8701,6 +8656,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-30 $0.5625",
+   "source_url": ""
+  },
+  {
+   "company": "Ares Dynamic Credit Allocation Fund, Inc.",
+   "ticker": "ARDC",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.1125,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-01",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.1125",
    "source_url": ""
   },
   {
@@ -12349,21 +12319,6 @@
    "source_url": ""
   },
   {
-   "company": "Invesco Mortgage Capital Inc.",
-   "ticker": "IVR",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.12,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-03-14",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-14 $0.12",
-   "source_url": ""
-  },
-  {
    "company": "PermRock Royalty Trust",
    "ticker": "PRT",
    "exchange": "NYSE",
@@ -13261,6 +13216,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-15 $0.4625",
+   "source_url": ""
+  },
+  {
+   "company": "Invesco Mortgage Capital Inc.",
+   "ticker": "IVR",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.12,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-16",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.12",
    "source_url": ""
   },
   {
@@ -16249,21 +16219,6 @@
    "source_url": ""
   },
   {
-   "company": "Ares Dynamic Credit Allocation Fund, Inc.",
-   "ticker": "ARDC",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.1125,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-03-30",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.1125",
-   "source_url": ""
-  },
-  {
    "company": "Infrastructure Capital Advisors",
    "ticker": "BNDS",
    "exchange": "NYSE Arca",
@@ -16726,6 +16681,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-30 $0.5",
+   "source_url": ""
+  },
+  {
+   "company": "Ares Dynamic Credit Allocation Fund, Inc.",
+   "ticker": "ARDC",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.1125,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-31",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.1125",
    "source_url": ""
   },
   {
@@ -21049,21 +21019,6 @@
    "source_url": ""
   },
   {
-   "company": "Invesco Mortgage Capital Inc.",
-   "ticker": "IVR",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.12,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-13",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-14 $0.12",
-   "source_url": ""
-  },
-  {
    "company": "Vail Resorts, Inc.",
    "ticker": "MTN",
    "exchange": "NYSE",
@@ -21691,6 +21646,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-15 $0.06",
+   "source_url": ""
+  },
+  {
+   "company": "Invesco Mortgage Capital Inc.",
+   "ticker": "IVR",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.12,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-15",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.12",
    "source_url": ""
   },
   {
@@ -24229,21 +24199,6 @@
    "source_url": ""
   },
   {
-   "company": "Ares Dynamic Credit Allocation Fund, Inc.",
-   "ticker": "ARDC",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.1125,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-29",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.1125",
-   "source_url": ""
-  },
-  {
    "company": "Infrastructure Capital Advisors",
    "ticker": "BNDS",
    "exchange": "NYSE Arca",
@@ -24541,6 +24496,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-29 $0.7",
+   "source_url": ""
+  },
+  {
+   "company": "Ares Dynamic Credit Allocation Fund, Inc.",
+   "ticker": "ARDC",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.1125,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-30",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.1125",
    "source_url": ""
   },
   {
@@ -26764,21 +26734,6 @@
    "source_url": ""
   },
   {
-   "company": "Invesco Mortgage Capital Inc.",
-   "ticker": "IVR",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.12,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-05-13",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-14 $0.12",
-   "source_url": ""
-  },
-  {
    "company": "Kadant Inc.",
    "ticker": "KAI",
    "exchange": "NYSE",
@@ -27451,6 +27406,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-03-16 $0.06",
+   "source_url": ""
+  },
+  {
+   "company": "Invesco Mortgage Capital Inc.",
+   "ticker": "IVR",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.12,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-05-15",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.12",
    "source_url": ""
   },
   {
@@ -30079,21 +30049,6 @@
    "source_url": ""
   },
   {
-   "company": "Ares Dynamic Credit Allocation Fund, Inc.",
-   "ticker": "ARDC",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.1125,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-05-29",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.1125",
-   "source_url": ""
-  },
-  {
    "company": "Infrastructure Capital Advisors",
    "ticker": "BNDS",
    "exchange": "NYSE Arca",
@@ -30301,6 +30256,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-30 $0.165",
+   "source_url": ""
+  },
+  {
+   "company": "Ares Dynamic Credit Allocation Fund, Inc.",
+   "ticker": "ARDC",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.1125,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-05-30",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.1125",
    "source_url": ""
   },
   {
@@ -34219,21 +34189,6 @@
    "source_url": ""
   },
   {
-   "company": "Invesco Mortgage Capital Inc.",
-   "ticker": "IVR",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.12,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-06-12",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-14 $0.12",
-   "source_url": ""
-  },
-  {
    "company": "PermRock Royalty Trust",
    "ticker": "PRT",
    "exchange": "NYSE",
@@ -34471,6 +34426,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-14 $0.15",
+   "source_url": ""
+  },
+  {
+   "company": "Invesco Mortgage Capital Inc.",
+   "ticker": "IVR",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.12,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-14",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.12",
    "source_url": ""
   },
   {
@@ -38014,21 +37984,6 @@
    "source_url": ""
   },
   {
-   "company": "Ares Dynamic Credit Allocation Fund, Inc.",
-   "ticker": "ARDC",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.1125,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-06-28",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.1125",
-   "source_url": ""
-  },
-  {
    "company": "Auburn National Bancorporation, Inc.",
    "ticker": "AUBN",
    "exchange": "Nasdaq",
@@ -38446,6 +38401,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-29 $0.48",
+   "source_url": ""
+  },
+  {
+   "company": "Ares Dynamic Credit Allocation Fund, Inc.",
+   "ticker": "ARDC",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.1125,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-29",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.1125",
    "source_url": ""
   },
   {
@@ -43039,21 +43009,6 @@
    "source_url": ""
   },
   {
-   "company": "Invesco Mortgage Capital Inc.",
-   "ticker": "IVR",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.12,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-12",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-14 $0.12",
-   "source_url": ""
-  },
-  {
    "company": "McCormick & Company, Incorporated",
    "ticker": "MKC",
    "exchange": "NYSE",
@@ -43336,6 +43291,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-03-16 $0.06",
+   "source_url": ""
+  },
+  {
+   "company": "Invesco Mortgage Capital Inc.",
+   "ticker": "IVR",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.12,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-14",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.12",
    "source_url": ""
   },
   {
@@ -46204,21 +46174,6 @@
    "source_url": ""
   },
   {
-   "company": "Ares Dynamic Credit Allocation Fund, Inc.",
-   "ticker": "ARDC",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.1125,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-28",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.1125",
-   "source_url": ""
-  },
-  {
    "company": "Infrastructure Capital Advisors",
    "ticker": "BNDS",
    "exchange": "NYSE Arca",
@@ -46516,6 +46471,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-30 $0.165",
+   "source_url": ""
+  },
+  {
+   "company": "Ares Dynamic Credit Allocation Fund, Inc.",
+   "ticker": "ARDC",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.1125,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-29",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.1125",
    "source_url": ""
   },
   {
@@ -48754,21 +48724,6 @@
    "source_url": ""
   },
   {
-   "company": "Invesco Mortgage Capital Inc.",
-   "ticker": "IVR",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.12,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-08-11",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-14 $0.12",
-   "source_url": ""
-  },
-  {
    "company": "PermRock Royalty Trust",
    "ticker": "PRT",
    "exchange": "NYSE",
@@ -49261,6 +49216,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-03-16 $0.06",
+   "source_url": ""
+  },
+  {
+   "company": "Invesco Mortgage Capital Inc.",
+   "ticker": "IVR",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.12,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-08-13",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.12",
    "source_url": ""
   },
   {
@@ -51754,21 +51724,6 @@
    "source_url": ""
   },
   {
-   "company": "Ares Dynamic Credit Allocation Fund, Inc.",
-   "ticker": "ARDC",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.1125,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-08-27",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.1125",
-   "source_url": ""
-  },
-  {
    "company": "Atlantic Union Bankshares Corporation",
    "ticker": "AUB",
    "exchange": "NYSE",
@@ -52306,6 +52261,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-27 $0.46",
+   "source_url": ""
+  },
+  {
+   "company": "Ares Dynamic Credit Allocation Fund, Inc.",
+   "ticker": "ARDC",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.1125,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-08-28",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.1125",
    "source_url": ""
   },
   {
@@ -56059,21 +56029,6 @@
    "source_url": ""
   },
   {
-   "company": "Invesco Mortgage Capital Inc.",
-   "ticker": "IVR",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.12,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-09-10",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-14 $0.12",
-   "source_url": ""
-  },
-  {
    "company": "The St. Joe Company",
    "ticker": "JOE",
    "exchange": "NYSE",
@@ -56401,6 +56356,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-03-16 $0.06",
+   "source_url": ""
+  },
+  {
+   "company": "Invesco Mortgage Capital Inc.",
+   "ticker": "IVR",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.12,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-12",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.12",
    "source_url": ""
   },
   {
@@ -59944,21 +59914,6 @@
    "source_url": ""
   },
   {
-   "company": "Ares Dynamic Credit Allocation Fund, Inc.",
-   "ticker": "ARDC",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.1125,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-09-26",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.1125",
-   "source_url": ""
-  },
-  {
    "company": "Infrastructure Capital Advisors",
    "ticker": "BNDS",
    "exchange": "NYSE Arca",
@@ -60196,6 +60151,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-09-28 $0.88",
+   "source_url": ""
+  },
+  {
+   "company": "Ares Dynamic Credit Allocation Fund, Inc.",
+   "ticker": "ARDC",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.1125,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-27",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.1125",
    "source_url": ""
   },
   {
@@ -64894,21 +64864,6 @@
    "source_url": ""
   },
   {
-   "company": "Invesco Mortgage Capital Inc.",
-   "ticker": "IVR",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.12,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-10",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-14 $0.12",
-   "source_url": ""
-  },
-  {
    "company": "PermRock Royalty Trust",
    "ticker": "PRT",
    "exchange": "NYSE",
@@ -65176,6 +65131,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-13 $0.15",
+   "source_url": ""
+  },
+  {
+   "company": "Invesco Mortgage Capital Inc.",
+   "ticker": "IVR",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.12,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-12",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.12",
    "source_url": ""
   },
   {
@@ -68044,21 +68014,6 @@
    "source_url": ""
   },
   {
-   "company": "Ares Dynamic Credit Allocation Fund, Inc.",
-   "ticker": "ARDC",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.1125,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-26",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.1125",
-   "source_url": ""
-  },
-  {
    "company": "Infrastructure Capital Advisors",
    "ticker": "BNDS",
    "exchange": "NYSE Arca",
@@ -68326,6 +68281,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-28 $0.34",
+   "source_url": ""
+  },
+  {
+   "company": "Ares Dynamic Credit Allocation Fund, Inc.",
+   "ticker": "ARDC",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.1125,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-27",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.1125",
    "source_url": ""
   },
   {
@@ -70579,21 +70549,6 @@
    "source_url": ""
   },
   {
-   "company": "Invesco Mortgage Capital Inc.",
-   "ticker": "IVR",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.12,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-11-09",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-14 $0.12",
-   "source_url": ""
-  },
-  {
    "company": "METROPOLITAN BANK HOLDING CORP.",
    "ticker": "MCB",
    "exchange": "New York Stock Exchange",
@@ -70906,6 +70861,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-12 $0.1",
+   "source_url": ""
+  },
+  {
+   "company": "Invesco Mortgage Capital Inc.",
+   "ticker": "IVR",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.12,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-11-11",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.12",
    "source_url": ""
   },
   {
@@ -73684,21 +73654,6 @@
    "source_url": ""
   },
   {
-   "company": "Ares Dynamic Credit Allocation Fund, Inc.",
-   "ticker": "ARDC",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.1125,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-11-25",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.1125",
-   "source_url": ""
-  },
-  {
    "company": "Infrastructure Capital Advisors",
    "ticker": "BNDS",
    "exchange": "NYSE Arca",
@@ -73936,6 +73891,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-27 $0.12",
+   "source_url": ""
+  },
+  {
+   "company": "Ares Dynamic Credit Allocation Fund, Inc.",
+   "ticker": "ARDC",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.1125,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-11-26",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.1125",
    "source_url": ""
   },
   {
@@ -77629,21 +77599,6 @@
    "source_url": ""
   },
   {
-   "company": "Invesco Mortgage Capital Inc.",
-   "ticker": "IVR",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.12,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-12-09",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-14 $0.12",
-   "source_url": ""
-  },
-  {
    "company": "Kronos Worldwide, Inc.",
    "ticker": "KRO",
    "exchange": "NYSE",
@@ -78346,6 +78301,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-11 $0.0875",
+   "source_url": ""
+  },
+  {
+   "company": "Invesco Mortgage Capital Inc.",
+   "ticker": "IVR",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.12,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-11",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.12",
    "source_url": ""
   },
   {
