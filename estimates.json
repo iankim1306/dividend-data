@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-15 06:17",
+ "updatedAt": "2026-12-15 09:34",
  "note": "Estimated from each company's own confirmed declaration history. Amounts = most recent declared amount. Not declarations.",
- "count": 5350,
+ "count": 5363,
  "items": [
   {
    "company": "Apple Hospitality REIT, Inc.",
@@ -4531,21 +4531,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-02 $0.32",
-   "source_url": ""
-  },
-  {
-   "company": "AT&T",
-   "ticker": "T",
-   "exchange": "NYSE",
-   "security": "preferred",
-   "amount_per_share": 296.875,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-02-01",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-02 $296.875",
    "source_url": ""
   },
   {
@@ -9784,6 +9769,21 @@
    "source_url": ""
   },
   {
+   "company": "Hewlett Packard Enterprise",
+   "ticker": "HPE",
+   "exchange": "NYSE",
+   "security": "preferred",
+   "amount_per_share": 0.953125,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-02",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-01 $0.953125",
+   "source_url": ""
+  },
+  {
    "company": "H2O America",
    "ticker": "HTO",
    "exchange": "NASDAQ",
@@ -12061,6 +12061,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-11 $0.2",
+   "source_url": ""
+  },
+  {
+   "company": "RCI Hospitality Holdings, Inc.",
+   "ticker": "RICK",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.08,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-12",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-11 $0.08",
    "source_url": ""
   },
   {
@@ -19744,21 +19759,6 @@
    "source_url": ""
   },
   {
-   "company": "TELUS Corporation",
-   "ticker": "T",
-   "exchange": "TSX",
-   "security": "common",
-   "amount_per_share": 0.1875,
-   "currency": "CAD",
-   "record_date": "",
-   "payable_date": "2027-04-05",
-   "frequency": "quarterly",
-   "us_listed": false,
-   "status": "estimated",
-   "basis": "last confirmed 2027-01-04 $0.1875",
-   "source_url": ""
-  },
-  {
    "company": "TrustCo Bank Corp NY",
    "ticker": "TRST",
    "exchange": "Nasdaq Global Select Market",
@@ -23914,6 +23914,21 @@
    "source_url": ""
   },
   {
+   "company": "Oracle Corporation",
+   "ticker": "ORCL",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.5,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-26",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-25 $0.5",
+   "source_url": ""
+  },
+  {
    "company": "RGA",
    "ticker": "RGA",
    "exchange": "NYSE",
@@ -24844,6 +24859,21 @@
    "source_url": ""
   },
   {
+   "company": "IMMERSION CORPORATION",
+   "ticker": "IMMR",
+   "exchange": "The Nasdaq Global Market",
+   "security": "common",
+   "amount_per_share": 0.1,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-30",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.1",
+   "source_url": ""
+  },
+  {
    "company": "Invesco Quality Municipal Income Trust",
    "ticker": "IQI",
    "exchange": "",
@@ -25762,6 +25792,21 @@
    "company": "AT&T",
    "ticker": "T",
    "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.2775,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-05-03",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-01 $0.2775",
+   "source_url": ""
+  },
+  {
+   "company": "AT&T",
+   "ticker": "T",
+   "exchange": "NYSE",
    "security": "preferred",
    "amount_per_share": 296.875,
    "currency": "USD",
@@ -25770,7 +25815,7 @@
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-02 $296.875",
+   "basis": "last confirmed 2027-02-01 $296.875",
    "source_url": ""
   },
   {
@@ -31549,6 +31594,21 @@
    "source_url": ""
   },
   {
+   "company": "Hewlett Packard Enterprise",
+   "ticker": "HPE",
+   "exchange": "NYSE",
+   "security": "preferred",
+   "amount_per_share": 0.953125,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-01",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-01 $0.953125",
+   "source_url": ""
+  },
+  {
    "company": "H2O America",
    "ticker": "HTO",
    "exchange": "NASDAQ",
@@ -34051,6 +34111,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-11 $0.2",
+   "source_url": ""
+  },
+  {
+   "company": "RCI Hospitality Holdings, Inc.",
+   "ticker": "RICK",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.08,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-11",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-11 $0.08",
    "source_url": ""
   },
   {
@@ -41794,21 +41869,6 @@
    "source_url": ""
   },
   {
-   "company": "TELUS Corporation",
-   "ticker": "T",
-   "exchange": "TSX",
-   "security": "common",
-   "amount_per_share": 0.1875,
-   "currency": "CAD",
-   "record_date": "",
-   "payable_date": "2027-07-05",
-   "frequency": "quarterly",
-   "us_listed": false,
-   "status": "estimated",
-   "basis": "last confirmed 2027-01-04 $0.1875",
-   "source_url": ""
-  },
-  {
    "company": "TrustCo Bank Corp NY",
    "ticker": "TRST",
    "exchange": "Nasdaq Global Select Market",
@@ -46009,6 +46069,21 @@
    "source_url": ""
   },
   {
+   "company": "Oracle Corporation",
+   "ticker": "ORCL",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.5,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-26",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-25 $0.5",
+   "source_url": ""
+  },
+  {
    "company": "RGA",
    "ticker": "RGA",
    "exchange": "NYSE",
@@ -47269,6 +47344,21 @@
    "source_url": ""
   },
   {
+   "company": "IMMERSION CORPORATION",
+   "ticker": "IMMR",
+   "exchange": "The Nasdaq Global Market",
+   "security": "common",
+   "amount_per_share": 0.1,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-30",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.1",
+   "source_url": ""
+  },
+  {
    "company": "Quaker Houghton",
    "ticker": "KWR",
    "exchange": "NYSE",
@@ -47872,6 +47962,21 @@
    "company": "AT&T",
    "ticker": "T",
    "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.2775,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-08-02",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-01 $0.2775",
+   "source_url": ""
+  },
+  {
+   "company": "AT&T",
+   "ticker": "T",
+   "exchange": "NYSE",
    "security": "preferred",
    "amount_per_share": 296.875,
    "currency": "USD",
@@ -47880,7 +47985,7 @@
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-02 $296.875",
+   "basis": "last confirmed 2027-02-01 $296.875",
    "source_url": ""
   },
   {
@@ -53554,6 +53659,21 @@
    "source_url": ""
   },
   {
+   "company": "Hewlett Packard Enterprise",
+   "ticker": "HPE",
+   "exchange": "NYSE",
+   "security": "preferred",
+   "amount_per_share": 0.953125,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-08-31",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-01 $0.953125",
+   "source_url": ""
+  },
+  {
    "company": "H2O America",
    "ticker": "HTO",
    "exchange": "NASDAQ",
@@ -56131,6 +56251,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-14 $0.008479",
+   "source_url": ""
+  },
+  {
+   "company": "RCI Hospitality Holdings, Inc.",
+   "ticker": "RICK",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.08,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-10",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-11 $0.08",
    "source_url": ""
   },
   {
@@ -63694,21 +63829,6 @@
    "source_url": ""
   },
   {
-   "company": "TELUS Corporation",
-   "ticker": "T",
-   "exchange": "TSX",
-   "security": "common",
-   "amount_per_share": 0.1875,
-   "currency": "CAD",
-   "record_date": "",
-   "payable_date": "2027-10-04",
-   "frequency": "quarterly",
-   "us_listed": false,
-   "status": "estimated",
-   "basis": "last confirmed 2027-01-04 $0.1875",
-   "source_url": ""
-  },
-  {
    "company": "TrustCo Bank Corp NY",
    "ticker": "TRST",
    "exchange": "Nasdaq Global Select Market",
@@ -67939,6 +68059,21 @@
    "source_url": ""
   },
   {
+   "company": "Oracle Corporation",
+   "ticker": "ORCL",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.5,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-25",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-25 $0.5",
+   "source_url": ""
+  },
+  {
    "company": "RGA",
    "ticker": "RGA",
    "exchange": "NYSE",
@@ -69199,6 +69334,21 @@
    "source_url": ""
   },
   {
+   "company": "IMMERSION CORPORATION",
+   "ticker": "IMMR",
+   "exchange": "The Nasdaq Global Market",
+   "security": "common",
+   "amount_per_share": 0.1,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-29",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.1",
+   "source_url": ""
+  },
+  {
    "company": "Quaker Houghton",
    "ticker": "KWR",
    "exchange": "NYSE",
@@ -69832,6 +69982,21 @@
    "company": "AT&T",
    "ticker": "T",
    "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.2775,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-11-01",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-01 $0.2775",
+   "source_url": ""
+  },
+  {
+   "company": "AT&T",
+   "ticker": "T",
+   "exchange": "NYSE",
    "security": "preferred",
    "amount_per_share": 296.875,
    "currency": "USD",
@@ -69840,7 +70005,7 @@
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-02 $296.875",
+   "basis": "last confirmed 2027-02-01 $296.875",
    "source_url": ""
   },
   {
@@ -75589,6 +75754,21 @@
    "source_url": ""
   },
   {
+   "company": "Hewlett Packard Enterprise",
+   "ticker": "HPE",
+   "exchange": "NYSE",
+   "security": "preferred",
+   "amount_per_share": 0.953125,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-11-30",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-01 $0.953125",
+   "source_url": ""
+  },
+  {
    "company": "H2O America",
    "ticker": "HTO",
    "exchange": "NASDAQ",
@@ -78166,6 +78346,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-15 $1562.5",
+   "source_url": ""
+  },
+  {
+   "company": "RCI Hospitality Holdings, Inc.",
+   "ticker": "RICK",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.08,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-10",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-11 $0.08",
    "source_url": ""
   },
   {
