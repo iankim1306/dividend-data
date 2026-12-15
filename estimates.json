@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-16 03:17",
+ "updatedAt": "2026-12-16 06:17",
  "note": "Estimated from each company's own confirmed declaration history. Amounts = most recent declared amount. Not declarations.",
- "count": 5376,
+ "count": 5383,
  "items": [
   {
    "company": "iShares Core Dividend Growth ETF",
@@ -3334,21 +3334,6 @@
    "source_url": ""
   },
   {
-   "company": "Camden National Corporation",
-   "ticker": "CAC",
-   "exchange": "NASDAQ",
-   "security": "common",
-   "amount_per_share": 0.42,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-29",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-30 $0.42",
-   "source_url": ""
-  },
-  {
    "company": "CONSOLIDATED WATER CO. LTD.",
    "ticker": "CWCO",
    "exchange": "Nasdaq",
@@ -5011,21 +4996,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-10 $0.4",
-   "source_url": ""
-  },
-  {
-   "company": "Nucor Corporation",
-   "ticker": "NUE",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.56,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-02-09",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-10 $0.56",
    "source_url": ""
   },
   {
@@ -19774,6 +19744,21 @@
    "source_url": ""
   },
   {
+   "company": "Bluerock Homes Trust, Inc.",
+   "ticker": "BHM",
+   "exchange": "NYSE American",
+   "security": "common",
+   "amount_per_share": 0.125,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-06",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-05 $0.125",
+   "source_url": ""
+  },
+  {
    "company": "BRT APARTMENTS CORP.",
    "ticker": "BRT",
    "exchange": "NYSE",
@@ -22219,6 +22204,21 @@
    "source_url": ""
   },
   {
+   "company": "EastGroup Properties, Inc.",
+   "ticker": "EGP",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 1.75,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $1.75",
+   "source_url": ""
+  },
+  {
    "company": "Encompass Health Corp.",
    "ticker": "EHC",
    "exchange": "NYSE",
@@ -22381,21 +22381,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-15 $17.19",
-   "source_url": ""
-  },
-  {
-   "company": "Huntington Bancshares Incorporated",
-   "ticker": "HBANM",
-   "exchange": "",
-   "security": "preferred",
-   "amount_per_share": 1406.25,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-16",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2027-01-15 $1406.25",
    "source_url": ""
   },
   {
@@ -23356,6 +23341,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-21 $1.11",
+   "source_url": ""
+  },
+  {
+   "company": "Preformed Line Products",
+   "ticker": "PLPC",
+   "exchange": "NASDAQ",
+   "security": "common",
+   "amount_per_share": 0.22,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-21",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-20 $0.22",
    "source_url": ""
   },
   {
@@ -24443,14 +24443,14 @@
    "ticker": "CAC",
    "exchange": "NASDAQ",
    "security": "common",
-   "amount_per_share": 0.42,
+   "amount_per_share": 0.46,
    "currency": "USD",
    "record_date": "",
    "payable_date": "2027-04-30",
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-10-30 $0.42",
+   "basis": "last confirmed 2027-01-29 $0.46",
    "source_url": ""
   },
   {
@@ -26344,21 +26344,6 @@
    "source_url": ""
   },
   {
-   "company": "Nucor Corporation",
-   "ticker": "NUE",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.56,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-05-11",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-10 $0.56",
-   "source_url": ""
-  },
-  {
    "company": "Orrstown Financial Services, Inc.",
    "ticker": "ORRF",
    "exchange": "Nasdaq",
@@ -26701,6 +26686,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-12 $0.07",
+   "source_url": ""
+  },
+  {
+   "company": "Nucor Corporation",
+   "ticker": "NUE",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.58,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-05-13",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-11 $0.58",
    "source_url": ""
   },
   {
@@ -30961,6 +30961,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-30 $0.34",
+   "source_url": ""
+  },
+  {
+   "company": "Huntington Bancshares Incorporated",
+   "ticker": "HBANM",
+   "exchange": "Nasdaq",
+   "security": "preferred",
+   "amount_per_share": 356.25,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-05-31",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-01 $356.25",
    "source_url": ""
   },
   {
@@ -41854,6 +41869,21 @@
    "source_url": ""
   },
   {
+   "company": "Bluerock Homes Trust, Inc.",
+   "ticker": "BHM",
+   "exchange": "NYSE American",
+   "security": "common",
+   "amount_per_share": 0.125,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-06",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-05 $0.125",
+   "source_url": ""
+  },
+  {
    "company": "BRT APARTMENTS CORP.",
    "ticker": "BRT",
    "exchange": "NYSE",
@@ -44344,6 +44374,21 @@
    "source_url": ""
   },
   {
+   "company": "EastGroup Properties, Inc.",
+   "ticker": "EGP",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 1.75,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $1.75",
+   "source_url": ""
+  },
+  {
    "company": "Encompass Health Corp.",
    "ticker": "EHC",
    "exchange": "NYSE",
@@ -44506,21 +44551,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-15 $17.19",
-   "source_url": ""
-  },
-  {
-   "company": "Huntington Bancshares Incorporated",
-   "ticker": "HBANM",
-   "exchange": "",
-   "security": "preferred",
-   "amount_per_share": 1406.25,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-16",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2027-01-15 $1406.25",
    "source_url": ""
   },
   {
@@ -45511,6 +45541,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-21 $1.11",
+   "source_url": ""
+  },
+  {
+   "company": "Preformed Line Products",
+   "ticker": "PLPC",
+   "exchange": "NASDAQ",
+   "security": "common",
+   "amount_per_share": 0.22,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-21",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-20 $0.22",
    "source_url": ""
   },
   {
@@ -47123,14 +47168,14 @@
    "ticker": "CAC",
    "exchange": "NASDAQ",
    "security": "common",
-   "amount_per_share": 0.42,
+   "amount_per_share": 0.46,
    "currency": "USD",
    "record_date": "",
    "payable_date": "2027-07-30",
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-10-30 $0.42",
+   "basis": "last confirmed 2027-01-29 $0.46",
    "source_url": ""
   },
   {
@@ -48619,21 +48664,6 @@
    "source_url": ""
   },
   {
-   "company": "Nucor Corporation",
-   "ticker": "NUE",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.56,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-08-10",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-10 $0.56",
-   "source_url": ""
-  },
-  {
    "company": "Orrstown Financial Services, Inc.",
    "ticker": "ORRF",
    "exchange": "Nasdaq",
@@ -48901,6 +48931,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-15 $0.05417",
+   "source_url": ""
+  },
+  {
+   "company": "Nucor Corporation",
+   "ticker": "NUE",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.58,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-08-12",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-11 $0.58",
    "source_url": ""
   },
   {
@@ -53056,6 +53101,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-30 $0.34",
+   "source_url": ""
+  },
+  {
+   "company": "Huntington Bancshares Incorporated",
+   "ticker": "HBANM",
+   "exchange": "Nasdaq",
+   "security": "preferred",
+   "amount_per_share": 356.25,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-08-30",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-01 $356.25",
    "source_url": ""
   },
   {
@@ -63814,6 +63874,21 @@
    "source_url": ""
   },
   {
+   "company": "Bluerock Homes Trust, Inc.",
+   "ticker": "BHM",
+   "exchange": "NYSE American",
+   "security": "common",
+   "amount_per_share": 0.125,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-05",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-05 $0.125",
+   "source_url": ""
+  },
+  {
    "company": "BRT APARTMENTS CORP.",
    "ticker": "BRT",
    "exchange": "NYSE",
@@ -66319,6 +66394,21 @@
    "source_url": ""
   },
   {
+   "company": "EastGroup Properties, Inc.",
+   "ticker": "EGP",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 1.75,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $1.75",
+   "source_url": ""
+  },
+  {
    "company": "Encompass Health Corp.",
    "ticker": "EHC",
    "exchange": "NYSE",
@@ -66481,21 +66571,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-15 $17.19",
-   "source_url": ""
-  },
-  {
-   "company": "Huntington Bancshares Incorporated",
-   "ticker": "HBANM",
-   "exchange": "",
-   "security": "preferred",
-   "amount_per_share": 1406.25,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-15",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2027-01-15 $1406.25",
    "source_url": ""
   },
   {
@@ -67471,6 +67546,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-21 $1.11",
+   "source_url": ""
+  },
+  {
+   "company": "Preformed Line Products",
+   "ticker": "PLPC",
+   "exchange": "NASDAQ",
+   "security": "common",
+   "amount_per_share": 0.22,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-20",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-20 $0.22",
    "source_url": ""
   },
   {
@@ -69083,14 +69173,14 @@
    "ticker": "CAC",
    "exchange": "NASDAQ",
    "security": "common",
-   "amount_per_share": 0.42,
+   "amount_per_share": 0.46,
    "currency": "USD",
    "record_date": "",
    "payable_date": "2027-10-29",
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-10-30 $0.42",
+   "basis": "last confirmed 2027-01-29 $0.46",
    "source_url": ""
   },
   {
@@ -70594,21 +70684,6 @@
    "source_url": ""
   },
   {
-   "company": "Nucor Corporation",
-   "ticker": "NUE",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.56,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-11-09",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-10 $0.56",
-   "source_url": ""
-  },
-  {
    "company": "Orrstown Financial Services, Inc.",
    "ticker": "ORRF",
    "exchange": "Nasdaq",
@@ -70936,6 +71011,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-12 $0.07",
+   "source_url": ""
+  },
+  {
+   "company": "Nucor Corporation",
+   "ticker": "NUE",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.58,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-11-11",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-11 $0.58",
    "source_url": ""
   },
   {
@@ -75046,6 +75136,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-05 $0.130208",
+   "source_url": ""
+  },
+  {
+   "company": "Huntington Bancshares Incorporated",
+   "ticker": "HBANM",
+   "exchange": "Nasdaq",
+   "security": "preferred",
+   "amount_per_share": 356.25,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-11-29",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-01 $356.25",
    "source_url": ""
   },
   {
