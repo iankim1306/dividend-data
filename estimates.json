@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-17 03:17",
+ "updatedAt": "2026-12-17 06:17",
  "note": "Estimated from each company's own confirmed declaration history. Amounts = most recent declared amount. Not declarations.",
- "count": 5519,
+ "count": 5515,
  "items": [
   {
    "company": "LIBERTY ENERGY INC.",
@@ -13549,21 +13549,6 @@
    "source_url": ""
   },
   {
-   "company": "Scholastic Corporation",
-   "ticker": "SCHL",
-   "exchange": "NASDAQ",
-   "security": "common",
-   "amount_per_share": 0.25,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-03-16",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-15 $0.25",
-   "source_url": ""
-  },
-  {
    "company": "Stepan Company",
    "ticker": "SCL",
    "exchange": "NYSE",
@@ -23806,21 +23791,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-27 $0.24",
-   "source_url": ""
-  },
-  {
-   "company": "Bank of America",
-   "ticker": "BAC",
-   "exchange": "NYSE",
-   "security": "preferred",
-   "amount_per_share": 1.75,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-26",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2027-01-25 $1.75",
    "source_url": ""
   },
   {
@@ -34909,6 +34879,21 @@
    "source_url": ""
   },
   {
+   "company": "Scholastic Corporation",
+   "ticker": "SCHL",
+   "exchange": "NASDAQ",
+   "security": "common",
+   "amount_per_share": 0.25,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-14",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-15 $0.25",
+   "source_url": ""
+  },
+  {
    "company": "Stellus Capital Investment Corporation",
    "ticker": "SCM",
    "exchange": "NYSE",
@@ -36061,21 +36046,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-15 $0.92",
-   "source_url": ""
-  },
-  {
-   "company": "Scholastic Corporation",
-   "ticker": "SCHL",
-   "exchange": "NASDAQ",
-   "security": "common",
-   "amount_per_share": 0.25,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-06-15",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-15 $0.25",
    "source_url": ""
   },
   {
@@ -46531,21 +46501,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-28 $0.14583",
-   "source_url": ""
-  },
-  {
-   "company": "Bank of America",
-   "ticker": "BAC",
-   "exchange": "NYSE",
-   "security": "preferred",
-   "amount_per_share": 1.75,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-26",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2027-01-25 $1.75",
    "source_url": ""
   },
   {
@@ -57574,6 +57529,21 @@
    "source_url": ""
   },
   {
+   "company": "Scholastic Corporation",
+   "ticker": "SCHL",
+   "exchange": "NASDAQ",
+   "security": "common",
+   "amount_per_share": 0.25,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-13",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-15 $0.25",
+   "source_url": ""
+  },
+  {
    "company": "Strategic Education, Inc.",
    "ticker": "STRA",
    "exchange": "Nasdaq",
@@ -58741,21 +58711,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-15 $0.92",
-   "source_url": ""
-  },
-  {
-   "company": "Scholastic Corporation",
-   "ticker": "SCHL",
-   "exchange": "NASDAQ",
-   "security": "common",
-   "amount_per_share": 0.25,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-09-14",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-15 $0.25",
    "source_url": ""
   },
   {
@@ -69106,21 +69061,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-02-26 $0.165",
-   "source_url": ""
-  },
-  {
-   "company": "Bank of America",
-   "ticker": "BAC",
-   "exchange": "NYSE",
-   "security": "preferred",
-   "amount_per_share": 1.75,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-25",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2027-01-25 $1.75",
    "source_url": ""
   },
   {
@@ -80194,6 +80134,21 @@
    "source_url": ""
   },
   {
+   "company": "Scholastic Corporation",
+   "ticker": "SCHL",
+   "exchange": "NASDAQ",
+   "security": "common",
+   "amount_per_share": 0.25,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-13",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-15 $0.25",
+   "source_url": ""
+  },
+  {
    "company": "Strategic Education, Inc.",
    "ticker": "STRA",
    "exchange": "Nasdaq",
@@ -81331,21 +81286,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-15 $0.92",
-   "source_url": ""
-  },
-  {
-   "company": "Scholastic Corporation",
-   "ticker": "SCHL",
-   "exchange": "NASDAQ",
-   "security": "common",
-   "amount_per_share": 0.25,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-12-14",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-15 $0.25",
    "source_url": ""
   },
   {
