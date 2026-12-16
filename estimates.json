@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-16 06:17",
+ "updatedAt": "2026-12-16 09:35",
  "note": "Estimated from each company's own confirmed declaration history. Amounts = most recent declared amount. Not declarations.",
- "count": 5383,
+ "count": 5480,
  "items": [
   {
    "company": "iShares Core Dividend Growth ETF",
@@ -1071,37 +1071,7 @@
   {
    "company": "NewtekOne, Inc.",
    "ticker": "NEWT",
-   "exchange": "NASDAQ",
-   "security": "common",
-   "amount_per_share": 0.19,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2026-12-31",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-01 $0.19",
-   "source_url": ""
-  },
-  {
-   "company": "NewtekOne, Inc.",
-   "ticker": "NEWT",
    "exchange": "Nasdaq",
-   "security": "preferred",
-   "amount_per_share": 21.25,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2026-12-31",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-01 $21.25",
-   "source_url": ""
-  },
-  {
-   "company": "NewtekOne, Inc.",
-   "ticker": "NEWTP",
-   "exchange": "NASDAQ",
    "security": "preferred",
    "amount_per_share": 21.25,
    "currency": "USD",
@@ -2059,21 +2029,6 @@
    "source_url": ""
   },
   {
-   "company": "Neuberger Municipal Fund Inc.",
-   "ticker": "NBH",
-   "exchange": "NYSE American",
-   "security": "common",
-   "amount_per_share": 0.05417,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-14",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-15 $0.05417",
-   "source_url": ""
-  },
-  {
    "company": "NewLake Capital Partners, Inc.",
    "ticker": "NLCP",
    "exchange": "OTC",
@@ -2101,36 +2056,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-07-16 $2.47",
-   "source_url": ""
-  },
-  {
-   "company": "Pebblebrook Hotel Trust",
-   "ticker": "PEB",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.01,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-14",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-15 $0.01",
-   "source_url": ""
-  },
-  {
-   "company": "Pebblebrook Hotel Trust",
-   "ticker": "PEB",
-   "exchange": "NYSE",
-   "security": "preferred",
-   "amount_per_share": 0.36,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-14",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-15 $0.36",
    "source_url": ""
   },
   {
@@ -2824,21 +2749,6 @@
    "source_url": ""
   },
   {
-   "company": "Village Super Market, Inc.",
-   "ticker": "VLGEA",
-   "exchange": "NSD",
-   "security": "common",
-   "amount_per_share": 0.1625,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-21",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-22 $0.1625",
-   "source_url": ""
-  },
-  {
    "company": "American Financial Group, Inc.",
    "ticker": "AFG",
    "exchange": "NYSE",
@@ -2851,21 +2761,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-23 $0.97",
-   "source_url": ""
-  },
-  {
-   "company": "Dime Commercial Bancshares, Inc.",
-   "ticker": "DCOM",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.25,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-22",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-23 $0.25",
    "source_url": ""
   },
   {
@@ -3406,21 +3301,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-30 $0.087",
-   "source_url": ""
-  },
-  {
-   "company": "Fulton Financial Corporation",
-   "ticker": "FULT",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.19,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-29",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-30 $0.19",
    "source_url": ""
   },
   {
@@ -5779,21 +5659,6 @@
    "source_url": ""
   },
   {
-   "company": "Neuberger Municipal Fund Inc.",
-   "ticker": "NBH",
-   "exchange": "NYSE American",
-   "security": "common",
-   "amount_per_share": 0.05417,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-02-13",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-15 $0.05417",
-   "source_url": ""
-  },
-  {
    "company": "The PNC Financial Services Group, Inc.",
    "ticker": "PNC",
    "exchange": "NYSE",
@@ -5869,6 +5734,21 @@
    "source_url": ""
   },
   {
+   "company": "BSR Real Estate Investment Trust",
+   "ticker": "BSRT",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.0467,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-02-14",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.0467",
+   "source_url": ""
+  },
+  {
    "company": "Citi",
    "ticker": "C",
    "exchange": "NYSE",
@@ -5911,6 +5791,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-15 $0.12",
+   "source_url": ""
+  },
+  {
+   "company": "Neuberger Municipal Fund Inc.",
+   "ticker": "NBH",
+   "exchange": "NYSE American",
+   "security": "common",
+   "amount_per_share": 0.05417,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-02-14",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.05417",
    "source_url": ""
   },
   {
@@ -8344,6 +8239,21 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Closed-End Opportunity Fund, Inc.",
+   "ticker": "FOF",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.096,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-02-28",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.096",
+   "source_url": ""
+  },
+  {
    "company": "Gladstone Investment Corporation",
    "ticker": "GLAD",
    "exchange": "Nasdaq",
@@ -8404,6 +8314,21 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Tax-Advantaged Preferred Securities and Income Fund",
+   "ticker": "PTA",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.134,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-02-28",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.134",
+   "source_url": ""
+  },
+  {
    "company": "Infrastructure Capital Advisors",
    "ticker": "QVOL",
    "exchange": "NYSE Arca",
@@ -8434,6 +8359,21 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Total Return Realty Fund, Inc.",
+   "ticker": "RFI",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.08,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-02-28",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.08",
+   "source_url": ""
+  },
+  {
    "company": "Cohen & Steers Quality Income Realty Fund, Inc.",
    "ticker": "RQI",
    "exchange": "NYSE",
@@ -8446,6 +8386,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-30 $0.09",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Quality Income Realty Fund, Inc.",
+   "ticker": "RQI",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.09,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-02-28",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.09",
    "source_url": ""
   },
   {
@@ -12394,21 +12349,6 @@
    "source_url": ""
   },
   {
-   "company": "Neuberger Municipal Fund Inc.",
-   "ticker": "NBH",
-   "exchange": "NYSE American",
-   "security": "common",
-   "amount_per_share": 0.05417,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-03-15",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-15 $0.05417",
-   "source_url": ""
-  },
-  {
    "company": "The PNC Financial Services Group, Inc.",
    "ticker": "PNC",
    "exchange": "NYSE",
@@ -12631,6 +12571,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-15 $0.17708",
+   "source_url": ""
+  },
+  {
+   "company": "BSR Real Estate Investment Trust",
+   "ticker": "BSRT",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.0467,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-16",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.0467",
    "source_url": ""
   },
   {
@@ -13351,6 +13306,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-15 $0.17",
+   "source_url": ""
+  },
+  {
+   "company": "Neuberger Municipal Fund Inc.",
+   "ticker": "NBH",
+   "exchange": "NYSE American",
+   "security": "common",
+   "amount_per_share": 0.05417,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-16",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.05417",
    "source_url": ""
   },
   {
@@ -15844,6 +15814,21 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Limited Duration Preferred and Income Fund, Inc.",
+   "ticker": "LDP",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.131,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-28",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-26 $0.131",
+   "source_url": ""
+  },
+  {
    "company": "Papa John’s International, Inc.",
    "ticker": "PZZA",
    "exchange": "Nasdaq",
@@ -15856,6 +15841,36 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-06-28 $0.46",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Real Estate Opportunities and Income Fund",
+   "ticker": "RLTY",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.11,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-28",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-26 $0.11",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Infrastructure Fund, Inc.",
+   "ticker": "UTF",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.165,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-28",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-26 $0.165",
    "source_url": ""
   },
   {
@@ -16204,6 +16219,21 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Closed-End Opportunity Fund, Inc.",
+   "ticker": "FOF",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.096,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-30",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.096",
+   "source_url": ""
+  },
+  {
    "company": "G-III Apparel Group, Ltd.",
    "ticker": "GIII",
    "exchange": "NASDAQ",
@@ -16354,6 +16384,21 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Tax-Advantaged Preferred Securities and Income Fund",
+   "ticker": "PTA",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.134,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-30",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.134",
+   "source_url": ""
+  },
+  {
    "company": "Infrastructure Capital Advisors",
    "ticker": "QVOL",
    "exchange": "NYSE Arca",
@@ -16384,6 +16429,21 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Total Return Realty Fund, Inc.",
+   "ticker": "RFI",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.08,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-30",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.08",
+   "source_url": ""
+  },
+  {
    "company": "Royce Micro-Cap Trust, Inc.",
    "ticker": "RMT",
    "exchange": "NYSE",
@@ -16411,6 +16471,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-30 $0.09",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Quality Income Realty Fund, Inc.",
+   "ticker": "RQI",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.09,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-30",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.09",
    "source_url": ""
   },
   {
@@ -16561,21 +16636,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-06-30 $1.0437",
-   "source_url": ""
-  },
-  {
-   "company": "WORTHINGTON ENTERPRISES, INC.",
-   "ticker": "WOR",
-   "exchange": "The New York Stock Exchange",
-   "security": "common",
-   "amount_per_share": 0.2,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-03-30",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-29 $0.2",
    "source_url": ""
   },
   {
@@ -18471,37 +18531,7 @@
   {
    "company": "NewtekOne, Inc.",
    "ticker": "NEWT",
-   "exchange": "NASDAQ",
-   "security": "common",
-   "amount_per_share": 0.19,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-01",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-01 $0.19",
-   "source_url": ""
-  },
-  {
-   "company": "NewtekOne, Inc.",
-   "ticker": "NEWT",
    "exchange": "Nasdaq",
-   "security": "preferred",
-   "amount_per_share": 21.25,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-01",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-01 $21.25",
-   "source_url": ""
-  },
-  {
-   "company": "NewtekOne, Inc.",
-   "ticker": "NEWTP",
-   "exchange": "NASDAQ",
    "security": "preferred",
    "amount_per_share": 21.25,
    "currency": "USD",
@@ -19186,6 +19216,36 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-03 $1.21",
+   "source_url": ""
+  },
+  {
+   "company": "NewtekOne, Inc.",
+   "ticker": "NEWT",
+   "exchange": "NASDAQ",
+   "security": "common",
+   "amount_per_share": 0.19,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-03",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-02 $0.19",
+   "source_url": ""
+  },
+  {
+   "company": "NewtekOne, Inc.",
+   "ticker": "NEWTP",
+   "exchange": "NASDAQ",
+   "security": "preferred",
+   "amount_per_share": 21.25,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-03",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-02 $21.25",
    "source_url": ""
   },
   {
@@ -21124,21 +21184,6 @@
    "source_url": ""
   },
   {
-   "company": "Neuberger Municipal Fund Inc.",
-   "ticker": "NBH",
-   "exchange": "NYSE American",
-   "security": "common",
-   "amount_per_share": 0.05417,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-14",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-15 $0.05417",
-   "source_url": ""
-  },
-  {
    "company": "The PNC Financial Services Group, Inc.",
    "ticker": "PNC",
    "exchange": "NYSE",
@@ -21166,6 +21211,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-13 $0.13",
+   "source_url": ""
+  },
+  {
+   "company": "THOR Industries, Inc.",
+   "ticker": "THO",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.54,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-14",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-13 $0.54",
    "source_url": ""
   },
   {
@@ -21271,6 +21331,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-15 $0.17708",
+   "source_url": ""
+  },
+  {
+   "company": "BSR Real Estate Investment Trust",
+   "ticker": "BSRT",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.0467,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-15",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.0467",
    "source_url": ""
   },
   {
@@ -21619,6 +21694,21 @@
    "source_url": ""
   },
   {
+   "company": "Neuberger Municipal Fund Inc.",
+   "ticker": "NBH",
+   "exchange": "NYSE American",
+   "security": "common",
+   "amount_per_share": 0.05417,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-15",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.05417",
+   "source_url": ""
+  },
+  {
    "company": "NewLake Capital Partners, Inc.",
    "ticker": "NLCP",
    "exchange": "OTC",
@@ -21676,36 +21766,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-16 $0.045191",
-   "source_url": ""
-  },
-  {
-   "company": "Pebblebrook Hotel Trust",
-   "ticker": "PEB",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.01,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-15",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-15 $0.01",
-   "source_url": ""
-  },
-  {
-   "company": "Pebblebrook Hotel Trust",
-   "ticker": "PEB",
-   "exchange": "NYSE",
-   "security": "preferred",
-   "amount_per_share": 0.36,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-15",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-15 $0.36",
    "source_url": ""
   },
   {
@@ -22309,6 +22369,36 @@
    "source_url": ""
   },
   {
+   "company": "Fulton Financial Corporation",
+   "ticker": "FULT",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.2,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.2",
+   "source_url": ""
+  },
+  {
+   "company": "Fulton Financial Corporation",
+   "ticker": "FULT",
+   "exchange": "Nasdaq",
+   "security": "preferred",
+   "amount_per_share": 12.81,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $12.81",
+   "source_url": ""
+  },
+  {
    "company": "FrontView REIT, Inc.",
    "ticker": "FVR",
    "exchange": "NYSE",
@@ -22564,6 +22654,21 @@
    "source_url": ""
   },
   {
+   "company": "Oracle Corporation",
+   "ticker": "ORCL",
+   "exchange": "NYSE",
+   "security": "preferred",
+   "amount_per_share": 1625,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $1625",
+   "source_url": ""
+  },
+  {
    "company": "PG&E Corporation",
    "ticker": "PCG",
    "exchange": "NYSE",
@@ -22576,6 +22681,36 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-15 $0.075",
+   "source_url": ""
+  },
+  {
+   "company": "Pebblebrook Hotel Trust",
+   "ticker": "PEB",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.01,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.01",
+   "source_url": ""
+  },
+  {
+   "company": "Pebblebrook Hotel Trust",
+   "ticker": "PEB",
+   "exchange": "NYSE",
+   "security": "preferred",
+   "amount_per_share": 0.35625,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.35625",
    "source_url": ""
   },
   {
@@ -23451,7 +23586,7 @@
   {
    "company": "Village Super Market, Inc.",
    "ticker": "VLGEA",
-   "exchange": "NSD",
+   "exchange": "NASDAQ",
    "security": "common",
    "amount_per_share": 0.1625,
    "currency": "USD",
@@ -23460,7 +23595,7 @@
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-10-22 $0.1625",
+   "basis": "last confirmed 2027-01-21 $0.1625",
    "source_url": ""
   },
   {
@@ -23536,21 +23671,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-22 $0.205",
-   "source_url": ""
-  },
-  {
-   "company": "Dime Commercial Bancshares, Inc.",
-   "ticker": "DCOM",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.25,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-23",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-23 $0.25",
    "source_url": ""
   },
   {
@@ -23764,6 +23884,21 @@
    "source_url": ""
   },
   {
+   "company": "Dime Commercial Bancshares, Inc.",
+   "ticker": "DCOM",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.25,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-26",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-25 $0.25",
+   "source_url": ""
+  },
+  {
    "company": "EIDP, Inc.",
    "ticker": "EIDP",
    "exchange": "",
@@ -23899,6 +24034,36 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Limited Duration Preferred and Income Fund, Inc.",
+   "ticker": "LDP",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.131,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-27",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-26 $0.131",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Real Estate Opportunities and Income Fund",
+   "ticker": "RLTY",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.11,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-27",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-26 $0.11",
+   "source_url": ""
+  },
+  {
    "company": "TWIN DISC, INCORPORATED",
    "ticker": "TWIN",
    "exchange": "Nasdaq",
@@ -23911,6 +24076,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-27 $0.05",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Infrastructure Fund, Inc.",
+   "ticker": "UTF",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.165,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-27",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-26 $0.165",
    "source_url": ""
   },
   {
@@ -24184,6 +24364,21 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Closed-End Opportunity Fund, Inc.",
+   "ticker": "FOF",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.096,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-29",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.096",
+   "source_url": ""
+  },
+  {
    "company": "Gladstone Investment Corporation",
    "ticker": "GLAD",
    "exchange": "Nasdaq",
@@ -24274,6 +24469,21 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Tax-Advantaged Preferred Securities and Income Fund",
+   "ticker": "PTA",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.134,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-29",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.134",
+   "source_url": ""
+  },
+  {
    "company": "Infrastructure Capital Advisors",
    "ticker": "QVOL",
    "exchange": "NYSE Arca",
@@ -24319,6 +24529,21 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Total Return Realty Fund, Inc.",
+   "ticker": "RFI",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.08,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-29",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.08",
+   "source_url": ""
+  },
+  {
    "company": "Cohen & Steers Quality Income Realty Fund, Inc.",
    "ticker": "RQI",
    "exchange": "NYSE",
@@ -24331,6 +24556,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-30 $0.09",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Quality Income Realty Fund, Inc.",
+   "ticker": "RQI",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.09,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-29",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.09",
    "source_url": ""
   },
   {
@@ -24616,21 +24856,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $0.1495",
-   "source_url": ""
-  },
-  {
-   "company": "Fulton Financial Corporation",
-   "ticker": "FULT",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.19,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-30",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-30 $0.19",
    "source_url": ""
   },
   {
@@ -25069,6 +25294,21 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Select Preferred and Income Fund, Inc.",
+   "ticker": "PSF",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.126,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-30",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-31 $0.126",
+   "source_url": ""
+  },
+  {
    "company": "Company",
    "ticker": "RC",
    "exchange": "NYSE",
@@ -25096,6 +25336,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-29 $0.3672",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers REIT and Preferred and Income Fund, Inc.",
+   "ticker": "RNP",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.136,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-30",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-31 $0.136",
    "source_url": ""
   },
   {
@@ -25306,6 +25561,21 @@
    "us_listed": false,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $0.038",
+   "source_url": ""
+  },
+  {
+   "company": "WD-40 Company",
+   "ticker": "WDFC",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 1.07,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-30",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $1.07",
    "source_url": ""
   },
   {
@@ -27109,21 +27379,6 @@
    "source_url": ""
   },
   {
-   "company": "Neuberger Municipal Fund Inc.",
-   "ticker": "NBH",
-   "exchange": "NYSE American",
-   "security": "common",
-   "amount_per_share": 0.05417,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-05-14",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-15 $0.05417",
-   "source_url": ""
-  },
-  {
    "company": "NNN REIT, Inc.",
    "ticker": "NNN",
    "exchange": "NYSE",
@@ -27319,6 +27574,21 @@
    "source_url": ""
   },
   {
+   "company": "BSR Real Estate Investment Trust",
+   "ticker": "BSRT",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.0467,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-05-15",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.0467",
+   "source_url": ""
+  },
+  {
    "company": "FOUR CORNERS PROPERTY TRUST, INC.",
    "ticker": "FCPT",
    "exchange": "NYSE",
@@ -27361,6 +27631,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-15 $0.12",
+   "source_url": ""
+  },
+  {
+   "company": "Neuberger Municipal Fund Inc.",
+   "ticker": "NBH",
+   "exchange": "NYSE American",
+   "security": "common",
+   "amount_per_share": 0.05417,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-05-15",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.05417",
    "source_url": ""
   },
   {
@@ -29584,6 +29869,51 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Limited Duration Preferred and Income Fund, Inc.",
+   "ticker": "LDP",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.131,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-05-27",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-26 $0.131",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Real Estate Opportunities and Income Fund",
+   "ticker": "RLTY",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.11,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-05-27",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-26 $0.11",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Infrastructure Fund, Inc.",
+   "ticker": "UTF",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.165,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-05-27",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-26 $0.165",
+   "source_url": ""
+  },
+  {
    "company": "Amerant Bancorp Inc.",
    "ticker": "AMTB",
    "exchange": "NYSE",
@@ -30049,6 +30379,21 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Closed-End Opportunity Fund, Inc.",
+   "ticker": "FOF",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.096,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-05-29",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.096",
+   "source_url": ""
+  },
+  {
    "company": "Gladstone Investment Corporation",
    "ticker": "GLAD",
    "exchange": "Nasdaq",
@@ -30109,6 +30454,21 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Tax-Advantaged Preferred Securities and Income Fund",
+   "ticker": "PTA",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.134,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-05-29",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.134",
+   "source_url": ""
+  },
+  {
    "company": "Infrastructure Capital Advisors",
    "ticker": "QVOL",
    "exchange": "NYSE Arca",
@@ -30139,6 +30499,21 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Total Return Realty Fund, Inc.",
+   "ticker": "RFI",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.08,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-05-29",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.08",
+   "source_url": ""
+  },
+  {
    "company": "Cohen & Steers Quality Income Realty Fund, Inc.",
    "ticker": "RQI",
    "exchange": "NYSE",
@@ -30151,6 +30526,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-30 $0.09",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Quality Income Realty Fund, Inc.",
+   "ticker": "RQI",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.09,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-05-29",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.09",
    "source_url": ""
   },
   {
@@ -30571,6 +30961,36 @@
    "us_listed": false,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $0.0883",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Select Preferred and Income Fund, Inc.",
+   "ticker": "PSF",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.126,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-05-30",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-31 $0.126",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers REIT and Preferred and Income Fund, Inc.",
+   "ticker": "RNP",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.136,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-05-30",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-31 $0.136",
    "source_url": ""
   },
   {
@@ -34249,21 +34669,6 @@
    "source_url": ""
   },
   {
-   "company": "Neuberger Municipal Fund Inc.",
-   "ticker": "NBH",
-   "exchange": "NYSE American",
-   "security": "common",
-   "amount_per_share": 0.05417,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-06-13",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-15 $0.05417",
-   "source_url": ""
-  },
-  {
    "company": "The PNC Financial Services Group, Inc.",
    "ticker": "PNC",
    "exchange": "NYSE",
@@ -34336,6 +34741,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-14 $0.7",
+   "source_url": ""
+  },
+  {
+   "company": "BSR Real Estate Investment Trust",
+   "ticker": "BSRT",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.0467,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-14",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.0467",
    "source_url": ""
   },
   {
@@ -34471,6 +34891,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-14 $0.21",
+   "source_url": ""
+  },
+  {
+   "company": "Neuberger Municipal Fund Inc.",
+   "ticker": "NBH",
+   "exchange": "NYSE American",
+   "security": "common",
+   "amount_per_share": 0.05417,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-14",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.05417",
    "source_url": ""
   },
   {
@@ -37894,6 +38329,51 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Limited Duration Preferred and Income Fund, Inc.",
+   "ticker": "LDP",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.131,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-26",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-26 $0.131",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Real Estate Opportunities and Income Fund",
+   "ticker": "RLTY",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.11,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-26",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-26 $0.11",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Infrastructure Fund, Inc.",
+   "ticker": "UTF",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.165,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-26",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-26 $0.165",
+   "source_url": ""
+  },
+  {
    "company": "John Hancock Tax-Advantaged Dividend Income Fund",
    "ticker": "HTD",
    "exchange": "NYSE",
@@ -38089,6 +38569,21 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Closed-End Opportunity Fund, Inc.",
+   "ticker": "FOF",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.096,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-28",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.096",
+   "source_url": ""
+  },
+  {
    "company": "Gladstone Investment Corporation",
    "ticker": "GLAD",
    "exchange": "Nasdaq",
@@ -38254,6 +38749,21 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Tax-Advantaged Preferred Securities and Income Fund",
+   "ticker": "PTA",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.134,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-28",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.134",
+   "source_url": ""
+  },
+  {
    "company": "Infrastructure Capital Advisors",
    "ticker": "QVOL",
    "exchange": "NYSE Arca",
@@ -38284,6 +38794,21 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Total Return Realty Fund, Inc.",
+   "ticker": "RFI",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.08,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-28",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.08",
+   "source_url": ""
+  },
+  {
    "company": "Cohen & Steers Quality Income Realty Fund, Inc.",
    "ticker": "RQI",
    "exchange": "NYSE",
@@ -38296,6 +38821,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-30 $0.09",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Quality Income Realty Fund, Inc.",
+   "ticker": "RQI",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.09,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-28",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.09",
    "source_url": ""
   },
   {
@@ -38356,6 +38896,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-30 $0.165",
+   "source_url": ""
+  },
+  {
+   "company": "WORTHINGTON ENTERPRISES, INC.",
+   "ticker": "WOR",
+   "exchange": "The New York Stock Exchange",
+   "security": "common",
+   "amount_per_share": 0.2,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-28",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-29 $0.2",
    "source_url": ""
   },
   {
@@ -38884,6 +39439,21 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Select Preferred and Income Fund, Inc.",
+   "ticker": "PSF",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.126,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-29",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-31 $0.126",
+   "source_url": ""
+  },
+  {
    "company": "Royce Micro-Cap Trust, Inc.",
    "ticker": "RMT",
    "exchange": "NYSE",
@@ -38896,6 +39466,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-29 $1.58",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers REIT and Preferred and Income Fund, Inc.",
+   "ticker": "RNP",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.136,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-29",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-31 $0.136",
    "source_url": ""
   },
   {
@@ -39181,21 +39766,6 @@
    "us_listed": false,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $0.038",
-   "source_url": ""
-  },
-  {
-   "company": "WORTHINGTON ENTERPRISES, INC.",
-   "ticker": "WOR",
-   "exchange": "The New York Stock Exchange",
-   "security": "common",
-   "amount_per_share": 0.2,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-06-29",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-29 $0.2",
    "source_url": ""
   },
   {
@@ -40596,37 +41166,7 @@
   {
    "company": "NewtekOne, Inc.",
    "ticker": "NEWT",
-   "exchange": "NASDAQ",
-   "security": "common",
-   "amount_per_share": 0.19,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-01",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-01 $0.19",
-   "source_url": ""
-  },
-  {
-   "company": "NewtekOne, Inc.",
-   "ticker": "NEWT",
    "exchange": "Nasdaq",
-   "security": "preferred",
-   "amount_per_share": 21.25,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-01",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-01 $21.25",
-   "source_url": ""
-  },
-  {
-   "company": "NewtekOne, Inc.",
-   "ticker": "NEWTP",
-   "exchange": "NASDAQ",
    "security": "preferred",
    "amount_per_share": 21.25,
    "currency": "USD",
@@ -41371,6 +41911,36 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-03 $1.21",
+   "source_url": ""
+  },
+  {
+   "company": "NewtekOne, Inc.",
+   "ticker": "NEWT",
+   "exchange": "NASDAQ",
+   "security": "common",
+   "amount_per_share": 0.19,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-03",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-02 $0.19",
+   "source_url": ""
+  },
+  {
+   "company": "NewtekOne, Inc.",
+   "ticker": "NEWTP",
+   "exchange": "NASDAQ",
+   "security": "preferred",
+   "amount_per_share": 21.25,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-03",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-02 $21.25",
    "source_url": ""
   },
   {
@@ -43159,21 +43729,6 @@
    "source_url": ""
   },
   {
-   "company": "Neuberger Municipal Fund Inc.",
-   "ticker": "NBH",
-   "exchange": "NYSE American",
-   "security": "common",
-   "amount_per_share": 0.05417,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-13",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-15 $0.05417",
-   "source_url": ""
-  },
-  {
    "company": "The PNC Financial Services Group, Inc.",
    "ticker": "PNC",
    "exchange": "NYSE",
@@ -43246,6 +43801,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-14 $0.16",
+   "source_url": ""
+  },
+  {
+   "company": "BSR Real Estate Investment Trust",
+   "ticker": "BSRT",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.0467,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-14",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.0467",
    "source_url": ""
   },
   {
@@ -43369,6 +43939,21 @@
    "source_url": ""
   },
   {
+   "company": "Neuberger Municipal Fund Inc.",
+   "ticker": "NBH",
+   "exchange": "NYSE American",
+   "security": "common",
+   "amount_per_share": 0.05417,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-14",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.05417",
+   "source_url": ""
+  },
+  {
    "company": "Realty Income Corporation",
    "ticker": "O",
    "exchange": "NYSE",
@@ -43426,6 +44011,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-15 $0.0833",
+   "source_url": ""
+  },
+  {
+   "company": "THOR Industries, Inc.",
+   "ticker": "THO",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.54,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-14",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-13 $0.54",
    "source_url": ""
   },
   {
@@ -43846,36 +44446,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-07-16 $2.47",
-   "source_url": ""
-  },
-  {
-   "company": "Pebblebrook Hotel Trust",
-   "ticker": "PEB",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.01,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-15",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-15 $0.01",
-   "source_url": ""
-  },
-  {
-   "company": "Pebblebrook Hotel Trust",
-   "ticker": "PEB",
-   "exchange": "NYSE",
-   "security": "preferred",
-   "amount_per_share": 0.36,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-15",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-15 $0.36",
    "source_url": ""
   },
   {
@@ -44479,6 +45049,36 @@
    "source_url": ""
   },
   {
+   "company": "Fulton Financial Corporation",
+   "ticker": "FULT",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.2,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.2",
+   "source_url": ""
+  },
+  {
+   "company": "Fulton Financial Corporation",
+   "ticker": "FULT",
+   "exchange": "Nasdaq",
+   "security": "preferred",
+   "amount_per_share": 12.81,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $12.81",
+   "source_url": ""
+  },
+  {
    "company": "FrontView REIT, Inc.",
    "ticker": "FVR",
    "exchange": "NYSE",
@@ -44749,6 +45349,21 @@
    "source_url": ""
   },
   {
+   "company": "Oracle Corporation",
+   "ticker": "ORCL",
+   "exchange": "NYSE",
+   "security": "preferred",
+   "amount_per_share": 1625,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $1625",
+   "source_url": ""
+  },
+  {
    "company": "PG&E Corporation",
    "ticker": "PCG",
    "exchange": "NYSE",
@@ -44761,6 +45376,36 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-15 $0.075",
+   "source_url": ""
+  },
+  {
+   "company": "Pebblebrook Hotel Trust",
+   "ticker": "PEB",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.01,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.01",
+   "source_url": ""
+  },
+  {
+   "company": "Pebblebrook Hotel Trust",
+   "ticker": "PEB",
+   "exchange": "NYSE",
+   "security": "preferred",
+   "amount_per_share": 0.35625,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.35625",
    "source_url": ""
   },
   {
@@ -45621,7 +46266,7 @@
   {
    "company": "Village Super Market, Inc.",
    "ticker": "VLGEA",
-   "exchange": "NSD",
+   "exchange": "NASDAQ",
    "security": "common",
    "amount_per_share": 0.1625,
    "currency": "USD",
@@ -45630,7 +46275,7 @@
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-10-22 $0.1625",
+   "basis": "last confirmed 2027-01-21 $0.1625",
    "source_url": ""
   },
   {
@@ -45721,21 +46366,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-04-23 $0.6",
-   "source_url": ""
-  },
-  {
-   "company": "Dime Commercial Bancshares, Inc.",
-   "ticker": "DCOM",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.25,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-23",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-23 $0.25",
    "source_url": ""
   },
   {
@@ -45949,6 +46579,21 @@
    "source_url": ""
   },
   {
+   "company": "Dime Commercial Bancshares, Inc.",
+   "ticker": "DCOM",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.25,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-26",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-25 $0.25",
+   "source_url": ""
+  },
+  {
    "company": "EIDP, Inc.",
    "ticker": "EIDP",
    "exchange": "",
@@ -46009,6 +46654,21 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Limited Duration Preferred and Income Fund, Inc.",
+   "ticker": "LDP",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.131,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-26",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-26 $0.131",
+   "source_url": ""
+  },
+  {
    "company": "Oracle Corporation",
    "ticker": "ORCL",
    "exchange": "NYSE",
@@ -46039,6 +46699,21 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Real Estate Opportunities and Income Fund",
+   "ticker": "RLTY",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.11,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-26",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-26 $0.11",
+   "source_url": ""
+  },
+  {
    "company": "TriNet",
    "ticker": "TNET",
    "exchange": "NYSE",
@@ -46051,6 +46726,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-25 $0.29",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Infrastructure Fund, Inc.",
+   "ticker": "UTF",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.165,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-26",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-26 $0.165",
    "source_url": ""
   },
   {
@@ -46279,6 +46969,21 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Closed-End Opportunity Fund, Inc.",
+   "ticker": "FOF",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.096,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-28",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.096",
+   "source_url": ""
+  },
+  {
    "company": "Gap Inc.",
    "ticker": "GAP",
    "exchange": "NYSE",
@@ -46369,6 +47074,21 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Tax-Advantaged Preferred Securities and Income Fund",
+   "ticker": "PTA",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.134,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-28",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.134",
+   "source_url": ""
+  },
+  {
    "company": "Infrastructure Capital Advisors",
    "ticker": "QVOL",
    "exchange": "NYSE Arca",
@@ -46399,6 +47119,21 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Total Return Realty Fund, Inc.",
+   "ticker": "RFI",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.08,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-28",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.08",
+   "source_url": ""
+  },
+  {
    "company": "Cohen & Steers Quality Income Realty Fund, Inc.",
    "ticker": "RQI",
    "exchange": "NYSE",
@@ -46411,6 +47146,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-30 $0.09",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Quality Income Realty Fund, Inc.",
+   "ticker": "RQI",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.09,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-28",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.09",
    "source_url": ""
   },
   {
@@ -46909,6 +47659,21 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Select Preferred and Income Fund, Inc.",
+   "ticker": "PSF",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.126,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-29",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-31 $0.126",
+   "source_url": ""
+  },
+  {
    "company": "ROCKY BRANDS, INC.",
    "ticker": "RCKY",
    "exchange": "Nasdaq",
@@ -46921,6 +47686,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-04-30 $0.155",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers REIT and Preferred and Income Fund, Inc.",
+   "ticker": "RNP",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.136,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-29",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-31 $0.136",
    "source_url": ""
   },
   {
@@ -47254,21 +48034,6 @@
    "source_url": ""
   },
   {
-   "company": "Fulton Financial Corporation",
-   "ticker": "FULT",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.19,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-30",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-30 $0.19",
-   "source_url": ""
-  },
-  {
    "company": "Humana Inc.",
    "ticker": "HUM",
    "exchange": "NYSE",
@@ -47506,6 +48271,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-05-01 $0.39",
+   "source_url": ""
+  },
+  {
+   "company": "WD-40 Company",
+   "ticker": "WDFC",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 1.07,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-30",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $1.07",
    "source_url": ""
   },
   {
@@ -48919,21 +49699,6 @@
    "source_url": ""
   },
   {
-   "company": "Neuberger Municipal Fund Inc.",
-   "ticker": "NBH",
-   "exchange": "NYSE American",
-   "security": "common",
-   "amount_per_share": 0.05417,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-08-12",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-15 $0.05417",
-   "source_url": ""
-  },
-  {
    "company": "Nucor Corporation",
    "ticker": "NUE",
    "exchange": "NYSE",
@@ -49096,6 +49861,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-15 $0.17708",
+   "source_url": ""
+  },
+  {
+   "company": "BSR Real Estate Investment Trust",
+   "ticker": "BSRT",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.0467,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-08-13",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.0467",
    "source_url": ""
   },
   {
@@ -49366,6 +50146,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-13 $1.15",
+   "source_url": ""
+  },
+  {
+   "company": "Neuberger Municipal Fund Inc.",
+   "ticker": "NBH",
+   "exchange": "NYSE American",
+   "security": "common",
+   "amount_per_share": 0.05417,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-08-13",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.05417",
    "source_url": ""
   },
   {
@@ -51529,6 +52324,21 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Limited Duration Preferred and Income Fund, Inc.",
+   "ticker": "LDP",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.131,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-08-25",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-26 $0.131",
+   "source_url": ""
+  },
+  {
    "company": "MarketAxess Holdings Inc.",
    "ticker": "MKTX",
    "exchange": "Nasdaq",
@@ -51604,6 +52414,21 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Real Estate Opportunities and Income Fund",
+   "ticker": "RLTY",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.11,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-08-25",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-26 $0.11",
+   "source_url": ""
+  },
+  {
    "company": "Tetragon Financial Group Limited",
    "ticker": "TFG",
    "exchange": "Euronext Amsterdam",
@@ -51631,6 +52456,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-25 $1.97",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Infrastructure Fund, Inc.",
+   "ticker": "UTF",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.165,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-08-25",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-26 $0.165",
    "source_url": ""
   },
   {
@@ -51904,6 +52744,21 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Closed-End Opportunity Fund, Inc.",
+   "ticker": "FOF",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.096,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-08-27",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.096",
+   "source_url": ""
+  },
+  {
    "company": "Gladstone Investment Corporation",
    "ticker": "GLAD",
    "exchange": "Nasdaq",
@@ -52129,6 +52984,21 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Tax-Advantaged Preferred Securities and Income Fund",
+   "ticker": "PTA",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.134,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-08-27",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.134",
+   "source_url": ""
+  },
+  {
    "company": "Infrastructure Capital Advisors",
    "ticker": "QVOL",
    "exchange": "NYSE Arca",
@@ -52159,6 +53029,21 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Total Return Realty Fund, Inc.",
+   "ticker": "RFI",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.08,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-08-27",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.08",
+   "source_url": ""
+  },
+  {
    "company": "Cohen & Steers Quality Income Realty Fund, Inc.",
    "ticker": "RQI",
    "exchange": "NYSE",
@@ -52171,6 +53056,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-30 $0.09",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Quality Income Realty Fund, Inc.",
+   "ticker": "RQI",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.09,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-08-27",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.09",
    "source_url": ""
   },
   {
@@ -52696,6 +53596,36 @@
    "us_listed": false,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $0.0883",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Select Preferred and Income Fund, Inc.",
+   "ticker": "PSF",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.126,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-08-28",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-31 $0.126",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers REIT and Preferred and Income Fund, Inc.",
+   "ticker": "RNP",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.136,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-08-28",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-31 $0.136",
    "source_url": ""
   },
   {
@@ -56359,21 +57289,6 @@
    "source_url": ""
   },
   {
-   "company": "Neuberger Municipal Fund Inc.",
-   "ticker": "NBH",
-   "exchange": "NYSE American",
-   "security": "common",
-   "amount_per_share": 0.05417,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-09-11",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-15 $0.05417",
-   "source_url": ""
-  },
-  {
    "company": "The PNC Financial Services Group, Inc.",
    "ticker": "PNC",
    "exchange": "NYSE",
@@ -56419,6 +57334,21 @@
    "source_url": ""
   },
   {
+   "company": "BSR Real Estate Investment Trust",
+   "ticker": "BSRT",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.0467,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-12",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.0467",
+   "source_url": ""
+  },
+  {
    "company": "FOUR CORNERS PROPERTY TRUST, INC.",
    "ticker": "FCPT",
    "exchange": "NYSE",
@@ -56461,6 +57391,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-15 $0.12",
+   "source_url": ""
+  },
+  {
+   "company": "Neuberger Municipal Fund Inc.",
+   "ticker": "NBH",
+   "exchange": "NYSE American",
+   "security": "common",
+   "amount_per_share": 0.05417,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-12",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.05417",
    "source_url": ""
   },
   {
@@ -59899,6 +60844,21 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Limited Duration Preferred and Income Fund, Inc.",
+   "ticker": "LDP",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.131,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-24",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-26 $0.131",
+   "source_url": ""
+  },
+  {
    "company": "PayPal Holdings, Inc.",
    "ticker": "PYPL",
    "exchange": "Nasdaq",
@@ -59911,6 +60871,36 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-09-25 $0.14",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Real Estate Opportunities and Income Fund",
+   "ticker": "RLTY",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.11,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-24",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-26 $0.11",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Infrastructure Fund, Inc.",
+   "ticker": "UTF",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.165,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-24",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-26 $0.165",
    "source_url": ""
   },
   {
@@ -60064,6 +61054,21 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Closed-End Opportunity Fund, Inc.",
+   "ticker": "FOF",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.096,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-26",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.096",
+   "source_url": ""
+  },
+  {
    "company": "Gladstone Investment Corporation",
    "ticker": "GLAD",
    "exchange": "Nasdaq",
@@ -60124,6 +61129,21 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Tax-Advantaged Preferred Securities and Income Fund",
+   "ticker": "PTA",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.134,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-26",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.134",
+   "source_url": ""
+  },
+  {
    "company": "Papa John’s International, Inc.",
    "ticker": "PZZA",
    "exchange": "Nasdaq",
@@ -60169,6 +61189,21 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Total Return Realty Fund, Inc.",
+   "ticker": "RFI",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.08,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-26",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.08",
+   "source_url": ""
+  },
+  {
    "company": "Cohen & Steers Quality Income Realty Fund, Inc.",
    "ticker": "RQI",
    "exchange": "NYSE",
@@ -60181,6 +61216,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-30 $0.09",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Quality Income Realty Fund, Inc.",
+   "ticker": "RQI",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.09,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-26",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.09",
    "source_url": ""
   },
   {
@@ -60784,6 +61834,36 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Select Preferred and Income Fund, Inc.",
+   "ticker": "PSF",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.126,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-27",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-31 $0.126",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers REIT and Preferred and Income Fund, Inc.",
+   "ticker": "RNP",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.136,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-27",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-31 $0.136",
+   "source_url": ""
+  },
+  {
    "company": "Schwab U.S. Dividend Equity ETF",
    "ticker": "SCHD",
    "exchange": "NYSE ARCA",
@@ -60976,6 +62056,21 @@
    "us_listed": false,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $0.038",
+   "source_url": ""
+  },
+  {
+   "company": "WORTHINGTON ENTERPRISES, INC.",
+   "ticker": "WOR",
+   "exchange": "The New York Stock Exchange",
+   "security": "common",
+   "amount_per_share": 0.2,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-27",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-29 $0.2",
    "source_url": ""
   },
   {
@@ -61261,21 +62356,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-06-30 $1.0437",
-   "source_url": ""
-  },
-  {
-   "company": "WORTHINGTON ENTERPRISES, INC.",
-   "ticker": "WOR",
-   "exchange": "The New York Stock Exchange",
-   "security": "common",
-   "amount_per_share": 0.2,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-09-28",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-29 $0.2",
    "source_url": ""
   },
   {
@@ -62631,37 +63711,7 @@
   {
    "company": "NewtekOne, Inc.",
    "ticker": "NEWT",
-   "exchange": "NASDAQ",
-   "security": "common",
-   "amount_per_share": 0.19,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-09-30",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-01 $0.19",
-   "source_url": ""
-  },
-  {
-   "company": "NewtekOne, Inc.",
-   "ticker": "NEWT",
    "exchange": "Nasdaq",
-   "security": "preferred",
-   "amount_per_share": 21.25,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-09-30",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-01 $21.25",
-   "source_url": ""
-  },
-  {
-   "company": "NewtekOne, Inc.",
-   "ticker": "NEWTP",
-   "exchange": "NASDAQ",
    "security": "preferred",
    "amount_per_share": 21.25,
    "currency": "USD",
@@ -63421,6 +64471,36 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-03 $1.21",
+   "source_url": ""
+  },
+  {
+   "company": "NewtekOne, Inc.",
+   "ticker": "NEWT",
+   "exchange": "NASDAQ",
+   "security": "common",
+   "amount_per_share": 0.19,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-02",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-02 $0.19",
+   "source_url": ""
+  },
+  {
+   "company": "NewtekOne, Inc.",
+   "ticker": "NEWTP",
+   "exchange": "NASDAQ",
+   "security": "preferred",
+   "amount_per_share": 21.25,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-02",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-02 $21.25",
    "source_url": ""
   },
   {
@@ -65089,21 +66169,6 @@
    "source_url": ""
   },
   {
-   "company": "Neuberger Municipal Fund Inc.",
-   "ticker": "NBH",
-   "exchange": "NYSE American",
-   "security": "common",
-   "amount_per_share": 0.05417,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-11",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-15 $0.05417",
-   "source_url": ""
-  },
-  {
    "company": "The PNC Financial Services Group, Inc.",
    "ticker": "PNC",
    "exchange": "NYSE",
@@ -65179,6 +66244,21 @@
    "source_url": ""
   },
   {
+   "company": "BSR Real Estate Investment Trust",
+   "ticker": "BSRT",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.0467,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-12",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.0467",
+   "source_url": ""
+  },
+  {
    "company": "FOUR CORNERS PROPERTY TRUST, INC.",
    "ticker": "FCPT",
    "exchange": "NYSE",
@@ -65251,6 +66331,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-12 $2.22",
+   "source_url": ""
+  },
+  {
+   "company": "Neuberger Municipal Fund Inc.",
+   "ticker": "NBH",
+   "exchange": "NYSE American",
+   "security": "common",
+   "amount_per_share": 0.05417,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-12",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.05417",
    "source_url": ""
   },
   {
@@ -65416,6 +66511,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-13 $0.13",
+   "source_url": ""
+  },
+  {
+   "company": "THOR Industries, Inc.",
+   "ticker": "THO",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.54,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-13",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-13 $0.54",
    "source_url": ""
   },
   {
@@ -65866,36 +66976,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-07-16 $2.47",
-   "source_url": ""
-  },
-  {
-   "company": "Pebblebrook Hotel Trust",
-   "ticker": "PEB",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.01,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-14",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-15 $0.01",
-   "source_url": ""
-  },
-  {
-   "company": "Pebblebrook Hotel Trust",
-   "ticker": "PEB",
-   "exchange": "NYSE",
-   "security": "preferred",
-   "amount_per_share": 0.36,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-14",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-15 $0.36",
    "source_url": ""
   },
   {
@@ -66499,6 +67579,36 @@
    "source_url": ""
   },
   {
+   "company": "Fulton Financial Corporation",
+   "ticker": "FULT",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.2,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.2",
+   "source_url": ""
+  },
+  {
+   "company": "Fulton Financial Corporation",
+   "ticker": "FULT",
+   "exchange": "Nasdaq",
+   "security": "preferred",
+   "amount_per_share": 12.81,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $12.81",
+   "source_url": ""
+  },
+  {
    "company": "FrontView REIT, Inc.",
    "ticker": "FVR",
    "exchange": "NYSE",
@@ -66754,6 +67864,21 @@
    "source_url": ""
   },
   {
+   "company": "Oracle Corporation",
+   "ticker": "ORCL",
+   "exchange": "NYSE",
+   "security": "preferred",
+   "amount_per_share": 1625,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $1625",
+   "source_url": ""
+  },
+  {
    "company": "PG&E Corporation",
    "ticker": "PCG",
    "exchange": "NYSE",
@@ -66766,6 +67891,36 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-15 $0.075",
+   "source_url": ""
+  },
+  {
+   "company": "Pebblebrook Hotel Trust",
+   "ticker": "PEB",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.01,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.01",
+   "source_url": ""
+  },
+  {
+   "company": "Pebblebrook Hotel Trust",
+   "ticker": "PEB",
+   "exchange": "NYSE",
+   "security": "preferred",
+   "amount_per_share": 0.35625,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.35625",
    "source_url": ""
   },
   {
@@ -67626,7 +68781,7 @@
   {
    "company": "Village Super Market, Inc.",
    "ticker": "VLGEA",
-   "exchange": "NSD",
+   "exchange": "NASDAQ",
    "security": "common",
    "amount_per_share": 0.1625,
    "currency": "USD",
@@ -67635,7 +68790,7 @@
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-10-22 $0.1625",
+   "basis": "last confirmed 2027-01-21 $0.1625",
    "source_url": ""
   },
   {
@@ -67726,21 +68881,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-03-26 $0.09",
-   "source_url": ""
-  },
-  {
-   "company": "Dime Commercial Bancshares, Inc.",
-   "ticker": "DCOM",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.25,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-22",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-23 $0.25",
    "source_url": ""
   },
   {
@@ -67909,6 +69049,21 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Limited Duration Preferred and Income Fund, Inc.",
+   "ticker": "LDP",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.131,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-24",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-26 $0.131",
+   "source_url": ""
+  },
+  {
    "company": "NVIDIA Corporation",
    "ticker": "NVDA",
    "exchange": "Nasdaq",
@@ -67924,6 +69079,36 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Real Estate Opportunities and Income Fund",
+   "ticker": "RLTY",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.11,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-24",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-26 $0.11",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Infrastructure Fund, Inc.",
+   "ticker": "UTF",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.165,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-24",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-26 $0.165",
+   "source_url": ""
+  },
+  {
    "company": "Bank of America",
    "ticker": "BAC",
    "exchange": "NYSE",
@@ -67936,6 +69121,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-25 $1.75",
+   "source_url": ""
+  },
+  {
+   "company": "Dime Commercial Bancshares, Inc.",
+   "ticker": "DCOM",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.25,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-25",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-25 $0.25",
    "source_url": ""
   },
   {
@@ -68164,6 +69364,21 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Closed-End Opportunity Fund, Inc.",
+   "ticker": "FOF",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.096,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-26",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.096",
+   "source_url": ""
+  },
+  {
    "company": "Gladstone Investment Corporation",
    "ticker": "GLAD",
    "exchange": "Nasdaq",
@@ -68224,6 +69439,21 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Tax-Advantaged Preferred Securities and Income Fund",
+   "ticker": "PTA",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.134,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-26",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.134",
+   "source_url": ""
+  },
+  {
    "company": "Infrastructure Capital Advisors",
    "ticker": "QVOL",
    "exchange": "NYSE Arca",
@@ -68254,6 +69484,21 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Total Return Realty Fund, Inc.",
+   "ticker": "RFI",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.08,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-26",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.08",
+   "source_url": ""
+  },
+  {
    "company": "Cohen & Steers Quality Income Realty Fund, Inc.",
    "ticker": "RQI",
    "exchange": "NYSE",
@@ -68266,6 +69511,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-30 $0.09",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Quality Income Realty Fund, Inc.",
+   "ticker": "RQI",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.09,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-26",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.09",
    "source_url": ""
   },
   {
@@ -68809,6 +70069,36 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Select Preferred and Income Fund, Inc.",
+   "ticker": "PSF",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.126,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-27",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-31 $0.126",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers REIT and Preferred and Income Fund, Inc.",
+   "ticker": "RNP",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.136,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-27",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-31 $0.136",
+   "source_url": ""
+  },
+  {
    "company": "Roper Technologies, Inc.",
    "ticker": "ROP",
    "exchange": "Nasdaq",
@@ -69259,21 +70549,6 @@
    "source_url": ""
   },
   {
-   "company": "Fulton Financial Corporation",
-   "ticker": "FULT",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.19,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-29",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-30 $0.19",
-   "source_url": ""
-  },
-  {
    "company": "Humana Inc.",
    "ticker": "HUM",
    "exchange": "NYSE",
@@ -69496,6 +70771,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-05-01 $0.39",
+   "source_url": ""
+  },
+  {
+   "company": "WD-40 Company",
+   "ticker": "WDFC",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 1.07,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-29",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $1.07",
    "source_url": ""
   },
   {
@@ -70819,21 +72109,6 @@
    "source_url": ""
   },
   {
-   "company": "Neuberger Municipal Fund Inc.",
-   "ticker": "NBH",
-   "exchange": "NYSE American",
-   "security": "common",
-   "amount_per_share": 0.05417,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-11-10",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-15 $0.05417",
-   "source_url": ""
-  },
-  {
    "company": "The PNC Financial Services Group, Inc.",
    "ticker": "PNC",
    "exchange": "NYSE",
@@ -70906,6 +72181,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-12 $0.25",
+   "source_url": ""
+  },
+  {
+   "company": "BSR Real Estate Investment Trust",
+   "ticker": "BSRT",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.0467,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-11-11",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.0467",
    "source_url": ""
   },
   {
@@ -71011,6 +72301,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-12 $0.07",
+   "source_url": ""
+  },
+  {
+   "company": "Neuberger Municipal Fund Inc.",
+   "ticker": "NBH",
+   "exchange": "NYSE American",
+   "security": "common",
+   "amount_per_share": 0.05417,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-11-11",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.05417",
    "source_url": ""
   },
   {
@@ -73264,6 +74569,21 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Limited Duration Preferred and Income Fund, Inc.",
+   "ticker": "LDP",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.131,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-11-23",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-26 $0.131",
+   "source_url": ""
+  },
+  {
    "company": "Dorian LPG Ltd.",
    "ticker": "LPG",
    "exchange": "NYSE",
@@ -73294,6 +74614,21 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Real Estate Opportunities and Income Fund",
+   "ticker": "RLTY",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.11,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-11-23",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-26 $0.11",
+   "source_url": ""
+  },
+  {
    "company": "Ryan Specialty Holdings, Inc.",
    "ticker": "RYAN",
    "exchange": "NYSE",
@@ -73306,6 +74641,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-24 $0.13",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Infrastructure Fund, Inc.",
+   "ticker": "UTF",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.165,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-11-23",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-26 $0.165",
    "source_url": ""
   },
   {
@@ -73834,6 +75184,21 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Closed-End Opportunity Fund, Inc.",
+   "ticker": "FOF",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.096,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-11-25",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.096",
+   "source_url": ""
+  },
+  {
    "company": "Gladstone Investment Corporation",
    "ticker": "GLAD",
    "exchange": "Nasdaq",
@@ -73894,6 +75259,21 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Tax-Advantaged Preferred Securities and Income Fund",
+   "ticker": "PTA",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.134,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-11-25",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.134",
+   "source_url": ""
+  },
+  {
    "company": "Infrastructure Capital Advisors",
    "ticker": "QVOL",
    "exchange": "NYSE Arca",
@@ -73924,6 +75304,21 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Total Return Realty Fund, Inc.",
+   "ticker": "RFI",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.08,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-11-25",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.08",
+   "source_url": ""
+  },
+  {
    "company": "Cohen & Steers Quality Income Realty Fund, Inc.",
    "ticker": "RQI",
    "exchange": "NYSE",
@@ -73936,6 +75331,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-30 $0.09",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Quality Income Realty Fund, Inc.",
+   "ticker": "RQI",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.09,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-11-25",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.09",
    "source_url": ""
   },
   {
@@ -74614,6 +76024,21 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Select Preferred and Income Fund, Inc.",
+   "ticker": "PSF",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.126,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-11-26",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-31 $0.126",
+   "source_url": ""
+  },
+  {
    "company": "Postal Realty Trust, Inc.",
    "ticker": "PSTL",
    "exchange": "NYSE",
@@ -74626,6 +76051,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-27 $0.245",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers REIT and Preferred and Income Fund, Inc.",
+   "ticker": "RNP",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.136,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-11-26",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-31 $0.136",
    "source_url": ""
   },
   {
@@ -78274,21 +79714,6 @@
    "source_url": ""
   },
   {
-   "company": "Neuberger Municipal Fund Inc.",
-   "ticker": "NBH",
-   "exchange": "NYSE American",
-   "security": "common",
-   "amount_per_share": 0.05417,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-12-10",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-15 $0.05417",
-   "source_url": ""
-  },
-  {
    "company": "Piper Sandler Companies",
    "ticker": "PIPR",
    "exchange": "NYSE",
@@ -78439,6 +79864,21 @@
    "source_url": ""
   },
   {
+   "company": "BSR Real Estate Investment Trust",
+   "ticker": "BSRT",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.0467,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-11",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.0467",
+   "source_url": ""
+  },
+  {
    "company": "FOUR CORNERS PROPERTY TRUST, INC.",
    "ticker": "FCPT",
    "exchange": "NYSE",
@@ -78496,6 +79936,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-15 $0.12",
+   "source_url": ""
+  },
+  {
+   "company": "Neuberger Municipal Fund Inc.",
+   "ticker": "NBH",
+   "exchange": "NYSE American",
+   "security": "common",
+   "amount_per_share": 0.05417,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-11",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.05417",
    "source_url": ""
   },
   {

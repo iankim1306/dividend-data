@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16 06:17",
+ "updatedAt": "2026-12-16 09:35",
  "source": "company press releases via GNW/PRN newswires",
  "items": [
   {
@@ -76896,6 +76896,21 @@
    "collected_at": "2026-11-14 03:17"
   },
   {
+   "company": "HEICO CORPORATION",
+   "exchange": "NYSE",
+   "ticker": "HEI",
+   "security": "common",
+   "amount_per_share": 0.14,
+   "currency": "USD",
+   "record_date": null,
+   "payable_date": "2027-01-01",
+   "frequency": "semiannual",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/46619/000004661926000023/a10312026ex991earningsrele.htm",
+   "collected_at": "2026-12-16 09:20"
+  },
+  {
    "company": "Hawthorn Bancshares, Inc.",
    "exchange": "Nasdaq",
    "ticker": "HWBK",
@@ -77029,6 +77044,36 @@
    "wire": "EDGAR",
    "source_url": "https://www.sec.gov/Archives/edgar/data/884614/000088461426000070/ugi-20260930.htm",
    "collected_at": "2026-11-20 09:28"
+  },
+  {
+   "company": "NewtekOne, Inc.",
+   "exchange": "NASDAQ",
+   "ticker": "NEWT",
+   "security": "common",
+   "amount_per_share": 0.19,
+   "currency": "USD",
+   "record_date": "2026-12-24",
+   "payable_date": "2027-01-02",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1587987/000162828026079107/a4q26dividendannouncemen.htm",
+   "collected_at": "2026-12-16 09:18"
+  },
+  {
+   "company": "NewtekOne, Inc.",
+   "exchange": "NASDAQ",
+   "ticker": "NEWTP",
+   "security": "preferred",
+   "amount_per_share": 21.25,
+   "currency": "USD",
+   "record_date": "2026-12-24",
+   "payable_date": "2027-01-02",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1587987/000162828026079107/a4q26dividendannouncemen.htm",
+   "collected_at": "2026-12-16 09:18"
   },
   {
    "company": "Albemarle Corporation",
@@ -77494,6 +77539,21 @@
    "wire": "PRN",
    "source_url": "https://www.prnewswire.com/news-releases/simmons-first-national-corporation-declares-0-215-per-share-dividend-302943994.html",
    "collected_at": "2026-11-19 09:17"
+  },
+  {
+   "company": "Skydance Corporation",
+   "exchange": "NYSE",
+   "ticker": "SKYD",
+   "security": "common",
+   "amount_per_share": 0.05,
+   "currency": "USD",
+   "record_date": "2026-12-28",
+   "payable_date": "2027-01-04",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/skydance-declares-quarterly-cash-dividend-302968516.html",
+   "collected_at": "2026-12-16 09:17"
   },
   {
    "company": "SMITH & WESSON BRANDS, INC.",
@@ -78966,6 +79026,21 @@
    "collected_at": "2026-11-17 21:17"
   },
   {
+   "company": "THOR Industries, Inc.",
+   "exchange": "NYSE",
+   "ticker": "THO",
+   "security": "common",
+   "amount_per_share": 0.54,
+   "currency": "USD",
+   "record_date": "2026-12-30",
+   "payable_date": "2027-01-13",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/thor-industries-announces-regular-quarterly-dividend-302968184.html",
+   "collected_at": "2026-12-16 09:17"
+  },
+  {
    "company": "Academy Sports and Outdoors, Inc.",
    "exchange": "Nasdaq",
    "ticker": "ASO",
@@ -79189,6 +79264,21 @@
    "wire": "EDGAR",
    "source_url": "https://www.sec.gov/Archives/edgar/data/34903/000003490326000054/frt-9302026xex991.htm",
    "collected_at": "2026-11-02 09:25"
+  },
+  {
+   "company": "Fulton Financial Corporation",
+   "exchange": null,
+   "ticker": null,
+   "security": "preferred",
+   "amount_per_share": 12.81,
+   "currency": "USD",
+   "record_date": "2026-12-31",
+   "payable_date": "2027-01-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/700564/000070056426000044/exhibit991pressrelease1215.htm",
+   "collected_at": "2026-12-16 09:18"
   },
   {
    "company": "AGNC Investment Corp.",
@@ -79536,6 +79626,21 @@
    "collected_at": "2026-10-27 09:18"
   },
   {
+   "company": "BSR Real Estate Investment Trust",
+   "exchange": "NYSE",
+   "ticker": "BSRT",
+   "security": "fund",
+   "amount_per_share": 0.0467,
+   "currency": "USD",
+   "record_date": "2026-12-31",
+   "payable_date": "2027-01-15",
+   "frequency": "monthly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/bsr-reit-announces-december-2026-cash-distribution-302967454.html",
+   "collected_at": "2026-12-16 09:17"
+  },
+  {
    "company": "Blackstone Mortgage Trust, Inc.",
    "exchange": "NYSE",
    "ticker": "BXMT",
@@ -79774,6 +79879,51 @@
    "wire": "EDGAR",
    "source_url": "https://www.sec.gov/Archives/edgar/data/34903/000003490326000054/frt-9302026xex991.htm",
    "collected_at": "2026-10-31 09:23"
+  },
+  {
+   "company": "Fulton Financial Corporation",
+   "exchange": "Nasdaq",
+   "ticker": "FULT",
+   "security": "common",
+   "amount_per_share": 0.2,
+   "currency": "USD",
+   "record_date": "2026-12-31",
+   "payable_date": "2027-01-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/fulton-financial-corporation-announces-increased-common-stock-dividend-preferred-stock-dividend-and-200-million-repurchase-program-302968372.html",
+   "collected_at": "2026-12-16 09:17"
+  },
+  {
+   "company": "Fulton Financial Corporation",
+   "exchange": "Nasdaq",
+   "ticker": "FULT",
+   "security": "preferred",
+   "amount_per_share": 12.81,
+   "currency": "USD",
+   "record_date": "2026-12-31",
+   "payable_date": "2027-01-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/fulton-financial-corporation-announces-increased-common-stock-dividend-preferred-stock-dividend-and-200-million-repurchase-program-302968372.html",
+   "collected_at": "2026-12-16 09:17"
+  },
+  {
+   "company": "Fulton Financial Corporation",
+   "exchange": "The Nasdaq Stock Market, LLC",
+   "ticker": "FULTP",
+   "security": "preferred",
+   "amount_per_share": 12.81,
+   "currency": "USD",
+   "record_date": "2026-12-31",
+   "payable_date": "2027-01-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/700564/000070056426000044/fult-20261215.htm",
+   "collected_at": "2026-12-16 09:18"
   },
   {
    "company": "FrontView REIT, Inc.",
@@ -80136,6 +80286,21 @@
    "collected_at": "2026-12-04 06:17"
   },
   {
+   "company": "Neuberger Municipal Fund Inc.",
+   "exchange": "NYSE American",
+   "ticker": "NBH",
+   "security": "common",
+   "amount_per_share": 0.05417,
+   "currency": "USD",
+   "record_date": "2026-12-31",
+   "payable_date": "2027-01-15",
+   "frequency": "monthly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/neuberger-municipal-fund-announces-monthly-distribution-302968288.html",
+   "collected_at": "2026-12-16 09:17"
+  },
+  {
    "company": "Realty Income Corporation",
    "exchange": "NYSE",
    "ticker": "O",
@@ -80181,6 +80346,21 @@
    "collected_at": "2026-11-06 09:20"
   },
   {
+   "company": "Oracle Corporation",
+   "exchange": "NYSE",
+   "ticker": "ORCL",
+   "security": "preferred",
+   "amount_per_share": 1625,
+   "currency": "USD",
+   "record_date": "2027-01-01",
+   "payable_date": "2027-01-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+   "collected_at": "2026-12-16 09:32"
+  },
+  {
    "company": "PG&E Corporation",
    "exchange": "NYSE",
    "ticker": "PCG",
@@ -80194,6 +80374,66 @@
    "wire": "PRN",
    "source_url": "https://www.prnewswire.com/news-releases/pge-sets-dates-for-quarterly-stock-dividends-302962904.html",
    "collected_at": "2026-12-11 21:17"
+  },
+  {
+   "company": "Pebblebrook Hotel Trust",
+   "exchange": "NYSE",
+   "ticker": "PEB",
+   "security": "common",
+   "amount_per_share": 0.01,
+   "currency": "USD",
+   "record_date": "2026-12-31",
+   "payable_date": "2027-01-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1474098/000147409826000078/a121526divannouncementex-9.htm",
+   "collected_at": "2026-12-16 09:18"
+  },
+  {
+   "company": "Pebblebrook Hotel Trust",
+   "exchange": "NYSE",
+   "ticker": "PEB",
+   "security": "preferred",
+   "amount_per_share": 0.39844,
+   "currency": "USD",
+   "record_date": "2026-12-31",
+   "payable_date": "2027-01-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1474098/000147409826000078/a121526divannouncementex-9.htm",
+   "collected_at": "2026-12-16 09:18"
+  },
+  {
+   "company": "Pebblebrook Hotel Trust",
+   "exchange": "NYSE",
+   "ticker": "PEB",
+   "security": "preferred",
+   "amount_per_share": 0.39375,
+   "currency": "USD",
+   "record_date": "2026-12-31",
+   "payable_date": "2027-01-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1474098/000147409826000078/a121526divannouncementex-9.htm",
+   "collected_at": "2026-12-16 09:18"
+  },
+  {
+   "company": "Pebblebrook Hotel Trust",
+   "exchange": "NYSE",
+   "ticker": "PEB",
+   "security": "preferred",
+   "amount_per_share": 0.35625,
+   "currency": "USD",
+   "record_date": "2026-12-31",
+   "payable_date": "2027-01-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1474098/000147409826000078/a121526divannouncementex-9.htm",
+   "collected_at": "2026-12-16 09:18"
   },
   {
    "company": "Park Hotels & Resorts Inc.",
@@ -80811,6 +81051,36 @@
    "collected_at": "2026-12-15 21:17"
   },
   {
+   "company": "Village Super Market, Inc.",
+   "exchange": "NASDAQ",
+   "ticker": "VLGEA",
+   "security": "common",
+   "amount_per_share": 0.25,
+   "currency": "USD",
+   "record_date": "2026-12-31",
+   "payable_date": "2027-01-21",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/103595/000010359526000025/vlgea-20261211ex99x1.htm",
+   "collected_at": "2026-12-16 09:18"
+  },
+  {
+   "company": "Village Super Market, Inc.",
+   "exchange": "NASDAQ",
+   "ticker": "VLGEA",
+   "security": "common",
+   "amount_per_share": 0.1625,
+   "currency": "USD",
+   "record_date": "2026-12-31",
+   "payable_date": "2027-01-21",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/103595/000010359526000025/vlgea-20261211ex99x1.htm",
+   "collected_at": "2026-12-16 09:18"
+  },
+  {
    "company": "Advance Auto Parts, Inc.",
    "exchange": "NYSE",
    "ticker": "AAP",
@@ -80929,6 +81199,21 @@
    "wire": "PRN",
    "source_url": "https://www.prnewswire.com/news-releases/canadian-pacific-kansas-city-limited-declares-dividend-302922349.html",
    "collected_at": "2026-10-29 03:17"
+  },
+  {
+   "company": "Dime Commercial Bancshares, Inc.",
+   "exchange": "NYSE",
+   "ticker": "DCOM",
+   "security": "common",
+   "amount_per_share": 0.25,
+   "currency": "USD",
+   "record_date": "2027-01-19",
+   "payable_date": "2027-01-25",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/846617/000084661726000058/dcom-ex99d1.htm",
+   "collected_at": "2026-12-16 09:18"
   },
   {
    "company": "EIDP, Inc.",
@@ -81306,6 +81591,21 @@
    "collected_at": "2026-11-06 09:37"
   },
   {
+   "company": "Cohen & Steers Closed-End Opportunity Fund, Inc.",
+   "exchange": "NYSE",
+   "ticker": "FOF",
+   "security": "fund",
+   "amount_per_share": 0.096,
+   "currency": "USD",
+   "record_date": "2027-01-12",
+   "payable_date": "2027-01-29",
+   "frequency": "monthly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/cohen--steers-closed-end-funds-declare-distributions-for-january-february-and-march-2027-302968483.html",
+   "collected_at": "2026-12-16 09:17"
+  },
+  {
    "company": "Humana Inc.",
    "exchange": "NYSE",
    "ticker": "HUM",
@@ -81441,6 +81741,21 @@
    "collected_at": "2026-12-10 09:18"
   },
   {
+   "company": "Cohen & Steers Tax-Advantaged Preferred Securities and Income Fund",
+   "exchange": "NYSE",
+   "ticker": "PTA",
+   "security": "fund",
+   "amount_per_share": 0.134,
+   "currency": "USD",
+   "record_date": "2027-01-12",
+   "payable_date": "2027-01-29",
+   "frequency": "monthly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/cohen--steers-closed-end-funds-declare-distributions-for-january-february-and-march-2027-302968483.html",
+   "collected_at": "2026-12-16 09:17"
+  },
+  {
    "company": "Regency Centers Corporation",
    "exchange": "Nasdaq",
    "ticker": "REG",
@@ -81471,6 +81786,36 @@
    "collected_at": "2026-11-06 09:18"
   },
   {
+   "company": "Cohen & Steers Total Return Realty Fund, Inc.",
+   "exchange": "NYSE",
+   "ticker": "RFI",
+   "security": "fund",
+   "amount_per_share": 0.08,
+   "currency": "USD",
+   "record_date": "2027-01-12",
+   "payable_date": "2027-01-29",
+   "frequency": "monthly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/cohen--steers-closed-end-funds-declare-distributions-for-january-february-and-march-2027-302968483.html",
+   "collected_at": "2026-12-16 09:17"
+  },
+  {
+   "company": "Cohen & Steers Quality Income Realty Fund, Inc.",
+   "exchange": "NYSE",
+   "ticker": "RQI",
+   "security": "fund",
+   "amount_per_share": 0.09,
+   "currency": "USD",
+   "record_date": "2027-01-12",
+   "payable_date": "2027-01-29",
+   "frequency": "monthly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/cohen--steers-closed-end-funds-declare-distributions-for-january-february-and-march-2027-302968483.html",
+   "collected_at": "2026-12-16 09:17"
+  },
+  {
    "company": "NXG Cushing® Midstream Energy Fund",
    "exchange": "NYSE",
    "ticker": "SRV",
@@ -81499,6 +81844,21 @@
    "wire": "EDGAR",
    "source_url": "https://www.sec.gov/Archives/edgar/data/102752/000010275226000071/vsecorporationdeclaresquar.htm",
    "collected_at": "2026-11-05 09:18"
+  },
+  {
+   "company": "WD-40 Company",
+   "exchange": "Nasdaq",
+   "ticker": "WDFC",
+   "security": "common",
+   "amount_per_share": 1.07,
+   "currency": "USD",
+   "record_date": "2027-01-15",
+   "payable_date": "2027-01-29",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/105132/000010513226000134/ex991_fy2027dividends.htm",
+   "collected_at": "2026-12-16 09:22"
   },
   {
    "company": "Wisconsin Electric Power Co.",
@@ -82236,6 +82596,51 @@
    "collected_at": "2026-12-10 09:18"
   },
   {
+   "company": "Cohen & Steers Limited Duration Preferred and Income Fund, Inc.",
+   "exchange": "NYSE",
+   "ticker": "LDP",
+   "security": "fund",
+   "amount_per_share": 0.131,
+   "currency": "USD",
+   "record_date": "2027-02-09",
+   "payable_date": "2027-02-26",
+   "frequency": "monthly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/cohen--steers-closed-end-funds-declare-distributions-for-january-february-and-march-2027-302968483.html",
+   "collected_at": "2026-12-16 09:17"
+  },
+  {
+   "company": "Cohen & Steers Real Estate Opportunities and Income Fund",
+   "exchange": "NYSE",
+   "ticker": "RLTY",
+   "security": "fund",
+   "amount_per_share": 0.11,
+   "currency": "USD",
+   "record_date": "2027-02-09",
+   "payable_date": "2027-02-26",
+   "frequency": "monthly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/cohen--steers-closed-end-funds-declare-distributions-for-january-february-and-march-2027-302968483.html",
+   "collected_at": "2026-12-16 09:17"
+  },
+  {
+   "company": "Cohen & Steers Infrastructure Fund, Inc.",
+   "exchange": "NYSE",
+   "ticker": "UTF",
+   "security": "fund",
+   "amount_per_share": 0.165,
+   "currency": "USD",
+   "record_date": "2027-02-09",
+   "payable_date": "2027-02-26",
+   "frequency": "monthly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/cohen--steers-closed-end-funds-declare-distributions-for-january-february-and-march-2027-302968483.html",
+   "collected_at": "2026-12-16 09:17"
+  },
+  {
    "company": "Aflac Incorporated",
    "exchange": "NYSE",
    "ticker": "AFL",
@@ -82881,6 +83286,21 @@
    "collected_at": "2026-11-06 09:50"
   },
   {
+   "company": "WORTHINGTON ENTERPRISES, INC.",
+   "exchange": "The New York Stock Exchange",
+   "ticker": "WOR",
+   "security": "common",
+   "amount_per_share": 0.2,
+   "currency": "USD",
+   "record_date": "2027-03-15",
+   "payable_date": "2027-03-29",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/108516/000119312526497549/wor-20261215.htm",
+   "collected_at": "2026-12-16 09:18"
+  },
+  {
    "company": "John Hancock Financial Opportunities Fund",
    "exchange": "NYSE",
    "ticker": "BTO",
@@ -82924,6 +83344,36 @@
    "wire": "EDGAR",
    "source_url": "https://www.sec.gov/Archives/edgar/data/833640/000083364026000156/powi-20260930.htm",
    "collected_at": "2026-11-06 09:37"
+  },
+  {
+   "company": "Cohen & Steers Select Preferred and Income Fund, Inc.",
+   "exchange": "NYSE",
+   "ticker": "PSF",
+   "security": "fund",
+   "amount_per_share": 0.126,
+   "currency": "USD",
+   "record_date": "2027-03-09",
+   "payable_date": "2027-03-31",
+   "frequency": "monthly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/cohen--steers-closed-end-funds-declare-distributions-for-january-february-and-march-2027-302968483.html",
+   "collected_at": "2026-12-16 09:17"
+  },
+  {
+   "company": "Cohen & Steers REIT and Preferred and Income Fund, Inc.",
+   "exchange": "NYSE",
+   "ticker": "RNP",
+   "security": "fund",
+   "amount_per_share": 0.136,
+   "currency": "USD",
+   "record_date": "2027-03-09",
+   "payable_date": "2027-03-31",
+   "frequency": "monthly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/cohen--steers-closed-end-funds-declare-distributions-for-january-february-and-march-2027-302968483.html",
+   "collected_at": "2026-12-16 09:17"
   },
   {
    "company": "Millicom International Cellular S.A.",
@@ -83001,5 +83451,5 @@
    "collected_at": "2026-11-06 09:37"
   }
  ],
- "count": 5554
+ "count": 5584
 }
