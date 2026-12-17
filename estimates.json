@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17 06:17",
+ "updatedAt": "2026-12-17 09:32",
  "note": "Estimated from each company's own confirmed declaration history. Amounts = most recent declared amount. Not declarations.",
  "count": 5515,
  "items": [
@@ -1924,21 +1924,6 @@
    "source_url": ""
   },
   {
-   "company": "MillerKnoll, Inc.",
-   "ticker": "MLKN",
-   "exchange": "NASDAQ",
-   "security": "common",
-   "amount_per_share": 0.1875,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-14",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-15 $0.1875",
-   "source_url": ""
-  },
-  {
    "company": "Millrose Properties, Inc.",
    "ticker": "MRP",
    "exchange": "NYSE",
@@ -2086,21 +2071,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-15 $17.25",
-   "source_url": ""
-  },
-  {
-   "company": "First Financial Corporation",
-   "ticker": "THFF",
-   "exchange": "NASDAQ",
-   "security": "common",
-   "amount_per_share": 0.56,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-14",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-15 $0.56",
    "source_url": ""
   },
   {
@@ -2269,21 +2239,6 @@
    "source_url": ""
   },
   {
-   "company": "Sysco Corporation",
-   "ticker": "SYY",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.55,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-15",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-16 $0.55",
-   "source_url": ""
-  },
-  {
    "company": "Union Pacific Corporation",
    "ticker": "UNP",
    "exchange": "NYSE",
@@ -2431,21 +2386,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-07-21 $9.0",
-   "source_url": ""
-  },
-  {
-   "company": "Shoe Station Group, Inc.",
-   "ticker": "SHOE",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.17,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-19",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-20 $0.17",
    "source_url": ""
   },
   {
@@ -4141,21 +4081,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-01 $0.76",
-   "source_url": ""
-  },
-  {
-   "company": "ABM",
-   "ticker": "ABM",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.29,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-02-01",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-02 $0.29",
    "source_url": ""
   },
   {
@@ -9496,21 +9421,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-01 $0.68",
-   "source_url": ""
-  },
-  {
-   "company": "FirstEnergy Corp.",
-   "ticker": "FE",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.465,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-03-02",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-01 $0.465",
    "source_url": ""
   },
   {
@@ -19009,6 +18919,21 @@
    "source_url": ""
   },
   {
+   "company": "Investar Holding Corporation",
+   "ticker": "ISTR",
+   "exchange": "Nasdaq",
+   "security": "preferred",
+   "amount_per_share": 16.25,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-02",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-01 $16.25",
+   "source_url": ""
+  },
+  {
    "company": "Kenvue Inc.",
    "ticker": "KVUE",
    "exchange": "NYSE",
@@ -21574,21 +21499,6 @@
    "source_url": ""
   },
   {
-   "company": "MillerKnoll, Inc.",
-   "ticker": "MLKN",
-   "exchange": "NASDAQ",
-   "security": "common",
-   "amount_per_share": 0.1875,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-15",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-15 $0.1875",
-   "source_url": ""
-  },
-  {
    "company": "Millrose Properties, Inc.",
    "ticker": "MRP",
    "exchange": "NYSE",
@@ -21796,21 +21706,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-15 $17.25",
-   "source_url": ""
-  },
-  {
-   "company": "First Financial Corporation",
-   "ticker": "THFF",
-   "exchange": "NASDAQ",
-   "security": "common",
-   "amount_per_share": 0.56,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-15",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-15 $0.56",
    "source_url": ""
   },
   {
@@ -22549,6 +22444,21 @@
    "source_url": ""
   },
   {
+   "company": "MillerKnoll, Inc.",
+   "ticker": "MLKN",
+   "exchange": "NASDAQ",
+   "security": "common",
+   "amount_per_share": 0.1875,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.1875",
+   "source_url": ""
+  },
+  {
    "company": "Orion Properties Inc.",
    "ticker": "ONL",
    "exchange": "NYSE",
@@ -22804,18 +22714,18 @@
    "source_url": ""
   },
   {
-   "company": "Sysco Corporation",
-   "ticker": "SYY",
-   "exchange": "NYSE",
+   "company": "First Financial Corporation",
+   "ticker": "THFF",
+   "exchange": "Nasdaq",
    "security": "common",
-   "amount_per_share": 0.55,
+   "amount_per_share": 0.63,
    "currency": "USD",
    "record_date": "",
    "payable_date": "2027-04-16",
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-10-16 $0.55",
+   "basis": "last confirmed 2027-01-15 $0.63",
    "source_url": ""
   },
   {
@@ -23296,21 +23206,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-19 $0.4",
-   "source_url": ""
-  },
-  {
-   "company": "Shoe Station Group, Inc.",
-   "ticker": "SHOE",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.17,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-20",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-20 $0.17",
    "source_url": ""
   },
   {
@@ -23881,6 +23776,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-26 $0.98",
+   "source_url": ""
+  },
+  {
+   "company": "Shoe Station Group, Inc.",
+   "ticker": "SHOE",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.17,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-26",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-25 $0.17",
    "source_url": ""
   },
   {
@@ -24919,6 +24829,21 @@
    "source_url": ""
   },
   {
+   "company": "Investar Holding Corporation",
+   "ticker": "ISTR",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.12,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-30",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.12",
+   "source_url": ""
+  },
+  {
    "company": "Quaker Houghton",
    "ticker": "KWR",
    "exchange": "NYSE",
@@ -25276,6 +25201,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-07-31 $1.90352",
+   "source_url": ""
+  },
+  {
+   "company": "Sysco Holdings Corporation",
+   "ticker": "SYY",
+   "exchange": "New York Stock Exchange",
+   "security": "common",
+   "amount_per_share": 0.55,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-30",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.55",
    "source_url": ""
   },
   {
@@ -25688,14 +25628,14 @@
    "ticker": "ABM",
    "exchange": "NYSE",
    "security": "common",
-   "amount_per_share": 0.29,
+   "amount_per_share": 0.3225,
    "currency": "USD",
    "record_date": "",
    "payable_date": "2027-05-03",
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-02 $0.29",
+   "basis": "last confirmed 2027-02-01 $0.3225",
    "source_url": ""
   },
   {
@@ -31309,6 +31249,21 @@
    "source_url": ""
   },
   {
+   "company": "FirstEnergy Corp.",
+   "ticker": "FE",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.465,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-05-31",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-01 $0.465",
+   "source_url": ""
+  },
+  {
    "company": "Huntington Bancshares Incorporated",
    "ticker": "HBANM",
    "exchange": "Nasdaq",
@@ -31786,21 +31741,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-01 $0.68",
-   "source_url": ""
-  },
-  {
-   "company": "FirstEnergy Corp.",
-   "ticker": "FE",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.465,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-06-01",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-01 $0.465",
    "source_url": ""
   },
   {
@@ -41674,6 +41614,21 @@
    "source_url": ""
   },
   {
+   "company": "Investar Holding Corporation",
+   "ticker": "ISTR",
+   "exchange": "Nasdaq",
+   "security": "preferred",
+   "amount_per_share": 16.25,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-02",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-01 $16.25",
+   "source_url": ""
+  },
+  {
    "company": "Kenvue Inc.",
    "ticker": "KVUE",
    "exchange": "NYSE",
@@ -44314,21 +44269,6 @@
    "source_url": ""
   },
   {
-   "company": "MillerKnoll, Inc.",
-   "ticker": "MLKN",
-   "exchange": "NASDAQ",
-   "security": "common",
-   "amount_per_share": 0.1875,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-15",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-15 $0.1875",
-   "source_url": ""
-  },
-  {
    "company": "Millrose Properties, Inc.",
    "ticker": "MRP",
    "exchange": "NYSE",
@@ -44476,21 +44416,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-15 $17.25",
-   "source_url": ""
-  },
-  {
-   "company": "First Financial Corporation",
-   "ticker": "THFF",
-   "exchange": "NASDAQ",
-   "security": "common",
-   "amount_per_share": 0.56,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-15",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-15 $0.56",
    "source_url": ""
   },
   {
@@ -45259,6 +45184,21 @@
    "source_url": ""
   },
   {
+   "company": "MillerKnoll, Inc.",
+   "ticker": "MLKN",
+   "exchange": "NASDAQ",
+   "security": "common",
+   "amount_per_share": 0.1875,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.1875",
+   "source_url": ""
+  },
+  {
    "company": "Orion Properties Inc.",
    "ticker": "ONL",
    "exchange": "NYSE",
@@ -45514,18 +45454,18 @@
    "source_url": ""
   },
   {
-   "company": "Sysco Corporation",
-   "ticker": "SYY",
-   "exchange": "NYSE",
+   "company": "First Financial Corporation",
+   "ticker": "THFF",
+   "exchange": "Nasdaq",
    "security": "common",
-   "amount_per_share": 0.55,
+   "amount_per_share": 0.63,
    "currency": "USD",
    "record_date": "",
    "payable_date": "2027-07-16",
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-10-16 $0.55",
+   "basis": "last confirmed 2027-01-15 $0.63",
    "source_url": ""
   },
   {
@@ -46006,21 +45946,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-22 $0.25",
-   "source_url": ""
-  },
-  {
-   "company": "Shoe Station Group, Inc.",
-   "ticker": "SHOE",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.17,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-20",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-20 $0.17",
    "source_url": ""
   },
   {
@@ -46636,6 +46561,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-02-26 $0.11",
+   "source_url": ""
+  },
+  {
+   "company": "Shoe Station Group, Inc.",
+   "ticker": "SHOE",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.17,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-26",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-25 $0.17",
    "source_url": ""
   },
   {
@@ -47989,6 +47929,21 @@
    "source_url": ""
   },
   {
+   "company": "Investar Holding Corporation",
+   "ticker": "ISTR",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.12,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-30",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.12",
+   "source_url": ""
+  },
+  {
    "company": "Quaker Houghton",
    "ticker": "KWR",
    "exchange": "NYSE",
@@ -48181,6 +48136,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-07-31 $1.90352",
+   "source_url": ""
+  },
+  {
+   "company": "Sysco Holdings Corporation",
+   "ticker": "SYY",
+   "exchange": "New York Stock Exchange",
+   "security": "common",
+   "amount_per_share": 0.55,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-30",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.55",
    "source_url": ""
   },
   {
@@ -48383,14 +48353,14 @@
    "ticker": "ABM",
    "exchange": "NYSE",
    "security": "common",
-   "amount_per_share": 0.29,
+   "amount_per_share": 0.3225,
    "currency": "USD",
    "record_date": "",
    "payable_date": "2027-08-02",
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-02 $0.29",
+   "basis": "last confirmed 2027-02-01 $0.3225",
    "source_url": ""
   },
   {
@@ -53974,6 +53944,21 @@
    "source_url": ""
   },
   {
+   "company": "FirstEnergy Corp.",
+   "ticker": "FE",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.465,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-08-30",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-01 $0.465",
+   "source_url": ""
+  },
+  {
    "company": "Huntington Bancshares Incorporated",
    "ticker": "HBANM",
    "exchange": "Nasdaq",
@@ -54421,21 +54406,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-01 $0.68",
-   "source_url": ""
-  },
-  {
-   "company": "FirstEnergy Corp.",
-   "ticker": "FE",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.465,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-08-31",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-01 $0.465",
    "source_url": ""
   },
   {
@@ -64264,6 +64234,21 @@
    "source_url": ""
   },
   {
+   "company": "Investar Holding Corporation",
+   "ticker": "ISTR",
+   "exchange": "Nasdaq",
+   "security": "preferred",
+   "amount_per_share": 16.25,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-01",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-01 $16.25",
+   "source_url": ""
+  },
+  {
    "company": "Kenvue Inc.",
    "ticker": "KVUE",
    "exchange": "NYSE",
@@ -66859,21 +66844,6 @@
    "source_url": ""
   },
   {
-   "company": "MillerKnoll, Inc.",
-   "ticker": "MLKN",
-   "exchange": "NASDAQ",
-   "security": "common",
-   "amount_per_share": 0.1875,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-14",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-15 $0.1875",
-   "source_url": ""
-  },
-  {
    "company": "Millrose Properties, Inc.",
    "ticker": "MRP",
    "exchange": "NYSE",
@@ -67021,21 +66991,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-15 $17.25",
-   "source_url": ""
-  },
-  {
-   "company": "First Financial Corporation",
-   "ticker": "THFF",
-   "exchange": "NASDAQ",
-   "security": "common",
-   "amount_per_share": 0.56,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-14",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-15 $0.56",
    "source_url": ""
   },
   {
@@ -67789,6 +67744,21 @@
    "source_url": ""
   },
   {
+   "company": "MillerKnoll, Inc.",
+   "ticker": "MLKN",
+   "exchange": "NASDAQ",
+   "security": "common",
+   "amount_per_share": 0.1875,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.1875",
+   "source_url": ""
+  },
+  {
    "company": "Orion Properties Inc.",
    "ticker": "ONL",
    "exchange": "NYSE",
@@ -68044,18 +68014,18 @@
    "source_url": ""
   },
   {
-   "company": "Sysco Corporation",
-   "ticker": "SYY",
-   "exchange": "NYSE",
+   "company": "First Financial Corporation",
+   "ticker": "THFF",
+   "exchange": "Nasdaq",
    "security": "common",
-   "amount_per_share": 0.55,
+   "amount_per_share": 0.63,
    "currency": "USD",
    "record_date": "",
    "payable_date": "2027-10-15",
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-10-16 $0.55",
+   "basis": "last confirmed 2027-01-15 $0.63",
    "source_url": ""
   },
   {
@@ -68551,21 +68521,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-23 $0.1534",
-   "source_url": ""
-  },
-  {
-   "company": "Shoe Station Group, Inc.",
-   "ticker": "SHOE",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.17,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-19",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-20 $0.17",
    "source_url": ""
   },
   {
@@ -69196,6 +69151,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-29 $0.42394",
+   "source_url": ""
+  },
+  {
+   "company": "Shoe Station Group, Inc.",
+   "ticker": "SHOE",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.17,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-25",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-25 $0.17",
    "source_url": ""
   },
   {
@@ -70519,6 +70489,21 @@
    "source_url": ""
   },
   {
+   "company": "Investar Holding Corporation",
+   "ticker": "ISTR",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.12,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-29",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.12",
+   "source_url": ""
+  },
+  {
    "company": "Quaker Houghton",
    "ticker": "KWR",
    "exchange": "NYSE",
@@ -70696,6 +70681,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-07-31 $1.90352",
+   "source_url": ""
+  },
+  {
+   "company": "Sysco Holdings Corporation",
+   "ticker": "SYY",
+   "exchange": "New York Stock Exchange",
+   "security": "common",
+   "amount_per_share": 0.55,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-29",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.55",
    "source_url": ""
   },
   {
@@ -70958,14 +70958,14 @@
    "ticker": "ABM",
    "exchange": "NYSE",
    "security": "common",
-   "amount_per_share": 0.29,
+   "amount_per_share": 0.3225,
    "currency": "USD",
    "record_date": "",
    "payable_date": "2027-11-01",
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-02 $0.29",
+   "basis": "last confirmed 2027-02-01 $0.3225",
    "source_url": ""
   },
   {
@@ -76519,6 +76519,21 @@
    "source_url": ""
   },
   {
+   "company": "FirstEnergy Corp.",
+   "ticker": "FE",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.465,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-11-29",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-01 $0.465",
+   "source_url": ""
+  },
+  {
    "company": "Gladstone Capital Corporation",
    "ticker": "GLAD",
    "exchange": "Nasdaq",
@@ -77041,21 +77056,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-01 $0.68",
-   "source_url": ""
-  },
-  {
-   "company": "FirstEnergy Corp.",
-   "ticker": "FE",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.465,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-11-30",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-01 $0.465",
    "source_url": ""
   },
   {
