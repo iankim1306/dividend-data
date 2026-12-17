@@ -1,38 +1,8 @@
 {
- "updatedAt": "2026-12-17 21:17",
+ "updatedAt": "2026-12-18 00:17",
  "note": "Estimated from each company's own confirmed declaration history. Amounts = most recent declared amount. Not declarations.",
- "count": 5515,
+ "count": 5521,
  "items": [
-  {
-   "company": "LIBERTY ENERGY INC.",
-   "ticker": "LBRT",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.09,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2026-12-18",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-09-18 $0.09",
-   "source_url": ""
-  },
-  {
-   "company": "Molson Coors Beverage Company",
-   "ticker": "TAP",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.67,
-   "currency": "CAD",
-   "record_date": "",
-   "payable_date": "2026-12-18",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-09-18 $0.67",
-   "source_url": ""
-  },
   {
    "company": "UnitedHealth Group",
    "ticker": "UNH",
@@ -9976,21 +9946,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-03 $0.78",
-   "source_url": ""
-  },
-  {
-   "company": "Conagra Brands, Inc.",
-   "ticker": "CAG",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.175,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-03-04",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-03 $0.175",
    "source_url": ""
   },
   {
@@ -22684,6 +22639,21 @@
    "source_url": ""
   },
   {
+   "company": "SR Bancorp, Inc.",
+   "ticker": "SRBK",
+   "exchange": "NASDAQ",
+   "security": "common",
+   "amount_per_share": 0.06,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.06",
+   "source_url": ""
+  },
+  {
    "company": "Sempra",
    "ticker": "SRE",
    "exchange": "NYSE",
@@ -32104,6 +32074,21 @@
    "source_url": ""
   },
   {
+   "company": "Conagra Brands, Inc.",
+   "ticker": "CAG",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.175,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-02",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-03 $0.175",
+   "source_url": ""
+  },
+  {
    "company": "TechnipFMC",
    "ticker": "FTI",
    "exchange": "NYSE",
@@ -32311,21 +32296,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-03 $0.78",
-   "source_url": ""
-  },
-  {
-   "company": "Conagra Brands, Inc.",
-   "ticker": "CAG",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.175,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-06-03",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-03 $0.175",
    "source_url": ""
   },
   {
@@ -45424,6 +45394,21 @@
    "source_url": ""
   },
   {
+   "company": "SR Bancorp, Inc.",
+   "ticker": "SRBK",
+   "exchange": "NASDAQ",
+   "security": "common",
+   "amount_per_share": 0.06,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.06",
+   "source_url": ""
+  },
+  {
    "company": "Sempra",
    "ticker": "SRE",
    "exchange": "NYSE",
@@ -54799,6 +54784,21 @@
    "source_url": ""
   },
   {
+   "company": "Conagra Brands, Inc.",
+   "ticker": "CAG",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.175,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-01",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-03 $0.175",
+   "source_url": ""
+  },
+  {
    "company": "Allspring Income Opportunities Fund",
    "ticker": "EAD",
    "exchange": "NYSE American",
@@ -55081,21 +55081,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-06 $0.1668",
-   "source_url": ""
-  },
-  {
-   "company": "Conagra Brands, Inc.",
-   "ticker": "CAG",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.175,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-09-02",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-03 $0.175",
    "source_url": ""
   },
   {
@@ -67984,6 +67969,21 @@
    "source_url": ""
   },
   {
+   "company": "SR Bancorp, Inc.",
+   "ticker": "SRBK",
+   "exchange": "NASDAQ",
+   "security": "common",
+   "amount_per_share": 0.06,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.06",
+   "source_url": ""
+  },
+  {
    "company": "Sempra",
    "ticker": "SRE",
    "exchange": "NYSE",
@@ -77464,6 +77464,21 @@
    "source_url": ""
   },
   {
+   "company": "Conagra Brands, Inc.",
+   "ticker": "CAG",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.175,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-01",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-03 $0.175",
+   "source_url": ""
+  },
+  {
    "company": "TechnipFMC",
    "ticker": "FTI",
    "exchange": "NYSE",
@@ -77671,21 +77686,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-03 $0.78",
-   "source_url": ""
-  },
-  {
-   "company": "Conagra Brands, Inc.",
-   "ticker": "CAG",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.175,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-12-02",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-03 $0.175",
    "source_url": ""
   },
   {
@@ -82489,6 +82489,21 @@
    "source_url": ""
   },
   {
+   "company": "LIBERTY ENERGY INC.",
+   "ticker": "LBRT",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.09,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-17",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-09-18 $0.09",
+   "source_url": ""
+  },
+  {
    "company": "Mativ Holdings, Inc.",
    "ticker": "MATV",
    "exchange": "NYSE",
@@ -82654,6 +82669,21 @@
    "source_url": ""
   },
   {
+   "company": "Molson Coors Beverage Company",
+   "ticker": "TAP",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.67,
+   "currency": "CAD",
+   "record_date": "",
+   "payable_date": "2027-12-17",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-09-18 $0.67",
+   "source_url": ""
+  },
+  {
    "company": "Ridgepost Capital, Inc.",
    "ticker": "TX",
    "exchange": "NYSE",
@@ -82726,6 +82756,66 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-18 $0.16",
+   "source_url": ""
+  },
+  {
+   "company": "AllianceBernstein Global High Income Fund, Inc.",
+   "ticker": "AWF",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.0655,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-18",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-22 $0.0655",
+   "source_url": ""
+  },
+  {
+   "company": "Lazard Global Total Return and Income Fund, Inc.",
+   "ticker": "LGI",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.1534,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-18",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-23 $0.1534",
+   "source_url": ""
+  },
+  {
+   "company": "Manulife Financial Corporation",
+   "ticker": "MFC",
+   "exchange": "TSX/NYSE/PSE",
+   "security": "preferred",
+   "amount_per_share": 0.371375,
+   "currency": "CAD",
+   "record_date": "",
+   "payable_date": "2027-12-18",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-19 $0.371375",
+   "source_url": ""
+  },
+  {
+   "company": "JLL Income Property Trust",
+   "ticker": "ZIPTAX",
+   "exchange": "NASDAQ",
+   "security": "fund",
+   "amount_per_share": 0.0525,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-18",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-23 $0.0525",
    "source_url": ""
   }
  ]
