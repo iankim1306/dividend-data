@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-18 18:17",
+ "updatedAt": "2026-12-18 21:17",
  "note": "Estimated from each company's own confirmed declaration history. Amounts = most recent declared amount. Not declarations.",
- "count": 5535,
+ "count": 5533,
  "items": [
   {
    "company": "UnitedHealth Group",
@@ -1399,21 +1399,6 @@
    "source_url": ""
   },
   {
-   "company": "Hyperscale Data, Inc.",
-   "ticker": "GPUS",
-   "exchange": "NYSE American",
-   "security": "preferred",
-   "amount_per_share": 0.20833,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-09",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-10 $0.20833",
-   "source_url": ""
-  },
-  {
    "company": "Agree Realty Corporation",
    "ticker": "ADC",
    "exchange": "NYSE",
@@ -1546,21 +1531,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-07-15 $0.460938",
-   "source_url": ""
-  },
-  {
-   "company": "PermRock Royalty Trust",
-   "ticker": "PRT",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.008479,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-13",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-14 $0.008479",
    "source_url": ""
   },
   {
@@ -4474,21 +4444,6 @@
    "source_url": ""
   },
   {
-   "company": "Hyperscale Data, Inc.",
-   "ticker": "GPUS",
-   "exchange": "NYSE American",
-   "security": "preferred",
-   "amount_per_share": 0.20833,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-02-08",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-10 $0.20833",
-   "source_url": ""
-  },
-  {
    "company": "Hexcel Corporation",
    "ticker": "HXL",
    "exchange": "NYSE",
@@ -4621,6 +4576,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-10 $0.25",
+   "source_url": ""
+  },
+  {
+   "company": "Hyperscale Data, Inc.",
+   "ticker": "GPUS",
+   "exchange": "NYSE American",
+   "security": "preferred",
+   "amount_per_share": 0.20833,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-02-10",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-11 $0.20833",
    "source_url": ""
   },
   {
@@ -5239,21 +5209,6 @@
    "source_url": ""
   },
   {
-   "company": "PermRock Royalty Trust",
-   "ticker": "PRT",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.008479,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-02-12",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-14 $0.008479",
-   "source_url": ""
-  },
-  {
    "company": "Tanger",
    "ticker": "SKT",
    "exchange": "NYSE",
@@ -5536,6 +5491,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-16 $0.045191",
+   "source_url": ""
+  },
+  {
+   "company": "PermRock Royalty Trust",
+   "ticker": "PRT",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.007891,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-02-14",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.007891",
    "source_url": ""
   },
   {
@@ -10909,21 +10879,6 @@
    "source_url": ""
   },
   {
-   "company": "Hyperscale Data, Inc.",
-   "ticker": "GPUS",
-   "exchange": "NYSE American",
-   "security": "preferred",
-   "amount_per_share": 0.20833,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-03-10",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-10 $0.20833",
-   "source_url": ""
-  },
-  {
    "company": "Haverty Furniture Companies, Inc.",
    "ticker": "HVT",
    "exchange": "NYSE",
@@ -11479,6 +11434,21 @@
    "source_url": ""
   },
   {
+   "company": "Hyperscale Data, Inc.",
+   "ticker": "GPUS",
+   "exchange": "NYSE American",
+   "security": "preferred",
+   "amount_per_share": 0.20833,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-12",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-11 $0.20833",
+   "source_url": ""
+  },
+  {
    "company": "HNI Corporation",
    "ticker": "HNI",
    "exchange": "NYSE",
@@ -11851,21 +11821,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-14 $0.118138",
-   "source_url": ""
-  },
-  {
-   "company": "PermRock Royalty Trust",
-   "ticker": "PRT",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.008479,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-03-14",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-14 $0.008479",
    "source_url": ""
   },
   {
@@ -13231,6 +13186,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-15 $0.29",
+   "source_url": ""
+  },
+  {
+   "company": "PermRock Royalty Trust",
+   "ticker": "PRT",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.007891,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-16",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.007891",
    "source_url": ""
   },
   {
@@ -20134,21 +20104,6 @@
    "source_url": ""
   },
   {
-   "company": "Hyperscale Data, Inc.",
-   "ticker": "GPUS",
-   "exchange": "NYSE American",
-   "security": "preferred",
-   "amount_per_share": 0.20833,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-09",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-10 $0.20833",
-   "source_url": ""
-  },
-  {
    "company": "HA SUSTAINABLE INFRASTRUCTURE CAPITAL, INC.",
    "ticker": "HASI",
    "exchange": "NYSE",
@@ -20341,6 +20296,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-08 $0.28",
+   "source_url": ""
+  },
+  {
+   "company": "Hyperscale Data, Inc.",
+   "ticker": "GPUS",
+   "exchange": "NYSE American",
+   "security": "preferred",
+   "amount_per_share": 0.20833,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-11",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-11 $0.20833",
    "source_url": ""
   },
   {
@@ -20656,21 +20626,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-12 $2.22",
-   "source_url": ""
-  },
-  {
-   "company": "PermRock Royalty Trust",
-   "ticker": "PRT",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.008479,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-13",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-14 $0.008479",
    "source_url": ""
   },
   {
@@ -21436,6 +21391,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-16 $0.045191",
+   "source_url": ""
+  },
+  {
+   "company": "PermRock Royalty Trust",
+   "ticker": "PRT",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.007891,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-15",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.007891",
    "source_url": ""
   },
   {
@@ -26224,21 +26194,6 @@
    "source_url": ""
   },
   {
-   "company": "Hyperscale Data, Inc.",
-   "ticker": "GPUS",
-   "exchange": "NYSE American",
-   "security": "preferred",
-   "amount_per_share": 0.20833,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-05-09",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-10 $0.20833",
-   "source_url": ""
-  },
-  {
    "company": "Air Products",
    "ticker": "APD",
    "exchange": "NYSE",
@@ -26431,6 +26386,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-02-09 $0.25",
+   "source_url": ""
+  },
+  {
+   "company": "Hyperscale Data, Inc.",
+   "ticker": "GPUS",
+   "exchange": "NYSE American",
+   "security": "preferred",
+   "amount_per_share": 0.20833,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-05-11",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-11 $0.20833",
    "source_url": ""
   },
   {
@@ -26806,21 +26776,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-02-11 $0.58",
-   "source_url": ""
-  },
-  {
-   "company": "PermRock Royalty Trust",
-   "ticker": "PRT",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.008479,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-05-13",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-14 $0.008479",
    "source_url": ""
   },
   {
@@ -27511,6 +27466,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-16 $0.045191",
+   "source_url": ""
+  },
+  {
+   "company": "PermRock Royalty Trust",
+   "ticker": "PRT",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.007891,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-05-15",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.007891",
    "source_url": ""
   },
   {
@@ -33154,21 +33124,6 @@
    "source_url": ""
   },
   {
-   "company": "Hyperscale Data, Inc.",
-   "ticker": "GPUS",
-   "exchange": "NYSE American",
-   "security": "preferred",
-   "amount_per_share": 0.20833,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-06-08",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-10 $0.20833",
-   "source_url": ""
-  },
-  {
    "company": "Hecla Mining Company",
    "ticker": "HL",
    "exchange": "NYSE",
@@ -33661,6 +33616,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-10 $0.48",
+   "source_url": ""
+  },
+  {
+   "company": "Hyperscale Data, Inc.",
+   "ticker": "GPUS",
+   "exchange": "NYSE American",
+   "security": "preferred",
+   "amount_per_share": 0.20833,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-10",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-11 $0.20833",
    "source_url": ""
   },
   {
@@ -34444,21 +34414,6 @@
    "source_url": ""
   },
   {
-   "company": "PermRock Royalty Trust",
-   "ticker": "PRT",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.008479,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-06-12",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-14 $0.008479",
-   "source_url": ""
-  },
-  {
    "company": "AllianceBernstein National Municipal Income Fund, Inc.",
    "ticker": "AFB",
    "exchange": "NYSE",
@@ -34801,6 +34756,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-14 $1.2",
+   "source_url": ""
+  },
+  {
+   "company": "PermRock Royalty Trust",
+   "ticker": "PRT",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.007891,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-14",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.007891",
    "source_url": ""
   },
   {
@@ -42859,21 +42829,6 @@
    "source_url": ""
   },
   {
-   "company": "Hyperscale Data, Inc.",
-   "ticker": "GPUS",
-   "exchange": "NYSE American",
-   "security": "preferred",
-   "amount_per_share": 0.20833,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-08",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-10 $0.20833",
-   "source_url": ""
-  },
-  {
    "company": "MEDICAL PROPERTIES TRUST, INC.",
    "ticker": "MPT",
    "exchange": "NYSE",
@@ -43189,6 +43144,21 @@
    "source_url": ""
   },
   {
+   "company": "Hyperscale Data, Inc.",
+   "ticker": "GPUS",
+   "exchange": "NYSE American",
+   "security": "preferred",
+   "amount_per_share": 0.20833,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-10",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-11 $0.20833",
+   "source_url": ""
+  },
+  {
    "company": "Agree Realty Corporation",
    "ticker": "ADC",
    "exchange": "NYSE",
@@ -43441,21 +43411,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-11 $0.51",
-   "source_url": ""
-  },
-  {
-   "company": "PermRock Royalty Trust",
-   "ticker": "PRT",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.008479,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-12",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-14 $0.008479",
    "source_url": ""
   },
   {
@@ -43876,6 +43831,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-16 $0.045191",
+   "source_url": ""
+  },
+  {
+   "company": "PermRock Royalty Trust",
+   "ticker": "PRT",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.007891,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-14",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.007891",
    "source_url": ""
   },
   {
@@ -49114,21 +49084,6 @@
    "source_url": ""
   },
   {
-   "company": "Hyperscale Data, Inc.",
-   "ticker": "GPUS",
-   "exchange": "NYSE American",
-   "security": "preferred",
-   "amount_per_share": 0.20833,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-08-07",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-10 $0.20833",
-   "source_url": ""
-  },
-  {
    "company": "Air Products",
    "ticker": "APD",
    "exchange": "NYSE",
@@ -49216,6 +49171,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-09 $0.25",
+   "source_url": ""
+  },
+  {
+   "company": "Hyperscale Data, Inc.",
+   "ticker": "GPUS",
+   "exchange": "NYSE American",
+   "security": "preferred",
+   "amount_per_share": 0.20833,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-08-09",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-11 $0.20833",
    "source_url": ""
   },
   {
@@ -49576,21 +49546,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-14 $0.118138",
-   "source_url": ""
-  },
-  {
-   "company": "PermRock Royalty Trust",
-   "ticker": "PRT",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.008479,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-08-11",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-14 $0.008479",
    "source_url": ""
   },
   {
@@ -50281,6 +50236,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-16 $0.045191",
+   "source_url": ""
+  },
+  {
+   "company": "PermRock Royalty Trust",
+   "ticker": "PRT",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.007891,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-08-13",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.007891",
    "source_url": ""
   },
   {
@@ -55894,21 +55864,6 @@
    "source_url": ""
   },
   {
-   "company": "Hyperscale Data, Inc.",
-   "ticker": "GPUS",
-   "exchange": "NYSE American",
-   "security": "preferred",
-   "amount_per_share": 0.20833,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-09-06",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-10 $0.20833",
-   "source_url": ""
-  },
-  {
    "company": "Patrick Industries, Inc.",
    "ticker": "PATK",
    "exchange": "NASDAQ",
@@ -56266,6 +56221,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-09 $0.125",
+   "source_url": ""
+  },
+  {
+   "company": "Hyperscale Data, Inc.",
+   "ticker": "GPUS",
+   "exchange": "NYSE American",
+   "security": "preferred",
+   "amount_per_share": 0.20833,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-08",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-11 $0.20833",
    "source_url": ""
   },
   {
@@ -57184,21 +57154,6 @@
    "source_url": ""
   },
   {
-   "company": "PermRock Royalty Trust",
-   "ticker": "PRT",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.008479,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-09-10",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-14 $0.008479",
-   "source_url": ""
-  },
-  {
    "company": "RCI Hospitality Holdings, Inc.",
    "ticker": "RICK",
    "exchange": "Nasdaq",
@@ -57496,6 +57451,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-16 $0.045191",
+   "source_url": ""
+  },
+  {
+   "company": "PermRock Royalty Trust",
+   "ticker": "PRT",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.007891,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-12",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.007891",
    "source_url": ""
   },
   {
@@ -65299,21 +65269,6 @@
    "source_url": ""
   },
   {
-   "company": "Hyperscale Data, Inc.",
-   "ticker": "GPUS",
-   "exchange": "NYSE American",
-   "security": "preferred",
-   "amount_per_share": 0.20833,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-06",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-10 $0.20833",
-   "source_url": ""
-  },
-  {
    "company": "HP Inc.",
    "ticker": "HPQ",
    "exchange": "NYSE",
@@ -65719,6 +65674,21 @@
    "source_url": ""
   },
   {
+   "company": "Hyperscale Data, Inc.",
+   "ticker": "GPUS",
+   "exchange": "NYSE American",
+   "security": "preferred",
+   "amount_per_share": 0.20833,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-08",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-11 $0.20833",
+   "source_url": ""
+  },
+  {
    "company": "HA SUSTAINABLE INFRASTRUCTURE CAPITAL, INC.",
    "ticker": "HASI",
    "exchange": "NYSE",
@@ -66109,21 +66079,6 @@
    "source_url": ""
   },
   {
-   "company": "PermRock Royalty Trust",
-   "ticker": "PRT",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.008479,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-10",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-14 $0.008479",
-   "source_url": ""
-  },
-  {
    "company": "AllianceBernstein National Municipal Income Fund, Inc.",
    "ticker": "AFB",
    "exchange": "NYSE",
@@ -66451,6 +66406,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-16 $0.045191",
+   "source_url": ""
+  },
+  {
+   "company": "PermRock Royalty Trust",
+   "ticker": "PRT",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.007891,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-12",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.007891",
    "source_url": ""
   },
   {
@@ -71749,21 +71719,6 @@
    "source_url": ""
   },
   {
-   "company": "Hyperscale Data, Inc.",
-   "ticker": "GPUS",
-   "exchange": "NYSE American",
-   "security": "preferred",
-   "amount_per_share": 0.20833,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-11-05",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-10 $0.20833",
-   "source_url": ""
-  },
-  {
    "company": "nVent Electric plc",
    "ticker": "NVT",
    "exchange": "NYSE",
@@ -71821,6 +71776,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-08-07 $0.16",
+   "source_url": ""
+  },
+  {
+   "company": "Hyperscale Data, Inc.",
+   "ticker": "GPUS",
+   "exchange": "NYSE American",
+   "security": "preferred",
+   "amount_per_share": 0.20833,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-11-07",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-11 $0.20833",
    "source_url": ""
   },
   {
@@ -72259,21 +72229,6 @@
    "source_url": ""
   },
   {
-   "company": "PermRock Royalty Trust",
-   "ticker": "PRT",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.008479,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-11-09",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-14 $0.008479",
-   "source_url": ""
-  },
-  {
    "company": "AllianceBernstein National Municipal Income Fund, Inc.",
    "ticker": "AFB",
    "exchange": "NYSE",
@@ -72616,6 +72571,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-16 $0.045191",
+   "source_url": ""
+  },
+  {
+   "company": "PermRock Royalty Trust",
+   "ticker": "PRT",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.007891,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-11-11",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.007891",
    "source_url": ""
   },
   {
@@ -78604,21 +78574,6 @@
    "source_url": ""
   },
   {
-   "company": "Hyperscale Data, Inc.",
-   "ticker": "GPUS",
-   "exchange": "NYSE American",
-   "security": "preferred",
-   "amount_per_share": 0.20833,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-12-05",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-10 $0.20833",
-   "source_url": ""
-  },
-  {
    "company": "The AES Corporation",
    "ticker": "AES",
    "exchange": "NYSE",
@@ -78751,6 +78706,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-08 $0.3",
+   "source_url": ""
+  },
+  {
+   "company": "Hyperscale Data, Inc.",
+   "ticker": "GPUS",
+   "exchange": "NYSE American",
+   "security": "preferred",
+   "amount_per_share": 0.20833,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-07",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-11 $0.20833",
    "source_url": ""
   },
   {
@@ -79564,21 +79534,6 @@
    "source_url": ""
   },
   {
-   "company": "PermRock Royalty Trust",
-   "ticker": "PRT",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.008479,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-12-09",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-14 $0.008479",
-   "source_url": ""
-  },
-  {
    "company": "RPC, INC.",
    "ticker": "RES",
    "exchange": "NYSE",
@@ -80251,6 +80206,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-16 $0.045191",
+   "source_url": ""
+  },
+  {
+   "company": "PermRock Royalty Trust",
+   "ticker": "PRT",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.007891,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-11",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.007891",
    "source_url": ""
   },
   {
