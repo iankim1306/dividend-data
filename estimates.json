@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-18 21:17",
+ "updatedAt": "2026-12-19 00:17",
  "note": "Estimated from each company's own confirmed declaration history. Amounts = most recent declared amount. Not declarations.",
- "count": 5533,
+ "count": 5553,
  "items": [
   {
    "company": "UnitedHealth Group",
@@ -541,21 +541,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-09-30 $0.35",
-   "source_url": ""
-  },
-  {
-   "company": "Gladstone Investment Corporation",
-   "ticker": "GLAD",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.5,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2026-12-30",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-01 $0.5",
    "source_url": ""
   },
   {
@@ -1441,21 +1426,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-14 $0.16",
-   "source_url": ""
-  },
-  {
-   "company": "Cross Timbers Royalty Trust",
-   "ticker": "CRT",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.118138,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-13",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-14 $0.118138",
    "source_url": ""
   },
   {
@@ -2941,21 +2911,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-30 $0.087",
-   "source_url": ""
-  },
-  {
-   "company": "Gladstone Investment Corporation",
-   "ticker": "GLAD",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.5,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-29",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-01 $0.5",
    "source_url": ""
   },
   {
@@ -4984,21 +4939,6 @@
    "source_url": ""
   },
   {
-   "company": "Cross Timbers Royalty Trust",
-   "ticker": "CRT",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.118138,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-02-12",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-14 $0.118138",
-   "source_url": ""
-  },
-  {
    "company": "CSW Industrials, Inc.",
    "ticker": "CSW",
    "exchange": "NYSE",
@@ -5416,6 +5356,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-15 $1000",
+   "source_url": ""
+  },
+  {
+   "company": "Cross Timbers Royalty Trust",
+   "ticker": "CRT",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.067836,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-02-14",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.067836",
    "source_url": ""
   },
   {
@@ -7834,21 +7789,6 @@
    "source_url": ""
   },
   {
-   "company": "Gladstone Investment Corporation",
-   "ticker": "GLAD",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.5,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-02-28",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-01 $0.5",
-   "source_url": ""
-  },
-  {
    "company": "Fundstrat Capital",
    "ticker": "GRNI",
    "exchange": "NYSE",
@@ -9496,6 +9436,51 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-01 $0.895",
+   "source_url": ""
+  },
+  {
+   "company": "Allspring Income Opportunities Fund",
+   "ticker": "EAD",
+   "exchange": "NYSE American",
+   "security": "common",
+   "amount_per_share": 0.05201,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-03",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-01 $0.05201",
+   "source_url": ""
+  },
+  {
+   "company": "Allspring Multi-Sector Income Fund",
+   "ticker": "ERC",
+   "exchange": "NYSE American",
+   "security": "common",
+   "amount_per_share": 0.07152,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-03",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-01 $0.07152",
+   "source_url": ""
+  },
+  {
+   "company": "Allspring Utilities and High Income Fund",
+   "ticker": "ERH",
+   "exchange": "NYSE American",
+   "security": "common",
+   "amount_per_share": 0.08522,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-03",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-01 $0.08522",
    "source_url": ""
   },
   {
@@ -11809,21 +11794,6 @@
    "source_url": ""
   },
   {
-   "company": "Cross Timbers Royalty Trust",
-   "ticker": "CRT",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.118138,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-03-14",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-14 $0.118138",
-   "source_url": ""
-  },
-  {
    "company": "Adeia Inc.",
    "ticker": "ADEA",
    "exchange": "Nasdaq",
@@ -12316,6 +12286,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-15 $0.1",
+   "source_url": ""
+  },
+  {
+   "company": "Cross Timbers Royalty Trust",
+   "ticker": "CRT",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.067836,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-16",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.067836",
    "source_url": ""
   },
   {
@@ -15769,21 +15754,6 @@
    "source_url": ""
   },
   {
-   "company": "Gladstone Investment Corporation",
-   "ticker": "GLAD",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.5,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-03-30",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-01 $0.5",
-   "source_url": ""
-  },
-  {
    "company": "Fundstrat Capital",
    "ticker": "GRNI",
    "exchange": "NYSE",
@@ -16261,6 +16231,21 @@
    "us_listed": false,
    "status": "estimated",
    "basis": "last confirmed 2026-12-30 $1.3",
+   "source_url": ""
+  },
+  {
+   "company": "Centerspace",
+   "ticker": "CSR",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.77,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-31",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-30 $0.77",
    "source_url": ""
   },
   {
@@ -18589,6 +18574,51 @@
    "source_url": ""
   },
   {
+   "company": "Allspring Income Opportunities Fund",
+   "ticker": "EAD",
+   "exchange": "NYSE American",
+   "security": "common",
+   "amount_per_share": 0.05201,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-02",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-01 $0.05201",
+   "source_url": ""
+  },
+  {
+   "company": "Allspring Multi-Sector Income Fund",
+   "ticker": "ERC",
+   "exchange": "NYSE American",
+   "security": "common",
+   "amount_per_share": 0.07152,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-02",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-01 $0.07152",
+   "source_url": ""
+  },
+  {
+   "company": "Allspring Utilities and High Income Fund",
+   "ticker": "ERH",
+   "exchange": "NYSE American",
+   "security": "common",
+   "amount_per_share": 0.08522,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-02",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-01 $0.08522",
+   "source_url": ""
+  },
+  {
    "company": "Hawthorn Bancshares, Inc.",
    "ticker": "HWBK",
    "exchange": "Nasdaq",
@@ -20584,21 +20614,6 @@
    "source_url": ""
   },
   {
-   "company": "Cross Timbers Royalty Trust",
-   "ticker": "CRT",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.118138,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-13",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-14 $0.118138",
-   "source_url": ""
-  },
-  {
    "company": "Iridium Communications Inc.",
    "ticker": "IRDM",
    "exchange": "Nasdaq",
@@ -21061,6 +21076,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-15 $0.33",
+   "source_url": ""
+  },
+  {
+   "company": "Cross Timbers Royalty Trust",
+   "ticker": "CRT",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.067836,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-15",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.067836",
    "source_url": ""
   },
   {
@@ -24019,21 +24049,6 @@
    "source_url": ""
   },
   {
-   "company": "Gladstone Investment Corporation",
-   "ticker": "GLAD",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.5,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-29",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-01 $0.5",
-   "source_url": ""
-  },
-  {
    "company": "Fundstrat Capital",
    "ticker": "GRNI",
    "exchange": "NYSE",
@@ -25399,6 +25414,51 @@
    "source_url": ""
   },
   {
+   "company": "Allspring Income Opportunities Fund",
+   "ticker": "EAD",
+   "exchange": "NYSE American",
+   "security": "common",
+   "amount_per_share": 0.05201,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-05-02",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-01 $0.05201",
+   "source_url": ""
+  },
+  {
+   "company": "Allspring Multi-Sector Income Fund",
+   "ticker": "ERC",
+   "exchange": "NYSE American",
+   "security": "common",
+   "amount_per_share": 0.07152,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-05-02",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-01 $0.07152",
+   "source_url": ""
+  },
+  {
+   "company": "Allspring Utilities and High Income Fund",
+   "ticker": "ERH",
+   "exchange": "NYSE American",
+   "security": "common",
+   "amount_per_share": 0.08522,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-05-02",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-01 $0.08522",
+   "source_url": ""
+  },
+  {
    "company": "Marsh & McLennan Companies, Inc.",
    "ticker": "MMC",
    "exchange": "NYSE",
@@ -26689,21 +26749,6 @@
    "source_url": ""
   },
   {
-   "company": "Cross Timbers Royalty Trust",
-   "ticker": "CRT",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.118138,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-05-13",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-14 $0.118138",
-   "source_url": ""
-  },
-  {
    "company": "DIVERSIFIED HEALTHCARE TRUST",
    "ticker": "DHC",
    "exchange": "Nasdaq",
@@ -27376,6 +27421,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-15 $0.0467",
+   "source_url": ""
+  },
+  {
+   "company": "Cross Timbers Royalty Trust",
+   "ticker": "CRT",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.067836,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-05-15",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.067836",
    "source_url": ""
   },
   {
@@ -30094,21 +30154,6 @@
    "source_url": ""
   },
   {
-   "company": "Gladstone Investment Corporation",
-   "ticker": "GLAD",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.5,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-05-29",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-01 $0.5",
-   "source_url": ""
-  },
-  {
    "company": "Fundstrat Capital",
    "ticker": "GRNI",
    "exchange": "NYSE",
@@ -31561,6 +31606,51 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-01 $34.375",
+   "source_url": ""
+  },
+  {
+   "company": "Allspring Income Opportunities Fund",
+   "ticker": "EAD",
+   "exchange": "NYSE American",
+   "security": "common",
+   "amount_per_share": 0.05201,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-01",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-01 $0.05201",
+   "source_url": ""
+  },
+  {
+   "company": "Allspring Multi-Sector Income Fund",
+   "ticker": "ERC",
+   "exchange": "NYSE American",
+   "security": "common",
+   "amount_per_share": 0.07152,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-01",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-01 $0.07152",
+   "source_url": ""
+  },
+  {
+   "company": "Allspring Utilities and High Income Fund",
+   "ticker": "ERH",
+   "exchange": "NYSE American",
+   "security": "common",
+   "amount_per_share": 0.08522,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-01",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-01 $0.08522",
    "source_url": ""
   },
   {
@@ -34399,21 +34489,6 @@
    "source_url": ""
   },
   {
-   "company": "Cross Timbers Royalty Trust",
-   "ticker": "CRT",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.118138,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-06-12",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-14 $0.118138",
-   "source_url": ""
-  },
-  {
    "company": "AllianceBernstein National Municipal Income Fund, Inc.",
    "ticker": "AFB",
    "exchange": "NYSE",
@@ -34576,6 +34651,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-14 $0.38",
+   "source_url": ""
+  },
+  {
+   "company": "Cross Timbers Royalty Trust",
+   "ticker": "CRT",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.067836,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-14",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.067836",
    "source_url": ""
   },
   {
@@ -38299,21 +38389,6 @@
    "source_url": ""
   },
   {
-   "company": "Gladstone Investment Corporation",
-   "ticker": "GLAD",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.5,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-06-28",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-01 $0.5",
-   "source_url": ""
-  },
-  {
    "company": "Fundstrat Capital",
    "ticker": "GRNI",
    "exchange": "NYSE",
@@ -39619,6 +39694,21 @@
    "source_url": ""
   },
   {
+   "company": "Centerspace",
+   "ticker": "CSR",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.77,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-30",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-30 $0.77",
+   "source_url": ""
+  },
+  {
    "company": "Diversified Energy",
    "ticker": "DEC",
    "exchange": "NYSE",
@@ -40489,6 +40579,21 @@
    "source_url": ""
   },
   {
+   "company": "Allspring Income Opportunities Fund",
+   "ticker": "EAD",
+   "exchange": "NYSE American",
+   "security": "common",
+   "amount_per_share": 0.05201,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-01",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-01 $0.05201",
+   "source_url": ""
+  },
+  {
    "company": "Enterprise Financial Services Corp",
    "ticker": "EFSC",
    "exchange": "Nasdaq",
@@ -40516,6 +40621,36 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $0.2875",
+   "source_url": ""
+  },
+  {
+   "company": "Allspring Multi-Sector Income Fund",
+   "ticker": "ERC",
+   "exchange": "NYSE American",
+   "security": "common",
+   "amount_per_share": 0.07152,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-01",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-01 $0.07152",
+   "source_url": ""
+  },
+  {
+   "company": "Allspring Utilities and High Income Fund",
+   "ticker": "ERH",
+   "exchange": "NYSE American",
+   "security": "common",
+   "amount_per_share": 0.08522,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-01",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-01 $0.08522",
    "source_url": ""
   },
   {
@@ -43369,21 +43504,6 @@
    "source_url": ""
   },
   {
-   "company": "Cross Timbers Royalty Trust",
-   "ticker": "CRT",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.118138,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-12",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-14 $0.118138",
-   "source_url": ""
-  },
-  {
    "company": "FIRST HORIZON CORP",
    "ticker": "FHN",
    "exchange": "NYSE",
@@ -43636,6 +43756,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-15 $0.0467",
+   "source_url": ""
+  },
+  {
+   "company": "Cross Timbers Royalty Trust",
+   "ticker": "CRT",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.067836,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-14",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.067836",
    "source_url": ""
   },
   {
@@ -46849,21 +46984,6 @@
    "source_url": ""
   },
   {
-   "company": "Gladstone Investment Corporation",
-   "ticker": "GLAD",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.5,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-28",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-01 $0.5",
-   "source_url": ""
-  },
-  {
    "company": "Fundstrat Capital",
    "ticker": "GRNI",
    "exchange": "NYSE",
@@ -48229,6 +48349,51 @@
    "source_url": ""
   },
   {
+   "company": "Allspring Income Opportunities Fund",
+   "ticker": "EAD",
+   "exchange": "NYSE American",
+   "security": "common",
+   "amount_per_share": 0.05201,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-31",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-01 $0.05201",
+   "source_url": ""
+  },
+  {
+   "company": "Allspring Multi-Sector Income Fund",
+   "ticker": "ERC",
+   "exchange": "NYSE American",
+   "security": "common",
+   "amount_per_share": 0.07152,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-31",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-01 $0.07152",
+   "source_url": ""
+  },
+  {
+   "company": "Allspring Utilities and High Income Fund",
+   "ticker": "ERH",
+   "exchange": "NYSE American",
+   "security": "common",
+   "amount_per_share": 0.08522,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-31",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-01 $0.08522",
+   "source_url": ""
+  },
+  {
    "company": "JPMorgan Chase & Co.",
    "ticker": "JPM",
    "exchange": "NYSE",
@@ -49534,21 +49699,6 @@
    "source_url": ""
   },
   {
-   "company": "Cross Timbers Royalty Trust",
-   "ticker": "CRT",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.118138,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-08-11",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-14 $0.118138",
-   "source_url": ""
-  },
-  {
    "company": "Riley Exploration Permian, Inc.",
    "ticker": "REPX",
    "exchange": "NYSE American",
@@ -49921,6 +50071,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-13 $1.47",
+   "source_url": ""
+  },
+  {
+   "company": "Cross Timbers Royalty Trust",
+   "ticker": "CRT",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.067836,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-08-13",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.067836",
    "source_url": ""
   },
   {
@@ -52669,21 +52834,6 @@
    "source_url": ""
   },
   {
-   "company": "Gladstone Investment Corporation",
-   "ticker": "GLAD",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.5,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-08-27",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-01 $0.5",
-   "source_url": ""
-  },
-  {
    "company": "Fundstrat Capital",
    "ticker": "GRNI",
    "exchange": "NYSE",
@@ -53914,6 +54064,21 @@
    "source_url": ""
   },
   {
+   "company": "Allspring Income Opportunities Fund",
+   "ticker": "EAD",
+   "exchange": "NYSE American",
+   "security": "common",
+   "amount_per_share": 0.05201,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-08-30",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-01 $0.05201",
+   "source_url": ""
+  },
+  {
    "company": "Enbridge Inc.",
    "ticker": "ENB",
    "exchange": "TSX",
@@ -53941,6 +54106,36 @@
    "us_listed": false,
    "status": "estimated",
    "basis": "last confirmed 2027-03-01 $0.38825",
+   "source_url": ""
+  },
+  {
+   "company": "Allspring Multi-Sector Income Fund",
+   "ticker": "ERC",
+   "exchange": "NYSE American",
+   "security": "common",
+   "amount_per_share": 0.07152,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-08-30",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-01 $0.07152",
+   "source_url": ""
+  },
+  {
+   "company": "Allspring Utilities and High Income Fund",
+   "ticker": "ERH",
+   "exchange": "NYSE American",
+   "security": "common",
+   "amount_per_share": 0.08522,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-08-30",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-01 $0.08522",
    "source_url": ""
   },
   {
@@ -56959,21 +57154,6 @@
    "source_url": ""
   },
   {
-   "company": "Cross Timbers Royalty Trust",
-   "ticker": "CRT",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.118138,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-09-10",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-14 $0.118138",
-   "source_url": ""
-  },
-  {
    "company": "Dow",
    "ticker": "DOW",
    "exchange": "NYSE",
@@ -57361,6 +57541,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-15 $0.0467",
+   "source_url": ""
+  },
+  {
+   "company": "Cross Timbers Royalty Trust",
+   "ticker": "CRT",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.067836,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-12",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.067836",
    "source_url": ""
   },
   {
@@ -60994,21 +61189,6 @@
    "source_url": ""
   },
   {
-   "company": "Gladstone Investment Corporation",
-   "ticker": "GLAD",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.5,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-09-26",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-01 $0.5",
-   "source_url": ""
-  },
-  {
    "company": "Fundstrat Capital",
    "ticker": "GRNI",
    "exchange": "NYSE",
@@ -62389,6 +62569,21 @@
    "source_url": ""
   },
   {
+   "company": "Centerspace",
+   "ticker": "CSR",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.77,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-29",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-30 $0.77",
+   "source_url": ""
+  },
+  {
    "company": "Diversified Energy",
    "ticker": "DEC",
    "exchange": "NYSE",
@@ -62419,6 +62614,21 @@
    "source_url": ""
   },
   {
+   "company": "Allspring Income Opportunities Fund",
+   "ticker": "EAD",
+   "exchange": "NYSE American",
+   "security": "common",
+   "amount_per_share": 0.05201,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-29",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-01 $0.05201",
+   "source_url": ""
+  },
+  {
    "company": "Enact Holdings, Inc.",
    "ticker": "EHI",
    "exchange": "Nasdaq",
@@ -62431,6 +62641,36 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-09-30 $0.24",
+   "source_url": ""
+  },
+  {
+   "company": "Allspring Multi-Sector Income Fund",
+   "ticker": "ERC",
+   "exchange": "NYSE American",
+   "security": "common",
+   "amount_per_share": 0.07152,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-29",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-01 $0.07152",
+   "source_url": ""
+  },
+  {
+   "company": "Allspring Utilities and High Income Fund",
+   "ticker": "ERH",
+   "exchange": "NYSE American",
+   "security": "common",
+   "amount_per_share": 0.08522,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-29",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-01 $0.08522",
    "source_url": ""
   },
   {
@@ -66064,21 +66304,6 @@
    "source_url": ""
   },
   {
-   "company": "Cross Timbers Royalty Trust",
-   "ticker": "CRT",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.118138,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-10",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-14 $0.118138",
-   "source_url": ""
-  },
-  {
    "company": "AllianceBernstein National Municipal Income Fund, Inc.",
    "ticker": "AFB",
    "exchange": "NYSE",
@@ -66286,6 +66511,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-15 $0.0467",
+   "source_url": ""
+  },
+  {
+   "company": "Cross Timbers Royalty Trust",
+   "ticker": "CRT",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.067836,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-12",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.067836",
    "source_url": ""
   },
   {
@@ -69424,21 +69664,6 @@
    "source_url": ""
   },
   {
-   "company": "Gladstone Investment Corporation",
-   "ticker": "GLAD",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.5,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-26",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-01 $0.5",
-   "source_url": ""
-  },
-  {
    "company": "Fundstrat Capital",
    "ticker": "GRNI",
    "exchange": "NYSE",
@@ -70594,6 +70819,21 @@
    "source_url": ""
   },
   {
+   "company": "Allspring Income Opportunities Fund",
+   "ticker": "EAD",
+   "exchange": "NYSE American",
+   "security": "common",
+   "amount_per_share": 0.05201,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-29",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-01 $0.05201",
+   "source_url": ""
+  },
+  {
    "company": "Ellington Financial Inc.",
    "ticker": "EFC",
    "exchange": "NYSE",
@@ -70621,6 +70861,36 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-29 $1.1",
+   "source_url": ""
+  },
+  {
+   "company": "Allspring Multi-Sector Income Fund",
+   "ticker": "ERC",
+   "exchange": "NYSE American",
+   "security": "common",
+   "amount_per_share": 0.07152,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-29",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-01 $0.07152",
+   "source_url": ""
+  },
+  {
+   "company": "Allspring Utilities and High Income Fund",
+   "ticker": "ERH",
+   "exchange": "NYSE American",
+   "security": "common",
+   "amount_per_share": 0.08522,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-29",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-01 $0.08522",
    "source_url": ""
   },
   {
@@ -72169,21 +72439,6 @@
    "source_url": ""
   },
   {
-   "company": "Cross Timbers Royalty Trust",
-   "ticker": "CRT",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.118138,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-11-09",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-14 $0.118138",
-   "source_url": ""
-  },
-  {
    "company": "METROPOLITAN BANK HOLDING CORP.",
    "ticker": "MCB",
    "exchange": "New York Stock Exchange",
@@ -72406,6 +72661,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-15 $0.0467",
+   "source_url": ""
+  },
+  {
+   "company": "Cross Timbers Royalty Trust",
+   "ticker": "CRT",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.067836,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-11-11",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.067836",
    "source_url": ""
   },
   {
@@ -75319,21 +75589,6 @@
    "source_url": ""
   },
   {
-   "company": "Gladstone Investment Corporation",
-   "ticker": "GLAD",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.5,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-11-25",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-01 $0.5",
-   "source_url": ""
-  },
-  {
    "company": "Fundstrat Capital",
    "ticker": "GRNI",
    "exchange": "NYSE",
@@ -76486,6 +76741,51 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-01 $0.5625",
+   "source_url": ""
+  },
+  {
+   "company": "Allspring Income Opportunities Fund",
+   "ticker": "EAD",
+   "exchange": "NYSE American",
+   "security": "common",
+   "amount_per_share": 0.05201,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-11-28",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-01 $0.05201",
+   "source_url": ""
+  },
+  {
+   "company": "Allspring Multi-Sector Income Fund",
+   "ticker": "ERC",
+   "exchange": "NYSE American",
+   "security": "common",
+   "amount_per_share": 0.07152,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-11-28",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-01 $0.07152",
+   "source_url": ""
+  },
+  {
+   "company": "Allspring Utilities and High Income Fund",
+   "ticker": "ERH",
+   "exchange": "NYSE American",
+   "security": "common",
+   "amount_per_share": 0.08522,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-11-28",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-01 $0.08522",
    "source_url": ""
   },
   {
@@ -79339,21 +79639,6 @@
    "source_url": ""
   },
   {
-   "company": "Cross Timbers Royalty Trust",
-   "ticker": "CRT",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.118138,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-12-09",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-14 $0.118138",
-   "source_url": ""
-  },
-  {
    "company": "Chevron Corporation",
    "ticker": "CVX",
    "exchange": "NYSE",
@@ -80101,6 +80386,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-15 $0.0467",
+   "source_url": ""
+  },
+  {
+   "company": "Cross Timbers Royalty Trust",
+   "ticker": "CRT",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.067836,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-11",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.067836",
    "source_url": ""
   },
   {
