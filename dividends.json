@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19 03:17",
+ "updatedAt": "2026-12-19 06:17",
  "source": "company press releases via GNW/PRN newswires",
  "items": [
   {
@@ -81096,6 +81096,21 @@
    "collected_at": "2026-11-12 09:17"
   },
   {
+   "company": "Starwood Property Trust, Inc.",
+   "exchange": "NYSE",
+   "ticker": "STWD",
+   "security": "common",
+   "amount_per_share": 0.33,
+   "currency": "USD",
+   "record_date": "2026-12-31",
+   "payable_date": "2027-01-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/starwood-property-trust-announces-0-33-per-share-dividend-for-fourth-quarter-2026--302972042.html",
+   "collected_at": "2026-12-19 06:17"
+  },
+  {
    "company": "Third Coast Bancshares, Inc.",
    "exchange": "NYSE",
    "ticker": "TCBX",
@@ -81619,6 +81634,21 @@
    "wire": "EDGAR",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1736035/000121390026115721/ea0310494-01_ex991.htm",
    "collected_at": "2026-11-05 09:42"
+  },
+  {
+   "company": "Capitol Federal Financial, Inc.",
+   "exchange": "NASDAQ",
+   "ticker": "CFFN",
+   "security": "common",
+   "amount_per_share": 0.04,
+   "currency": "USD",
+   "record_date": "2027-01-08",
+   "payable_date": "2027-01-22",
+   "frequency": "special",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/capitol-federal-financial-inc-announces-special-dividend-and-stock-buyback-update-302972015.html",
+   "collected_at": "2026-12-19 06:17"
   },
   {
    "company": "Bank of America",
@@ -84156,6 +84186,21 @@
    "collected_at": "2026-11-06 09:49"
   },
   {
+   "company": "The Mosaic Company",
+   "exchange": "NYSE",
+   "ticker": "MOS",
+   "security": "common",
+   "amount_per_share": 0.22,
+   "currency": "USD",
+   "record_date": "2027-03-08",
+   "payable_date": "2027-03-18",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/mosaic-announces-quarterly-dividend-of-0-22-per-share-302971867.html",
+   "collected_at": "2026-12-19 06:17"
+  },
+  {
    "company": "MSC Income Fund, Inc.",
    "exchange": "NYSE",
    "ticker": "MSIF",
@@ -84381,5 +84426,5 @@
    "collected_at": "2026-11-06 09:37"
   }
  ],
- "count": 5646
+ "count": 5649
 }

@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-19 03:17",
+ "updatedAt": "2026-12-19 06:17",
  "note": "Estimated from each company's own confirmed declaration history. Amounts = most recent declared amount. Not declarations.",
- "count": 5553,
+ "count": 5551,
  "items": [
   {
    "company": "UnitedHealth Group",
@@ -1906,21 +1906,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-15 $1.2",
-   "source_url": ""
-  },
-  {
-   "company": "Starwood Property Trust, Inc.",
-   "ticker": "STWD",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.48,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-14",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-15 $0.48",
    "source_url": ""
   },
   {
@@ -14419,21 +14404,6 @@
    "source_url": ""
   },
   {
-   "company": "The Mosaic Company",
-   "ticker": "MOS",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.22,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-03-19",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-18 $0.22",
-   "source_url": ""
-  },
-  {
    "company": "Nasdaq, Inc.",
    "ticker": "NDAQ",
    "exchange": "Nasdaq",
@@ -21499,21 +21469,6 @@
    "source_url": ""
   },
   {
-   "company": "Starwood Property Trust, Inc.",
-   "ticker": "STWD",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.48,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-15",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-15 $0.48",
-   "source_url": ""
-  },
-  {
    "company": "SUN COMMUNITIES, INC.",
    "ticker": "SUI",
    "exchange": "NYSE",
@@ -22636,6 +22591,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-15 $0.6575",
+   "source_url": ""
+  },
+  {
+   "company": "Starwood Property Trust, Inc.",
+   "ticker": "STWD",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.33,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.33",
    "source_url": ""
   },
   {
@@ -36784,6 +36754,21 @@
    "source_url": ""
   },
   {
+   "company": "The Mosaic Company",
+   "ticker": "MOS",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.22,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-17",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-18 $0.22",
+   "source_url": ""
+  },
+  {
    "company": "Qualcomm Incorporated",
    "ticker": "QCOM",
    "exchange": "NASDAQ",
@@ -37216,21 +37201,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-18 $0.175",
-   "source_url": ""
-  },
-  {
-   "company": "The Mosaic Company",
-   "ticker": "MOS",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.22,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-06-18",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-18 $0.22",
    "source_url": ""
   },
   {
@@ -44479,21 +44449,6 @@
    "source_url": ""
   },
   {
-   "company": "Starwood Property Trust, Inc.",
-   "ticker": "STWD",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.48,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-15",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-15 $0.48",
-   "source_url": ""
-  },
-  {
    "company": "SUN COMMUNITIES, INC.",
    "ticker": "SUI",
    "exchange": "NYSE",
@@ -45646,6 +45601,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-15 $0.6575",
+   "source_url": ""
+  },
+  {
+   "company": "Starwood Property Trust, Inc.",
+   "ticker": "STWD",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.33,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.33",
    "source_url": ""
   },
   {
@@ -59674,6 +59644,21 @@
    "source_url": ""
   },
   {
+   "company": "The Mosaic Company",
+   "ticker": "MOS",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.22,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-18 $0.22",
+   "source_url": ""
+  },
+  {
    "company": "Qualcomm Incorporated",
    "ticker": "QCOM",
    "exchange": "NASDAQ",
@@ -60106,21 +60091,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-18 $0.175",
-   "source_url": ""
-  },
-  {
-   "company": "The Mosaic Company",
-   "ticker": "MOS",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.22,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-09-17",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-18 $0.22",
    "source_url": ""
   },
   {
@@ -67324,21 +67294,6 @@
    "source_url": ""
   },
   {
-   "company": "Starwood Property Trust, Inc.",
-   "ticker": "STWD",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.48,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-14",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-15 $0.48",
-   "source_url": ""
-  },
-  {
    "company": "SUN COMMUNITIES, INC.",
    "ticker": "SUI",
    "exchange": "NYSE",
@@ -68476,6 +68431,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-15 $0.6575",
+   "source_url": ""
+  },
+  {
+   "company": "Starwood Property Trust, Inc.",
+   "ticker": "STWD",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.33,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.33",
    "source_url": ""
   },
   {
@@ -82579,6 +82549,21 @@
    "source_url": ""
   },
   {
+   "company": "The Mosaic Company",
+   "ticker": "MOS",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.22,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-03-18 $0.22",
+   "source_url": ""
+  },
+  {
    "company": "Qualcomm Incorporated",
    "ticker": "QCOM",
    "exchange": "NASDAQ",
@@ -83026,21 +83011,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-18 $0.175",
-   "source_url": ""
-  },
-  {
-   "company": "The Mosaic Company",
-   "ticker": "MOS",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.22,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-12-17",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-12-18 $0.22",
    "source_url": ""
   },
   {
