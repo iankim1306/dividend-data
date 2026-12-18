@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18 06:17",
+ "updatedAt": "2026-12-18 09:33",
  "source": "company press releases via GNW/PRN newswires",
  "items": [
   {
@@ -63054,6 +63054,36 @@
    "collected_at": "2026-10-28 03:17"
   },
   {
+   "company": "GENERAL MILLS, INC.",
+   "exchange": "NYSE",
+   "ticker": "GIS",
+   "security": "common",
+   "amount_per_share": 1.83,
+   "currency": "USD",
+   "record_date": "2026-06-01",
+   "payable_date": "2026-11-29",
+   "frequency": "semiannual",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/40704/000162828026080045/gis-20261129.htm",
+   "collected_at": "2026-12-18 09:19"
+  },
+  {
+   "company": "GENERAL MILLS, INC.",
+   "exchange": "NYSE",
+   "ticker": "GIS",
+   "security": "common",
+   "amount_per_share": 1.22,
+   "currency": "USD",
+   "record_date": "2026-08-30",
+   "payable_date": "2026-11-29",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/40704/000162828026080045/gis-20261129.htm",
+   "collected_at": "2026-12-18 09:19"
+  },
+  {
    "company": "Stellus Private Credit BDC",
    "exchange": null,
    "ticker": null,
@@ -76416,6 +76446,21 @@
    "collected_at": "2026-12-02 00:17"
   },
   {
+   "company": "NXG Cushing® Midstream Energy Fund",
+   "exchange": "NYSE",
+   "ticker": "SRV",
+   "security": "common",
+   "amount_per_share": 1.38,
+   "currency": "USD",
+   "record_date": "2026-12-29",
+   "payable_date": "2026-12-31",
+   "frequency": "special",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/nxg-cushing-midstream-energy-fund-nyse-srv-announces-distributions-302971272.html",
+   "collected_at": "2026-12-18 09:17"
+  },
+  {
    "company": "BlackRock TCP Capital Corp.",
    "exchange": "Nasdaq",
    "ticker": "TCPC",
@@ -79116,6 +79161,21 @@
    "collected_at": "2026-12-18 06:17"
   },
   {
+   "company": "Micron Technology, Inc.",
+   "exchange": "Nasdaq",
+   "ticker": "MU",
+   "security": "common",
+   "amount_per_share": 0.15,
+   "currency": "USD",
+   "record_date": "2026-12-28",
+   "payable_date": "2027-01-13",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+   "collected_at": "2026-12-18 09:22"
+  },
+  {
    "company": "Quanta Services, Inc.",
    "exchange": "NYSE",
    "ticker": "PWR",
@@ -79911,6 +79971,36 @@
    "collected_at": "2026-10-23 00:17"
   },
   {
+   "company": "Equity Bancshares, Inc.",
+   "exchange": "New York Stock Exchange",
+   "ticker": "EQBK",
+   "security": "common",
+   "amount_per_share": 0.22,
+   "currency": "USD",
+   "record_date": "2026-12-31",
+   "payable_date": "2027-01-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1227500/000119312526501359/eqbk-20261209.htm",
+   "collected_at": "2026-12-18 09:17"
+  },
+  {
+   "company": "Energy Services of America Corporation",
+   "exchange": "The Nasdaq Stock Market LLC",
+   "ticker": "ESOA",
+   "security": "common",
+   "amount_per_share": 0.04,
+   "currency": "USD",
+   "record_date": "2026-12-31",
+   "payable_date": "2027-01-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1357971/000110465926138014/tm2632142d1_8k.htm",
+   "collected_at": "2026-12-18 09:17"
+  },
+  {
    "company": "Entergy Texas",
    "exchange": "NYSE",
    "ticker": "ETI",
@@ -79969,6 +80059,21 @@
    "wire": "EDGAR",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1934850/000193485026000110/fg-20260930.htm",
    "collected_at": "2026-11-07 09:47"
+  },
+  {
+   "company": "The First Bancorp",
+   "exchange": "NASDAQ",
+   "ticker": "FNLC",
+   "security": "common",
+   "amount_per_share": 0.38,
+   "currency": "USD",
+   "record_date": "2027-01-05",
+   "payable_date": "2027-01-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/765207/000076520726000121/a8-k20261217x99.htm",
+   "collected_at": "2026-12-18 09:17"
   },
   {
    "company": "Farmland Partners Inc.",
@@ -80089,6 +80194,66 @@
    "wire": "EDGAR",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1988494/000119312526449771/fvr-20260930.htm",
    "collected_at": "2026-11-07 09:48"
+  },
+  {
+   "company": "Global Net Lease, Inc.",
+   "exchange": "NYSE",
+   "ticker": "GNL PRA",
+   "security": "preferred",
+   "amount_per_share": 0.453125,
+   "currency": "USD",
+   "record_date": "2027-01-04",
+   "payable_date": "2027-01-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1526113/000110465926138005/tm2631848d1_ex99-1.htm",
+   "collected_at": "2026-12-18 09:27"
+  },
+  {
+   "company": "Global Net Lease, Inc.",
+   "exchange": "NYSE",
+   "ticker": "GNL PRB",
+   "security": "preferred",
+   "amount_per_share": 0.4296875,
+   "currency": "USD",
+   "record_date": "2027-01-04",
+   "payable_date": "2027-01-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1526113/000110465926138005/tm2631848d1_ex99-1.htm",
+   "collected_at": "2026-12-18 09:27"
+  },
+  {
+   "company": "Global Net Lease, Inc.",
+   "exchange": "NYSE",
+   "ticker": "GNL PRD",
+   "security": "preferred",
+   "amount_per_share": 0.46875,
+   "currency": "USD",
+   "record_date": "2027-01-04",
+   "payable_date": "2027-01-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1526113/000110465926138005/tm2631848d1_ex99-1.htm",
+   "collected_at": "2026-12-18 09:27"
+  },
+  {
+   "company": "Global Net Lease, Inc.",
+   "exchange": "NYSE",
+   "ticker": "GNL PRE",
+   "security": "preferred",
+   "amount_per_share": 0.4609375,
+   "currency": "USD",
+   "record_date": "2027-01-04",
+   "payable_date": "2027-01-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1526113/000110465926138005/tm2631848d1_ex99-1.htm",
+   "collected_at": "2026-12-18 09:27"
   },
   {
    "company": "Huntington Bancshares Incorporated",
@@ -81876,6 +82041,21 @@
    "collected_at": "2026-12-16 06:17"
   },
   {
+   "company": "Chimera Investment Corporation",
+   "exchange": "NYSE",
+   "ticker": "CIM",
+   "security": "common",
+   "amount_per_share": 0.3,
+   "currency": "USD",
+   "record_date": "2026-12-31",
+   "payable_date": "2027-01-29",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1409493/000120677426000641/cim4730681-ex991.htm",
+   "collected_at": "2026-12-18 09:31"
+  },
+  {
    "company": "CION Investment Corporation",
    "exchange": "NYSE",
    "ticker": "CION",
@@ -81919,6 +82099,21 @@
    "wire": "PRN",
    "source_url": "https://www.prnewswire.com/news-releases/danaher-announces-quarterly-dividend-302961029.html",
    "collected_at": "2026-12-09 06:17"
+  },
+  {
+   "company": "AMCON Distributing Company",
+   "exchange": "NYSE",
+   "ticker": "DIT",
+   "security": "common",
+   "amount_per_share": 0.19,
+   "currency": "USD",
+   "record_date": "2026-12-28",
+   "payable_date": "2027-01-29",
+   "frequency": "special",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/928465/000110465926138473/tm2632223d1_ex99-1.htm",
+   "collected_at": "2026-12-18 09:25"
   },
   {
    "company": "EOG Resources, Inc.",
@@ -82356,6 +82551,21 @@
    "collected_at": "2026-12-17 06:17"
   },
   {
+   "company": "Community Bancorp",
+   "exchange": "Nasdaq",
+   "ticker": "CMTV",
+   "security": "common",
+   "amount_per_share": 0.26,
+   "currency": "USD",
+   "record_date": "2027-01-15",
+   "payable_date": "2027-02-01",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/718413/000165495426010632/cmtv_8k.htm",
+   "collected_at": "2026-12-18 09:17"
+  },
+  {
    "company": "First United Corporation",
    "exchange": "NASDAQ",
    "ticker": "FUNC",
@@ -82414,6 +82624,21 @@
    "wire": "EDGAR",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1535778/000153577826000109/msif-20260930.htm",
    "collected_at": "2026-11-08 09:32"
+  },
+  {
+   "company": "Norwood Financial Corp",
+   "exchange": "The Nasdaq Stock Market LLC",
+   "ticker": "NWFL",
+   "security": "common",
+   "amount_per_share": 0.33,
+   "currency": "USD",
+   "record_date": "2027-01-15",
+   "payable_date": "2027-02-01",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1013272/000101327226000031/nwfl-20261217x8k.htm",
+   "collected_at": "2026-12-18 09:17"
   },
   {
    "company": "Revvity, Inc",
@@ -82669,6 +82894,21 @@
    "wire": "PRN",
    "source_url": "https://www.prnewswire.com/news-releases/nucor-announces-increase-in-cash-dividend-302968109.html",
    "collected_at": "2026-12-16 06:17"
+  },
+  {
+   "company": "Accenture plc",
+   "exchange": "NYSE",
+   "ticker": "ACN",
+   "security": "common",
+   "amount_per_share": 1.71,
+   "currency": "USD",
+   "record_date": "2027-01-13",
+   "payable_date": "2027-02-12",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000057/acn-20261130.htm",
+   "collected_at": "2026-12-18 09:25"
   },
   {
    "company": "The Clorox Company",
@@ -83586,6 +83826,21 @@
    "collected_at": "2026-12-04 06:17"
   },
   {
+   "company": "Worthington Enterprises, Inc",
+   "exchange": "NYSE",
+   "ticker": "WOR",
+   "security": "common",
+   "amount_per_share": 0.2,
+   "currency": "USD",
+   "record_date": null,
+   "payable_date": "2027-03-01",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/108516/000119312526501372/wor-ex99_1.htm",
+   "collected_at": "2026-12-18 09:21"
+  },
+  {
    "company": "Zoetis Inc.",
    "exchange": "NYSE",
    "ticker": "ZTS",
@@ -84006,5 +84261,5 @@
    "collected_at": "2026-11-06 09:37"
   }
  ],
- "count": 5621
+ "count": 5638
 }

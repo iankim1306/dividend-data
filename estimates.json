@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-18 06:17",
+ "updatedAt": "2026-12-18 09:33",
  "note": "Estimated from each company's own confirmed declaration history. Amounts = most recent declared amount. Not declarations.",
- "count": 5519,
+ "count": 5535,
  "items": [
   {
    "company": "UnitedHealth Group",
@@ -1789,21 +1789,6 @@
    "source_url": ""
   },
   {
-   "company": "Energy Services of America Corporation",
-   "ticker": "ESOA",
-   "exchange": "The Nasdaq Stock Market LLC",
-   "security": "common",
-   "amount_per_share": 0.04,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-14",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-15 $0.04",
-   "source_url": ""
-  },
-  {
    "company": "Granite Point Mortgage Trust Inc.",
    "ticker": "GPMT",
    "exchange": "NYSE",
@@ -2101,21 +2086,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-16 $0.2",
-   "source_url": ""
-  },
-  {
-   "company": "The First Bancorp",
-   "ticker": "FNLC",
-   "exchange": "NASDAQ",
-   "security": "common",
-   "amount_per_share": 0.38,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-15",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-16 $0.38",
    "source_url": ""
   },
   {
@@ -2866,21 +2836,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-29 $0.0475",
-   "source_url": ""
-  },
-  {
-   "company": "Micron Technology, Inc.",
-   "ticker": "MU",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.15,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-28",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-29 $0.15",
    "source_url": ""
   },
   {
@@ -3859,21 +3814,6 @@
    "source_url": ""
   },
   {
-   "company": "Community Bancorp",
-   "ticker": "CMTV",
-   "exchange": "The Nasdaq Stock Market LLC",
-   "security": "common",
-   "amount_per_share": 0.26,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-31",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-01 $0.26",
-   "source_url": ""
-  },
-  {
    "company": "MacKenzie Realty Capital, Inc.",
    "ticker": "MKZR",
    "exchange": "Nasdaq",
@@ -4006,21 +3946,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-02 $0.15",
-   "source_url": ""
-  },
-  {
-   "company": "NORWOOD FINANCIAL CORP",
-   "ticker": "NWFL",
-   "exchange": "The Nasdaq Stock Market LLC",
-   "security": "common",
-   "amount_per_share": 0.32,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-02-01",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-02 $0.32",
    "source_url": ""
   },
   {
@@ -5026,21 +4951,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-12 $0.04",
-   "source_url": ""
-  },
-  {
-   "company": "Accenture plc",
-   "ticker": "ACN",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 1.71,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-02-12",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-13 $1.71",
    "source_url": ""
   },
   {
@@ -7936,6 +7846,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-29 $0.096",
+   "source_url": ""
+  },
+  {
+   "company": "GENERAL MILLS, INC.",
+   "ticker": "GIS",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 1.22,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-02-28",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-11-29 $1.22",
    "source_url": ""
   },
   {
@@ -20929,6 +20854,21 @@
    "source_url": ""
   },
   {
+   "company": "Micron Technology, Inc.",
+   "ticker": "MU",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.15,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-14",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-13 $0.15",
+   "source_url": ""
+  },
+  {
    "company": "The PNC Financial Services Group, Inc.",
    "ticker": "PNC",
    "exchange": "NYSE",
@@ -21271,21 +21211,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-14 $0.33",
-   "source_url": ""
-  },
-  {
-   "company": "Energy Services of America Corporation",
-   "ticker": "ESOA",
-   "exchange": "The Nasdaq Stock Market LLC",
-   "security": "common",
-   "amount_per_share": 0.04,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-15",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-15 $0.04",
    "source_url": ""
   },
   {
@@ -21994,6 +21919,36 @@
    "source_url": ""
   },
   {
+   "company": "Equity Bancshares, Inc.",
+   "ticker": "EQBK",
+   "exchange": "New York Stock Exchange",
+   "security": "common",
+   "amount_per_share": 0.22,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.22",
+   "source_url": ""
+  },
+  {
+   "company": "Energy Services of America Corporation",
+   "ticker": "ESOA",
+   "exchange": "The Nasdaq Stock Market LLC",
+   "security": "common",
+   "amount_per_share": 0.04,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.04",
+   "source_url": ""
+  },
+  {
    "company": "F&G Annuities & Life, Inc.",
    "ticker": "FG",
    "exchange": "NYSE",
@@ -22020,7 +21975,7 @@
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-10-16 $0.38",
+   "basis": "last confirmed 2027-01-15 $0.38",
    "source_url": ""
   },
   {
@@ -22141,6 +22096,66 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-16 $0.19",
+   "source_url": ""
+  },
+  {
+   "company": "Global Net Lease, Inc.",
+   "ticker": "GNL PRA",
+   "exchange": "NYSE",
+   "security": "preferred",
+   "amount_per_share": 0.453125,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.453125",
+   "source_url": ""
+  },
+  {
+   "company": "Global Net Lease, Inc.",
+   "ticker": "GNL PRB",
+   "exchange": "NYSE",
+   "security": "preferred",
+   "amount_per_share": 0.4296875,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.4296875",
+   "source_url": ""
+  },
+  {
+   "company": "Global Net Lease, Inc.",
+   "ticker": "GNL PRD",
+   "exchange": "NYSE",
+   "security": "preferred",
+   "amount_per_share": 0.46875,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.46875",
+   "source_url": ""
+  },
+  {
+   "company": "Global Net Lease, Inc.",
+   "ticker": "GNL PRE",
+   "exchange": "NYSE",
+   "security": "preferred",
+   "amount_per_share": 0.4609375,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.4609375",
    "source_url": ""
   },
   {
@@ -24094,21 +24109,6 @@
    "source_url": ""
   },
   {
-   "company": "Micron Technology, Inc.",
-   "ticker": "MU",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.15,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-29",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-29 $0.15",
-   "source_url": ""
-  },
-  {
    "company": "NXG NextGen Infrastructure Income Fund",
    "ticker": "NXG",
    "exchange": "NYSE",
@@ -24361,6 +24361,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-29 $0.46",
+   "source_url": ""
+  },
+  {
+   "company": "Chimera Investment Corporation",
+   "ticker": "CIM",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.3,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-30",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.3",
    "source_url": ""
   },
   {
@@ -25414,21 +25429,6 @@
    "source_url": ""
   },
   {
-   "company": "Community Bancorp",
-   "ticker": "CMTV",
-   "exchange": "The Nasdaq Stock Market LLC",
-   "security": "common",
-   "amount_per_share": 0.26,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-05-02",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-01 $0.26",
-   "source_url": ""
-  },
-  {
    "company": "Marsh & McLennan Companies, Inc.",
    "ticker": "MMC",
    "exchange": "NYSE",
@@ -25564,6 +25564,21 @@
    "source_url": ""
   },
   {
+   "company": "Community Bancorp",
+   "ticker": "CMTV",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.26,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-05-03",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-01 $0.26",
+   "source_url": ""
+  },
+  {
    "company": "Darden Restaurants, Inc.",
    "ticker": "DRI",
    "exchange": "NYSE",
@@ -25639,18 +25654,18 @@
    "source_url": ""
   },
   {
-   "company": "NORWOOD FINANCIAL CORP",
+   "company": "Norwood Financial Corp",
    "ticker": "NWFL",
    "exchange": "The Nasdaq Stock Market LLC",
    "security": "common",
-   "amount_per_share": 0.32,
+   "amount_per_share": 0.33,
    "currency": "USD",
    "record_date": "",
    "payable_date": "2027-05-03",
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-02 $0.32",
+   "basis": "last confirmed 2027-02-01 $0.33",
    "source_url": ""
   },
   {
@@ -26880,7 +26895,7 @@
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-13 $1.71",
+   "basis": "last confirmed 2027-02-12 $1.71",
    "source_url": ""
   },
   {
@@ -30421,6 +30436,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $0.08",
+   "source_url": ""
+  },
+  {
+   "company": "GENERAL MILLS, INC.",
+   "ticker": "GIS",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 1.22,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-05-30",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-11-29 $1.22",
    "source_url": ""
   },
   {
@@ -43789,6 +43819,21 @@
    "source_url": ""
   },
   {
+   "company": "Micron Technology, Inc.",
+   "ticker": "MU",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.15,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-14",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-13 $0.15",
+   "source_url": ""
+  },
+  {
    "company": "Neuberger Municipal Fund Inc.",
    "ticker": "NBH",
    "exchange": "NYSE American",
@@ -44131,21 +44176,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-14 $0.33",
-   "source_url": ""
-  },
-  {
-   "company": "Energy Services of America Corporation",
-   "ticker": "ESOA",
-   "exchange": "The Nasdaq Stock Market LLC",
-   "security": "common",
-   "amount_per_share": 0.04,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-15",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-15 $0.04",
    "source_url": ""
   },
   {
@@ -44779,6 +44809,36 @@
    "source_url": ""
   },
   {
+   "company": "Equity Bancshares, Inc.",
+   "ticker": "EQBK",
+   "exchange": "New York Stock Exchange",
+   "security": "common",
+   "amount_per_share": 0.22,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.22",
+   "source_url": ""
+  },
+  {
+   "company": "Energy Services of America Corporation",
+   "ticker": "ESOA",
+   "exchange": "The Nasdaq Stock Market LLC",
+   "security": "common",
+   "amount_per_share": 0.04,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.04",
+   "source_url": ""
+  },
+  {
    "company": "F&G Annuities & Life, Inc.",
    "ticker": "FG",
    "exchange": "NYSE",
@@ -44805,7 +44865,7 @@
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-10-16 $0.38",
+   "basis": "last confirmed 2027-01-15 $0.38",
    "source_url": ""
   },
   {
@@ -44926,6 +44986,66 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-16 $0.19",
+   "source_url": ""
+  },
+  {
+   "company": "Global Net Lease, Inc.",
+   "ticker": "GNL PRA",
+   "exchange": "NYSE",
+   "security": "preferred",
+   "amount_per_share": 0.453125,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.453125",
+   "source_url": ""
+  },
+  {
+   "company": "Global Net Lease, Inc.",
+   "ticker": "GNL PRB",
+   "exchange": "NYSE",
+   "security": "preferred",
+   "amount_per_share": 0.4296875,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.4296875",
+   "source_url": ""
+  },
+  {
+   "company": "Global Net Lease, Inc.",
+   "ticker": "GNL PRD",
+   "exchange": "NYSE",
+   "security": "preferred",
+   "amount_per_share": 0.46875,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.46875",
+   "source_url": ""
+  },
+  {
+   "company": "Global Net Lease, Inc.",
+   "ticker": "GNL PRE",
+   "exchange": "NYSE",
+   "security": "preferred",
+   "amount_per_share": 0.4609375,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.4609375",
    "source_url": ""
   },
   {
@@ -47269,21 +47389,6 @@
    "source_url": ""
   },
   {
-   "company": "Micron Technology, Inc.",
-   "ticker": "MU",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.15,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-29",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-29 $0.15",
-   "source_url": ""
-  },
-  {
    "company": "Neuberger Next Generation Connectivity Fund Inc.",
    "ticker": "NBXG",
    "exchange": "NYSE",
@@ -47731,6 +47836,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-29 $0.46",
+   "source_url": ""
+  },
+  {
+   "company": "Chimera Investment Corporation",
+   "ticker": "CIM",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.3,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-30",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.3",
    "source_url": ""
   },
   {
@@ -48184,21 +48304,6 @@
    "source_url": ""
   },
   {
-   "company": "Community Bancorp",
-   "ticker": "CMTV",
-   "exchange": "The Nasdaq Stock Market LLC",
-   "security": "common",
-   "amount_per_share": 0.26,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-08-01",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-01 $0.26",
-   "source_url": ""
-  },
-  {
    "company": "Gladstone Capital Corporation",
    "ticker": "GLAD",
    "exchange": "Nasdaq",
@@ -48349,6 +48454,21 @@
    "source_url": ""
   },
   {
+   "company": "Community Bancorp",
+   "ticker": "CMTV",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.26,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-08-02",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-01 $0.26",
+   "source_url": ""
+  },
+  {
    "company": "Darden Restaurants, Inc.",
    "ticker": "DRI",
    "exchange": "NYSE",
@@ -48469,18 +48589,18 @@
    "source_url": ""
   },
   {
-   "company": "NORWOOD FINANCIAL CORP",
+   "company": "Norwood Financial Corp",
    "ticker": "NWFL",
    "exchange": "The Nasdaq Stock Market LLC",
    "security": "common",
-   "amount_per_share": 0.32,
+   "amount_per_share": 0.33,
    "currency": "USD",
    "record_date": "",
    "payable_date": "2027-08-02",
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-02 $0.32",
+   "basis": "last confirmed 2027-02-01 $0.33",
    "source_url": ""
   },
   {
@@ -49725,7 +49845,7 @@
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-13 $1.71",
+   "basis": "last confirmed 2027-02-12 $1.71",
    "source_url": ""
   },
   {
@@ -53641,6 +53761,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-02 $0.08854",
+   "source_url": ""
+  },
+  {
+   "company": "GENERAL MILLS, INC.",
+   "ticker": "GIS",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 1.22,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-08-29",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-11-29 $1.22",
    "source_url": ""
   },
   {
@@ -66454,6 +66589,21 @@
    "source_url": ""
   },
   {
+   "company": "Micron Technology, Inc.",
+   "ticker": "MU",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.15,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-13",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-13 $0.15",
+   "source_url": ""
+  },
+  {
    "company": "Quanta Services, Inc.",
    "ticker": "PWR",
    "exchange": "NYSE",
@@ -66766,21 +66916,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-14 $0.33",
-   "source_url": ""
-  },
-  {
-   "company": "Energy Services of America Corporation",
-   "ticker": "ESOA",
-   "exchange": "The Nasdaq Stock Market LLC",
-   "security": "common",
-   "amount_per_share": 0.04,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-14",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-15 $0.04",
    "source_url": ""
   },
   {
@@ -67414,6 +67549,36 @@
    "source_url": ""
   },
   {
+   "company": "Equity Bancshares, Inc.",
+   "ticker": "EQBK",
+   "exchange": "New York Stock Exchange",
+   "security": "common",
+   "amount_per_share": 0.22,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.22",
+   "source_url": ""
+  },
+  {
+   "company": "Energy Services of America Corporation",
+   "ticker": "ESOA",
+   "exchange": "The Nasdaq Stock Market LLC",
+   "security": "common",
+   "amount_per_share": 0.04,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.04",
+   "source_url": ""
+  },
+  {
    "company": "F&G Annuities & Life, Inc.",
    "ticker": "FG",
    "exchange": "NYSE",
@@ -67440,7 +67605,7 @@
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-10-16 $0.38",
+   "basis": "last confirmed 2027-01-15 $0.38",
    "source_url": ""
   },
   {
@@ -67561,6 +67726,66 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-16 $0.19",
+   "source_url": ""
+  },
+  {
+   "company": "Global Net Lease, Inc.",
+   "ticker": "GNL PRA",
+   "exchange": "NYSE",
+   "security": "preferred",
+   "amount_per_share": 0.453125,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.453125",
+   "source_url": ""
+  },
+  {
+   "company": "Global Net Lease, Inc.",
+   "ticker": "GNL PRB",
+   "exchange": "NYSE",
+   "security": "preferred",
+   "amount_per_share": 0.4296875,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.4296875",
+   "source_url": ""
+  },
+  {
+   "company": "Global Net Lease, Inc.",
+   "ticker": "GNL PRD",
+   "exchange": "NYSE",
+   "security": "preferred",
+   "amount_per_share": 0.46875,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.46875",
+   "source_url": ""
+  },
+  {
+   "company": "Global Net Lease, Inc.",
+   "ticker": "GNL PRE",
+   "exchange": "NYSE",
+   "security": "preferred",
+   "amount_per_share": 0.4609375,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.4609375",
    "source_url": ""
   },
   {
@@ -70249,21 +70474,6 @@
    "source_url": ""
   },
   {
-   "company": "Micron Technology, Inc.",
-   "ticker": "MU",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.15,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-28",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-29 $0.15",
-   "source_url": ""
-  },
-  {
    "company": "ROCKY BRANDS, INC.",
    "ticker": "RCKY",
    "exchange": "Nasdaq",
@@ -70351,6 +70561,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-29 $0.46",
+   "source_url": ""
+  },
+  {
+   "company": "Chimera Investment Corporation",
+   "ticker": "CIM",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.3,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-29",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.3",
    "source_url": ""
   },
   {
@@ -70804,21 +71029,6 @@
    "source_url": ""
   },
   {
-   "company": "Community Bancorp",
-   "ticker": "CMTV",
-   "exchange": "The Nasdaq Stock Market LLC",
-   "security": "common",
-   "amount_per_share": 0.26,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-31",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-01 $0.26",
-   "source_url": ""
-  },
-  {
    "company": "Allspring Income Opportunities Fund",
    "ticker": "EAD",
    "exchange": "NYSE American",
@@ -71044,6 +71254,21 @@
    "source_url": ""
   },
   {
+   "company": "Community Bancorp",
+   "ticker": "CMTV",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.26,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-11-01",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-01 $0.26",
+   "source_url": ""
+  },
+  {
    "company": "Darden Restaurants, Inc.",
    "ticker": "DRI",
    "exchange": "NYSE",
@@ -71119,18 +71344,18 @@
    "source_url": ""
   },
   {
-   "company": "NORWOOD FINANCIAL CORP",
+   "company": "Norwood Financial Corp",
    "ticker": "NWFL",
    "exchange": "The Nasdaq Stock Market LLC",
    "security": "common",
-   "amount_per_share": 0.32,
+   "amount_per_share": 0.33,
    "currency": "USD",
    "record_date": "",
    "payable_date": "2027-11-01",
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-02 $0.32",
+   "basis": "last confirmed 2027-02-01 $0.33",
    "source_url": ""
   },
   {
@@ -72480,7 +72705,7 @@
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-13 $1.71",
+   "basis": "last confirmed 2027-02-12 $1.71",
    "source_url": ""
   },
   {
@@ -76291,6 +76516,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-01 $0.5625",
+   "source_url": ""
+  },
+  {
+   "company": "GENERAL MILLS, INC.",
+   "ticker": "GIS",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 1.22,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-11-28",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-11-29 $1.22",
    "source_url": ""
   },
   {
