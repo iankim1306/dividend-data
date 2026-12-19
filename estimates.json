@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-19 06:17",
+ "updatedAt": "2026-12-19 09:33",
  "note": "Estimated from each company's own confirmed declaration history. Amounts = most recent declared amount. Not declarations.",
- "count": 5551,
+ "count": 5558,
  "items": [
   {
    "company": "UnitedHealth Group",
@@ -3826,21 +3826,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-02 $0.32",
-   "source_url": ""
-  },
-  {
-   "company": "Darden Restaurants, Inc.",
-   "ticker": "DRI",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 1.62,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-02-01",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-02 $1.62",
    "source_url": ""
   },
   {
@@ -12286,21 +12271,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-15 $0.067836",
-   "source_url": ""
-  },
-  {
-   "company": "CSP Inc.",
-   "ticker": "CSPI",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.03,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-03-16",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-09-15 $0.03",
    "source_url": ""
   },
   {
@@ -21649,6 +21619,21 @@
    "source_url": ""
   },
   {
+   "company": "American Healthcare REIT, Inc.",
+   "ticker": "AHR",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.25,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.25",
+   "source_url": ""
+  },
+  {
    "company": "The Allstate Corporation",
    "ticker": "ALL",
    "exchange": "NYSE",
@@ -21841,6 +21826,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-16 $0.2",
+   "source_url": ""
+  },
+  {
+   "company": "CSP Inc.",
+   "ticker": "CSPI",
+   "exchange": "NASDAQ",
+   "security": "common",
+   "amount_per_share": 0.03,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.03",
    "source_url": ""
   },
   {
@@ -23929,6 +23929,21 @@
    "source_url": ""
   },
   {
+   "company": "Winnebago Industries, Inc.",
+   "ticker": "WGO",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.36,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-28",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-27 $0.36",
+   "source_url": ""
+  },
+  {
    "company": "Infrastructure Capital Advisors",
    "ticker": "BNDS",
    "exchange": "NYSE Arca",
@@ -25279,6 +25294,21 @@
    "source_url": ""
   },
   {
+   "company": "Zimmer Biomet Holdings, Inc.",
+   "ticker": "ZBH",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.24,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-30",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.24",
+   "source_url": ""
+  },
+  {
    "company": "Agree Realty Corporation",
    "ticker": "ADC",
    "exchange": "NYSE",
@@ -25590,7 +25620,7 @@
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-02 $1.62",
+   "basis": "last confirmed 2027-02-01 $1.62",
    "source_url": ""
   },
   {
@@ -35134,21 +35164,6 @@
    "source_url": ""
   },
   {
-   "company": "CSP Inc.",
-   "ticker": "CSPI",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.03,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-06-15",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-09-15 $0.03",
-   "source_url": ""
-  },
-  {
    "company": "Cintas Corporation",
    "ticker": "CTAS",
    "exchange": "Nasdaq",
@@ -44629,6 +44644,21 @@
    "source_url": ""
   },
   {
+   "company": "American Healthcare REIT, Inc.",
+   "ticker": "AHR",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.25,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.25",
+   "source_url": ""
+  },
+  {
    "company": "The Allstate Corporation",
    "ticker": "ALL",
    "exchange": "NYSE",
@@ -44836,6 +44866,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-16 $0.2",
+   "source_url": ""
+  },
+  {
+   "company": "CSP Inc.",
+   "ticker": "CSPI",
+   "exchange": "NASDAQ",
+   "security": "common",
+   "amount_per_share": 0.03,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.03",
    "source_url": ""
   },
   {
@@ -47179,6 +47224,21 @@
    "source_url": ""
   },
   {
+   "company": "Winnebago Industries, Inc.",
+   "ticker": "WGO",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.36,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-28",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-27 $0.36",
+   "source_url": ""
+  },
+  {
    "company": "Ares Dynamic Credit Allocation Fund, Inc.",
    "ticker": "ARDC",
    "exchange": "NYSE",
@@ -48304,6 +48364,21 @@
    "source_url": ""
   },
   {
+   "company": "Zimmer Biomet Holdings, Inc.",
+   "ticker": "ZBH",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.24,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-30",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.24",
+   "source_url": ""
+  },
+  {
    "company": "ALEXANDER’S, INC.",
    "ticker": "ALX",
    "exchange": "NYSE",
@@ -48585,7 +48660,7 @@
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-02 $1.62",
+   "basis": "last confirmed 2027-02-01 $1.62",
    "source_url": ""
   },
   {
@@ -58099,21 +58174,6 @@
    "source_url": ""
   },
   {
-   "company": "CSP Inc.",
-   "ticker": "CSPI",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.03,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-09-14",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-09-15 $0.03",
-   "source_url": ""
-  },
-  {
    "company": "Cintas Corporation",
    "ticker": "CTAS",
    "exchange": "Nasdaq",
@@ -67489,6 +67549,21 @@
    "source_url": ""
   },
   {
+   "company": "American Healthcare REIT, Inc.",
+   "ticker": "AHR",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.25,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.25",
+   "source_url": ""
+  },
+  {
    "company": "The Allstate Corporation",
    "ticker": "ALL",
    "exchange": "NYSE",
@@ -67681,6 +67756,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-16 $0.2",
+   "source_url": ""
+  },
+  {
+   "company": "CSP Inc.",
+   "ticker": "CSPI",
+   "exchange": "NASDAQ",
+   "security": "common",
+   "amount_per_share": 0.03,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.03",
    "source_url": ""
   },
   {
@@ -70579,6 +70669,21 @@
    "source_url": ""
   },
   {
+   "company": "Winnebago Industries, Inc.",
+   "ticker": "WGO",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.36,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-27",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-27 $0.36",
+   "source_url": ""
+  },
+  {
    "company": "Agree Realty Corporation",
    "ticker": "ADC",
    "exchange": "NYSE",
@@ -71164,6 +71269,21 @@
    "source_url": ""
   },
   {
+   "company": "Zimmer Biomet Holdings, Inc.",
+   "ticker": "ZBH",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.24,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-29",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-29 $0.24",
+   "source_url": ""
+  },
+  {
    "company": "ALEXANDER’S, INC.",
    "ticker": "ALX",
    "exchange": "NYSE",
@@ -71490,7 +71610,7 @@
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-02 $1.62",
+   "basis": "last confirmed 2027-02-01 $1.62",
    "source_url": ""
   },
   {
@@ -80971,21 +81091,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-15 $0.1",
-   "source_url": ""
-  },
-  {
-   "company": "CSP Inc.",
-   "ticker": "CSPI",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.03,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-12-14",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-09-15 $0.03",
    "source_url": ""
   },
   {
