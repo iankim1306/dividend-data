@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22 18:17",
+ "updatedAt": "2026-12-22 21:17",
  "source": "company press releases via GNW/PRN newswires",
  "items": [
   {
@@ -78891,6 +78891,21 @@
    "collected_at": "2026-11-05 21:17"
   },
   {
+   "company": "RLX Technology Inc.",
+   "exchange": "NYSE",
+   "ticker": "RLX",
+   "security": "common",
+   "amount_per_share": 0.1,
+   "currency": "USD",
+   "record_date": "2027-01-04",
+   "payable_date": "2027-01-11",
+   "frequency": null,
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/rlx-technology-announces-cash-dividend-302973403.html",
+   "collected_at": "2026-12-22 21:17"
+  },
+  {
    "company": "SEI Investments Company",
    "exchange": "NASDAQ",
    "ticker": "SEIC",
@@ -84636,5 +84651,5 @@
    "collected_at": "2026-11-06 09:37"
   }
  ],
- "count": 5663
+ "count": 5664
 }
