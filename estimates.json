@@ -1,23 +1,8 @@
 {
- "updatedAt": "2026-12-22 21:17",
+ "updatedAt": "2026-12-23 00:17",
  "note": "Estimated from each company's own confirmed declaration history. Amounts = most recent declared amount. Not declarations.",
- "count": 5581,
+ "count": 5576,
  "items": [
-  {
-   "company": "SPDR Portfolio S&P 500 High Dividend ETF",
-   "ticker": "SPYD",
-   "exchange": "NYSE ARCA",
-   "security": "fund",
-   "amount_per_share": 0.54285,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2026-12-23",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-06-24 $0.54285",
-   "source_url": ""
-  },
   {
    "company": "JLL Income Property Trust",
    "ticker": "ZIPTAX",
@@ -1066,21 +1051,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-03 $1.21",
-   "source_url": ""
-  },
-  {
-   "company": "Gladstone Capital Corporation",
-   "ticker": "GLAD",
-   "exchange": "Nasdaq",
-   "security": "preferred",
-   "amount_per_share": 0.130208,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-03",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-05 $0.130208",
    "source_url": ""
   },
   {
@@ -2674,21 +2644,6 @@
    "source_url": ""
   },
   {
-   "company": "ROCKY BRANDS, INC.",
-   "ticker": "RCKY",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.155,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-28",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-04-30 $0.155",
-   "source_url": ""
-  },
-  {
    "company": "Sabine Royalty Trust",
    "ticker": "SBR",
    "exchange": "NYSE",
@@ -3826,21 +3781,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-03 $0.275",
-   "source_url": ""
-  },
-  {
-   "company": "Gladstone Capital Corporation",
-   "ticker": "GLAD",
-   "exchange": "Nasdaq",
-   "security": "preferred",
-   "amount_per_share": 0.130208,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-02-02",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-05 $0.130208",
    "source_url": ""
   },
   {
@@ -9601,21 +9541,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-03 $0.575",
-   "source_url": ""
-  },
-  {
-   "company": "Gladstone Capital Corporation",
-   "ticker": "GLAD",
-   "exchange": "Nasdaq",
-   "security": "preferred",
-   "amount_per_share": 0.130208,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-03-04",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-05 $0.130208",
    "source_url": ""
   },
   {
@@ -18544,21 +18469,6 @@
    "source_url": ""
   },
   {
-   "company": "Gladstone Capital Corporation",
-   "ticker": "GLAD",
-   "exchange": "Nasdaq",
-   "security": "preferred",
-   "amount_per_share": 0.130208,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-03",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-05 $0.130208",
-   "source_url": ""
-  },
-  {
    "company": "LEAR CORP",
    "ticker": "LEAR",
    "exchange": "NYSE",
@@ -24019,21 +23929,6 @@
    "source_url": ""
   },
   {
-   "company": "ROCKY BRANDS, INC.",
-   "ticker": "RCKY",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.155,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-29",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-04-30 $0.155",
-   "source_url": ""
-  },
-  {
    "company": "Cohen & Steers Total Return Realty Fund, Inc.",
    "ticker": "RFI",
    "exchange": "NYSE",
@@ -25561,21 +25456,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-02-01 $0.33",
-   "source_url": ""
-  },
-  {
-   "company": "Gladstone Capital Corporation",
-   "ticker": "GLAD",
-   "exchange": "Nasdaq",
-   "security": "preferred",
-   "amount_per_share": 0.130208,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-05-03",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-05 $0.130208",
    "source_url": ""
   },
   {
@@ -31981,21 +31861,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-02 $0.05",
-   "source_url": ""
-  },
-  {
-   "company": "Gladstone Capital Corporation",
-   "ticker": "GLAD",
-   "exchange": "Nasdaq",
-   "security": "preferred",
-   "amount_per_share": 0.130208,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-06-02",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-05 $0.130208",
    "source_url": ""
   },
   {
@@ -41464,21 +41329,6 @@
    "source_url": ""
   },
   {
-   "company": "Gladstone Capital Corporation",
-   "ticker": "GLAD",
-   "exchange": "Nasdaq",
-   "security": "preferred",
-   "amount_per_share": 0.130208,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-02",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-05 $0.130208",
-   "source_url": ""
-  },
-  {
    "company": "Hawthorn Bancshares, Inc.",
    "ticker": "HWBK",
    "exchange": "Nasdaq",
@@ -47584,21 +47434,6 @@
    "source_url": ""
   },
   {
-   "company": "ROCKY BRANDS, INC.",
-   "ticker": "RCKY",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.155,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-29",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-04-30 $0.155",
-   "source_url": ""
-  },
-  {
    "company": "Cohen & Steers REIT and Preferred and Income Fund, Inc.",
    "ticker": "RNP",
    "exchange": "NYSE",
@@ -48406,21 +48241,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-01 $0.15",
-   "source_url": ""
-  },
-  {
-   "company": "Gladstone Capital Corporation",
-   "ticker": "GLAD",
-   "exchange": "Nasdaq",
-   "security": "preferred",
-   "amount_per_share": 0.130208,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-08-01",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-05 $0.130208",
    "source_url": ""
   },
   {
@@ -54616,21 +54436,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-01 $0.15",
-   "source_url": ""
-  },
-  {
-   "company": "Gladstone Capital Corporation",
-   "ticker": "GLAD",
-   "exchange": "Nasdaq",
-   "security": "preferred",
-   "amount_per_share": 0.130208,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-08-31",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-05 $0.130208",
    "source_url": ""
   },
   {
@@ -63559,21 +63364,6 @@
    "source_url": ""
   },
   {
-   "company": "Gladstone Capital Corporation",
-   "ticker": "GLAD",
-   "exchange": "Nasdaq",
-   "security": "preferred",
-   "amount_per_share": 0.130208,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-09-30",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-05 $0.130208",
-   "source_url": ""
-  },
-  {
    "company": "John Hancock Diversified Income Fund",
    "ticker": "HEQ",
    "exchange": "",
@@ -70699,21 +70489,6 @@
    "source_url": ""
   },
   {
-   "company": "ROCKY BRANDS, INC.",
-   "ticker": "RCKY",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.155,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-28",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-04-30 $0.155",
-   "source_url": ""
-  },
-  {
    "company": "Simpson Manufacturing Co., Inc.",
    "ticker": "SSD",
    "exchange": "NYSE",
@@ -71251,21 +71026,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-31 $4.5",
-   "source_url": ""
-  },
-  {
-   "company": "Gladstone Capital Corporation",
-   "ticker": "GLAD",
-   "exchange": "Nasdaq",
-   "security": "preferred",
-   "amount_per_share": 0.130208,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-30",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-05 $0.130208",
    "source_url": ""
   },
   {
@@ -77071,21 +76831,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-03-01 $0.465",
-   "source_url": ""
-  },
-  {
-   "company": "Gladstone Capital Corporation",
-   "ticker": "GLAD",
-   "exchange": "Nasdaq",
-   "security": "preferred",
-   "amount_per_share": 0.130208,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-11-29",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-05 $0.130208",
    "source_url": ""
   },
   {
@@ -83704,6 +83449,21 @@
    "source_url": ""
   },
   {
+   "company": "SPDR Portfolio S&P 500 High Dividend ETF",
+   "ticker": "SPYD",
+   "exchange": "NYSE ARCA",
+   "security": "fund",
+   "amount_per_share": 0.54285,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-22",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-06-24 $0.54285",
+   "source_url": ""
+  },
+  {
    "company": "Victory Capital Holdings, Inc.",
    "ticker": "VCTR",
    "exchange": "Nasdaq",
@@ -83716,6 +83476,171 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-23 $0.5",
+   "source_url": ""
+  },
+  {
+   "company": "ARMOUR Residential REIT, Inc.",
+   "ticker": "ARR",
+   "exchange": "NYSE",
+   "security": "preferred",
+   "amount_per_share": 0.14583,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-23",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-28 $0.14583",
+   "source_url": ""
+  },
+  {
+   "company": "Bank of America",
+   "ticker": "BAC",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.32,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-23",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-24 $0.32",
+   "source_url": ""
+  },
+  {
+   "company": "DICK'S Sporting Goods, Inc.",
+   "ticker": "DKS",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 1.25,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-23",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-24 $1.25",
+   "source_url": ""
+  },
+  {
+   "company": "DICK’S SPORTING GOODS, INC.",
+   "ticker": "DKS",
+   "exchange": "NYSE",
+   "security": "Class B common",
+   "amount_per_share": 1.25,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-23",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-24 $1.25",
+   "source_url": ""
+  },
+  {
+   "company": "FS KKR Capital Corp.",
+   "ticker": "FSK",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.44,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-23",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-24 $0.44",
+   "source_url": ""
+  },
+  {
+   "company": "Global Payments Inc.",
+   "ticker": "GPN",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.25,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-23",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-24 $0.25",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Limited Duration Preferred and Income Fund, Inc.",
+   "ticker": "LDP",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.131,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-23",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-26 $0.131",
+   "source_url": ""
+  },
+  {
+   "company": "MCAP Inc.",
+   "ticker": "MCAP",
+   "exchange": "OTC",
+   "security": "common",
+   "amount_per_share": 0.1,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-23",
+   "frequency": "quarterly",
+   "us_listed": false,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-24 $0.1",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Real Estate Opportunities and Income Fund",
+   "ticker": "RLTY",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.11,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-23",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-26 $0.11",
+   "source_url": ""
+  },
+  {
+   "company": "STEVEN MADDEN, LTD.",
+   "ticker": "SHOO",
+   "exchange": "NASDAQ",
+   "security": "common",
+   "amount_per_share": 0.21,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-23",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-24 $0.21",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Infrastructure Fund, Inc.",
+   "ticker": "UTF",
+   "exchange": "NYSE",
+   "security": "fund",
+   "amount_per_share": 0.165,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-23",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-26 $0.165",
    "source_url": ""
   }
  ]
