@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23 03:17",
+ "updatedAt": "2026-12-23 06:17",
  "source": "company press releases via GNW/PRN newswires",
  "items": [
   {
@@ -81966,6 +81966,36 @@
    "collected_at": "2026-11-04 09:38"
   },
   {
+   "company": "AMTD IDEA Group",
+   "exchange": "NYSE",
+   "ticker": "AMTD",
+   "security": "common",
+   "amount_per_share": 0.001489,
+   "currency": "USD",
+   "record_date": "2026-12-31",
+   "payable_date": "2027-01-26",
+   "frequency": null,
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/amtd-idea-concluded-plan-of-cash-dividend-amounts-and-payment-date-302973909.html",
+   "collected_at": "2026-12-23 06:17"
+  },
+  {
+   "company": "AMTD IDEA Group",
+   "exchange": "NYSE",
+   "ticker": "AMTD",
+   "security": "ADS",
+   "amount_per_share": 0.536199,
+   "currency": "USD",
+   "record_date": "2026-12-31",
+   "payable_date": "2027-01-26",
+   "frequency": null,
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/amtd-idea-concluded-plan-of-cash-dividend-amounts-and-payment-date-302973909.html",
+   "collected_at": "2026-12-23 06:17"
+  },
+  {
    "company": "Bank of America Corporation",
    "exchange": "NYSE",
    "ticker": "BAC",
@@ -84666,5 +84696,5 @@
    "collected_at": "2026-11-06 09:37"
   }
  ],
- "count": 5665
+ "count": 5667
 }
