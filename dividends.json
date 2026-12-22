@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22 06:17",
+ "updatedAt": "2026-12-22 09:31",
  "source": "company press releases via GNW/PRN newswires",
  "items": [
   {
@@ -345,6 +345,21 @@
    "wire": "EDGAR",
    "source_url": "https://www.sec.gov/Archives/edgar/data/906553/000143774926025062/bgc20260602_10q.htm",
    "collected_at": "2026-08-13 12:39"
+  },
+  {
+   "company": "CSP Inc.",
+   "exchange": "Nasdaq",
+   "ticker": "CSPI",
+   "security": "common",
+   "amount_per_share": 0.03,
+   "currency": "USD",
+   "record_date": "2024-12-27",
+   "payable_date": "2025-01-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/356037/000110465926139238/cspi-20260930x10k.htm",
+   "collected_at": "2026-12-22 09:21"
   },
   {
    "company": "Farmland Partners Inc.",
@@ -885,6 +900,21 @@
    "wire": "EDGAR",
    "source_url": "https://www.sec.gov/Archives/edgar/data/898293/000162828026046138/jbl-20260531.htm",
    "collected_at": "2026-08-13 12:38"
+  },
+  {
+   "company": "CSP Inc.",
+   "exchange": "Nasdaq",
+   "ticker": "CSPI",
+   "security": "common",
+   "amount_per_share": 0.03,
+   "currency": "USD",
+   "record_date": "2025-02-24",
+   "payable_date": "2025-03-10",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/356037/000110465926139238/cspi-20260930x10k.htm",
+   "collected_at": "2026-12-22 09:21"
   },
   {
    "company": "TRACTOR SUPPLY CO",
@@ -3119,6 +3149,21 @@
    "wire": "EDGAR",
    "source_url": "https://www.sec.gov/Archives/edgar/data/916365/000091636526000059/tsco-20260627.htm",
    "collected_at": "2026-08-13 12:44"
+  },
+  {
+   "company": "CSP Inc.",
+   "exchange": "Nasdaq",
+   "ticker": "CSPI",
+   "security": "common",
+   "amount_per_share": 0.03,
+   "currency": "USD",
+   "record_date": "2025-05-28",
+   "payable_date": "2025-06-11",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/356037/000110465926139238/cspi-20260930x10k.htm",
+   "collected_at": "2026-12-22 09:21"
   },
   {
    "company": "Cinemark Holdings, Inc.",
@@ -5863,6 +5908,21 @@
    "wire": "EDGAR",
    "source_url": "https://www.sec.gov/Archives/edgar/data/763744/000076374426000070/lcii-20260630.htm",
    "collected_at": "2026-08-13 12:02"
+  },
+  {
+   "company": "CSP Inc.",
+   "exchange": "Nasdaq",
+   "ticker": "CSPI",
+   "security": "common",
+   "amount_per_share": 0.03,
+   "currency": "USD",
+   "record_date": "2025-08-29",
+   "payable_date": "2025-09-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/356037/000110465926139238/cspi-20260930x10k.htm",
+   "collected_at": "2026-12-22 09:21"
   },
   {
    "company": "Cintas Corporation",
@@ -79056,6 +79116,21 @@
    "collected_at": "2026-12-10 09:18"
   },
   {
+   "company": "ServisFirst Bancshares, Inc.",
+   "exchange": "New York Stock Exchange",
+   "ticker": "SFBS",
+   "security": "common",
+   "amount_per_share": 0.22,
+   "currency": "USD",
+   "record_date": "2027-01-04",
+   "payable_date": "2027-01-12",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1430723/000117184326008195/f8k_122126.htm",
+   "collected_at": "2026-12-22 09:18"
+  },
+  {
    "company": "Schneider National, Inc.",
    "exchange": "NYSE",
    "ticker": "SNDR",
@@ -80404,6 +80479,21 @@
    "wire": "EDGAR",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1487428/000143774926035289/hrzn20260930_10q.htm",
    "collected_at": "2026-11-06 09:49"
+  },
+  {
+   "company": "First Internet Bancorp",
+   "exchange": "Nasdaq",
+   "ticker": "INBK",
+   "security": "common",
+   "amount_per_share": 0.06,
+   "currency": "USD",
+   "record_date": "2026-12-31",
+   "payable_date": "2027-01-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1562463/000156246326000112/inbk4q2026dividendpressrel.htm",
+   "collected_at": "2026-12-22 09:17"
   },
   {
    "company": "Intuit Inc.",
@@ -81861,6 +81951,21 @@
    "collected_at": "2026-12-17 06:17"
   },
   {
+   "company": "Agilent Technologies, Inc.",
+   "exchange": "NYSE",
+   "ticker": "A",
+   "security": "common",
+   "amount_per_share": 0.2625,
+   "currency": "USD",
+   "record_date": "2027-01-05",
+   "payable_date": "2027-01-27",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1090872/000109087226000108/a-20261031.htm",
+   "collected_at": "2026-12-22 09:26"
+  },
+  {
    "company": "Bank of America Corporation",
    "exchange": "NYSE",
    "ticker": "BAC",
@@ -82986,6 +83091,21 @@
    "collected_at": "2026-12-08 09:17"
   },
   {
+   "company": "Ennis, Inc.",
+   "exchange": "The New York Stock Exchange",
+   "ticker": "EBF",
+   "security": "common",
+   "amount_per_share": 0.2625,
+   "currency": "USD",
+   "record_date": "2027-01-08",
+   "payable_date": "2027-02-05",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/33002/000119312526504523/ebf-20261221.htm",
+   "collected_at": "2026-12-22 09:18"
+  },
+  {
    "company": "General Dynamics",
    "exchange": "NYSE",
    "ticker": "GD",
@@ -82999,6 +83119,21 @@
    "wire": "PRN",
    "source_url": "https://www.prnewswire.com/news-releases/general-dynamics-board-declares-dividend-302955836.html",
    "collected_at": "2026-12-03 06:17"
+  },
+  {
+   "company": "PATHFINDER BANCORP, INC.",
+   "exchange": "Nasdaq",
+   "ticker": "PBHC",
+   "security": "common",
+   "amount_per_share": 0.1,
+   "currency": "USD",
+   "record_date": "2027-01-15",
+   "payable_date": "2027-02-05",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1609065/000119312526505297/pbhc-20261221.htm",
+   "collected_at": "2026-12-22 09:17"
   },
   {
    "company": "Air Products",
@@ -83164,6 +83299,21 @@
    "wire": "PRN",
    "source_url": "https://www.prnewswire.com/news-releases/main-street-announces-first-quarter-2027-regular-monthly-dividends-including-a-monthly-dividend-increase-and-supplemental-dividend-payable-in-december-2026-302927197.html",
    "collected_at": "2026-11-03 21:17"
+  },
+  {
+   "company": "ReposiTrak, Inc.",
+   "exchange": "NYSE",
+   "ticker": "TRAK",
+   "security": "common",
+   "amount_per_share": 0.02,
+   "currency": "USD",
+   "record_date": "2026-12-31",
+   "payable_date": "2027-02-12",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/50471/000143774926040477/ex_1060989.htm",
+   "collected_at": "2026-12-22 09:17"
   },
   {
    "company": "TXNM Energy, Inc.",
@@ -84486,5 +84636,5 @@
    "collected_at": "2026-11-06 09:37"
   }
  ],
- "count": 5653
+ "count": 5663
 }

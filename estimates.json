@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-22 06:17",
+ "updatedAt": "2026-12-22 09:31",
  "note": "Estimated from each company's own confirmed declaration history. Amounts = most recent declared amount. Not declarations.",
- "count": 5579,
+ "count": 5581,
  "items": [
   {
    "company": "SPDR Portfolio S&P 500 High Dividend ETF",
@@ -1324,21 +1324,6 @@
    "source_url": ""
   },
   {
-   "company": "ServisFirst Bancshares, Inc.",
-   "ticker": "SFBS",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.19,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-08",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-09 $0.19",
-   "source_url": ""
-  },
-  {
    "company": "Agree Realty Corporation",
    "ticker": "ADC",
    "exchange": "NYSE",
@@ -1741,21 +1726,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-15 $0.5625",
-   "source_url": ""
-  },
-  {
-   "company": "First Internet Bancorp",
-   "ticker": "INBK",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.06,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-14",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-15 $0.06",
    "source_url": ""
   },
   {
@@ -4084,21 +4054,6 @@
    "source_url": ""
   },
   {
-   "company": "Ennis, Inc.",
-   "ticker": "EBF",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.2625,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-02-05",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-06 $0.2625",
-   "source_url": ""
-  },
-  {
    "company": "nVent Electric plc",
    "ticker": "NVT",
    "exchange": "NYSE",
@@ -4111,21 +4066,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-06 $0.21",
-   "source_url": ""
-  },
-  {
-   "company": "PATHFINDER BANCORP, INC.",
-   "ticker": "PBHC",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.1,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-02-05",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-06 $0.1",
    "source_url": ""
   },
   {
@@ -20119,21 +20059,6 @@
    "source_url": ""
   },
   {
-   "company": "ServisFirst Bancshares, Inc.",
-   "ticker": "SFBS",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.19,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-09",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-09 $0.19",
-   "source_url": ""
-  },
-  {
    "company": "Steel Dynamics, Inc.",
    "ticker": "STLD",
    "exchange": "NASDAQ",
@@ -20521,6 +20446,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-12 $2.22",
+   "source_url": ""
+  },
+  {
+   "company": "ServisFirst Bancshares, Inc.",
+   "ticker": "SFBS",
+   "exchange": "New York Stock Exchange",
+   "security": "common",
+   "amount_per_share": 0.22,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-13",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-12 $0.22",
    "source_url": ""
   },
   {
@@ -21166,21 +21106,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-15 $0.5625",
-   "source_url": ""
-  },
-  {
-   "company": "First Internet Bancorp",
-   "ticker": "INBK",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.06,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-15",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-15 $0.06",
    "source_url": ""
   },
   {
@@ -22096,6 +22021,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-15 $17.51025352",
+   "source_url": ""
+  },
+  {
+   "company": "First Internet Bancorp",
+   "ticker": "INBK",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.06,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.06",
    "source_url": ""
   },
   {
@@ -23641,6 +23581,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-02-26 $0.165",
+   "source_url": ""
+  },
+  {
+   "company": "Agilent Technologies, Inc.",
+   "ticker": "A",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.2625,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-28",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-27 $0.2625",
    "source_url": ""
   },
   {
@@ -25986,7 +25941,7 @@
   {
    "company": "Ennis, Inc.",
    "ticker": "EBF",
-   "exchange": "NYSE",
+   "exchange": "The New York Stock Exchange",
    "security": "common",
    "amount_per_share": 0.2625,
    "currency": "USD",
@@ -25995,7 +25950,7 @@
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-06 $0.2625",
+   "basis": "last confirmed 2027-02-05 $0.2625",
    "source_url": ""
   },
   {
@@ -26040,7 +25995,7 @@
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-06 $0.1",
+   "basis": "last confirmed 2027-02-05 $0.1",
    "source_url": ""
   },
   {
@@ -27271,6 +27226,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-13 $1.03",
+   "source_url": ""
+  },
+  {
+   "company": "ReposiTrak, Inc.",
+   "ticker": "TRAK",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.02,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-05-14",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-12 $0.02",
    "source_url": ""
   },
   {
@@ -43114,21 +43084,6 @@
    "source_url": ""
   },
   {
-   "company": "ServisFirst Bancshares, Inc.",
-   "ticker": "SFBS",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.19,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-09",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-09 $0.19",
-   "source_url": ""
-  },
-  {
    "company": "Steel Dynamics, Inc.",
    "ticker": "STLD",
    "exchange": "NASDAQ",
@@ -43606,6 +43561,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-15 $1562.5",
+   "source_url": ""
+  },
+  {
+   "company": "ServisFirst Bancshares, Inc.",
+   "ticker": "SFBS",
+   "exchange": "New York Stock Exchange",
+   "security": "common",
+   "amount_per_share": 0.22,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-13",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-12 $0.22",
    "source_url": ""
   },
   {
@@ -44266,21 +44236,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-15 $0.5625",
-   "source_url": ""
-  },
-  {
-   "company": "First Internet Bancorp",
-   "ticker": "INBK",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.06,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-15",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-15 $0.06",
    "source_url": ""
   },
   {
@@ -45136,6 +45091,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-15 $17.51025352",
+   "source_url": ""
+  },
+  {
+   "company": "First Internet Bancorp",
+   "ticker": "INBK",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.06,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.06",
    "source_url": ""
   },
   {
@@ -46741,6 +46711,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-27 $0.05",
+   "source_url": ""
+  },
+  {
+   "company": "Agilent Technologies, Inc.",
+   "ticker": "A",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.2625,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-28",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-27 $0.2625",
    "source_url": ""
   },
   {
@@ -49131,7 +49116,7 @@
   {
    "company": "Ennis, Inc.",
    "ticker": "EBF",
-   "exchange": "NYSE",
+   "exchange": "The New York Stock Exchange",
    "security": "common",
    "amount_per_share": 0.2625,
    "currency": "USD",
@@ -49140,7 +49125,7 @@
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-06 $0.2625",
+   "basis": "last confirmed 2027-02-05 $0.2625",
    "source_url": ""
   },
   {
@@ -49200,7 +49185,7 @@
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-06 $0.1",
+   "basis": "last confirmed 2027-02-05 $0.1",
    "source_url": ""
   },
   {
@@ -50461,6 +50446,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-13 $1.03",
+   "source_url": ""
+  },
+  {
+   "company": "ReposiTrak, Inc.",
+   "ticker": "TRAK",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.02,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-08-13",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-12 $0.02",
    "source_url": ""
   },
   {
@@ -66004,21 +66004,6 @@
    "source_url": ""
   },
   {
-   "company": "ServisFirst Bancshares, Inc.",
-   "ticker": "SFBS",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.19,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-08",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-09 $0.19",
-   "source_url": ""
-  },
-  {
    "company": "Steel Dynamics, Inc.",
    "ticker": "STLD",
    "exchange": "NASDAQ",
@@ -66649,6 +66634,21 @@
    "source_url": ""
   },
   {
+   "company": "ServisFirst Bancshares, Inc.",
+   "ticker": "SFBS",
+   "exchange": "New York Stock Exchange",
+   "security": "common",
+   "amount_per_share": 0.22,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-12",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-12 $0.22",
+   "source_url": ""
+  },
+  {
    "company": "Schneider National, Inc.",
    "ticker": "SNDR",
    "exchange": "NYSE",
@@ -67156,21 +67156,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-15 $0.5625",
-   "source_url": ""
-  },
-  {
-   "company": "First Internet Bancorp",
-   "ticker": "INBK",
-   "exchange": "Nasdaq",
-   "security": "common",
-   "amount_per_share": 0.06,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-14",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-15 $0.06",
    "source_url": ""
   },
   {
@@ -68011,6 +67996,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-15 $17.51025352",
+   "source_url": ""
+  },
+  {
+   "company": "First Internet Bancorp",
+   "ticker": "INBK",
+   "exchange": "Nasdaq",
+   "security": "common",
+   "amount_per_share": 0.06,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.06",
    "source_url": ""
   },
   {
@@ -69856,6 +69856,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-30 $0.165",
+   "source_url": ""
+  },
+  {
+   "company": "Agilent Technologies, Inc.",
+   "ticker": "A",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.2625,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-27",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-27 $0.2625",
    "source_url": ""
   },
   {
@@ -71991,7 +72006,7 @@
   {
    "company": "Ennis, Inc.",
    "ticker": "EBF",
-   "exchange": "NYSE",
+   "exchange": "The New York Stock Exchange",
    "security": "common",
    "amount_per_share": 0.2625,
    "currency": "USD",
@@ -72000,7 +72015,7 @@
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-06 $0.2625",
+   "basis": "last confirmed 2027-02-05 $0.2625",
    "source_url": ""
   },
   {
@@ -72045,7 +72060,7 @@
    "frequency": "quarterly",
    "us_listed": true,
    "status": "estimated",
-   "basis": "last confirmed 2026-11-06 $0.1",
+   "basis": "last confirmed 2027-02-05 $0.1",
    "source_url": ""
   },
   {
@@ -73336,6 +73351,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-13 $1.03",
+   "source_url": ""
+  },
+  {
+   "company": "ReposiTrak, Inc.",
+   "ticker": "TRAK",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.02,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-11-12",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-02-12 $0.02",
    "source_url": ""
   },
   {
