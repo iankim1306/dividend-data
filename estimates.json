@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-23 06:17",
+ "updatedAt": "2026-12-23 09:34",
  "note": "Estimated from each company's own confirmed declaration history. Amounts = most recent declared amount. Not declarations.",
- "count": 5576,
+ "count": 5582,
  "items": [
   {
    "company": "JLL Income Property Trust",
@@ -439,21 +439,6 @@
    "source_url": ""
   },
   {
-   "company": "Cohen & Steers Closed-End Opportunity Fund, Inc.",
-   "ticker": "FOF",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.087,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2026-12-30",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.087",
-   "source_url": ""
-  },
-  {
    "company": "FRIEDMAN INDUSTRIES INCORPORATED",
    "ticker": "FRD",
    "exchange": "Nasdaq",
@@ -619,21 +604,6 @@
    "source_url": ""
   },
   {
-   "company": "Cohen & Steers Total Return Realty Fund, Inc.",
-   "ticker": "RFI",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.08,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2026-12-30",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.08",
-   "source_url": ""
-  },
-  {
    "company": "RenaissanceRe Holdings Ltd.",
    "ticker": "RNR",
    "exchange": "NYSE",
@@ -676,21 +646,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-09-30 $0.235",
-   "source_url": ""
-  },
-  {
-   "company": "Cohen & Steers Quality Income Realty Fund, Inc.",
-   "ticker": "RQI",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.09,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2026-12-30",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.09",
    "source_url": ""
   },
   {
@@ -796,21 +751,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-09-30 $0.145",
-   "source_url": ""
-  },
-  {
-   "company": "Cohen & Steers Infrastructure Fund, Inc.",
-   "ticker": "UTF",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.165,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2026-12-30",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.165",
    "source_url": ""
   },
   {
@@ -1711,21 +1651,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-15 $0.1",
-   "source_url": ""
-  },
-  {
-   "company": "Millrose Properties, Inc.",
-   "ticker": "MRP",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.79,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-14",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-15 $0.79",
    "source_url": ""
   },
   {
@@ -2749,21 +2674,6 @@
    "source_url": ""
   },
   {
-   "company": "Cohen & Steers Closed-End Opportunity Fund, Inc.",
-   "ticker": "FOF",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.087,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-29",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.087",
-   "source_url": ""
-  },
-  {
    "company": "Fundstrat Capital",
    "ticker": "GRNI",
    "exchange": "NYSE",
@@ -2869,36 +2779,6 @@
    "source_url": ""
   },
   {
-   "company": "Cohen & Steers Total Return Realty Fund, Inc.",
-   "ticker": "RFI",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.08,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-29",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.08",
-   "source_url": ""
-  },
-  {
-   "company": "Cohen & Steers Quality Income Realty Fund, Inc.",
-   "ticker": "RQI",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.09,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-29",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.09",
-   "source_url": ""
-  },
-  {
    "company": "Infrastructure Capital Advisors",
    "ticker": "SCAP",
    "exchange": "NYSE Arca",
@@ -2941,21 +2821,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-05-01 $0.39",
-   "source_url": ""
-  },
-  {
-   "company": "Cohen & Steers Infrastructure Fund, Inc.",
-   "ticker": "UTF",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.165,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-29",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.165",
    "source_url": ""
   },
   {
@@ -3061,6 +2926,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $0.13",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Closed-End Opportunity Fund, Inc.",
+   "ticker": "FOF",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.087,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-01-30",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.087",
    "source_url": ""
   },
   {
@@ -3394,6 +3274,51 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Total Return Realty Fund, Inc.",
+   "ticker": "RFI",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.08,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-01-30",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.08",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers REIT and Preferred and Income Fund, Inc.",
+   "ticker": "RNP",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.136,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-01-30",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.136",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Quality Income Realty Fund, Inc.",
+   "ticker": "RQI",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.09,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-01-30",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.09",
+   "source_url": ""
+  },
+  {
    "company": "UDR, Inc.",
    "ticker": "UDR",
    "exchange": "NYSE",
@@ -3406,6 +3331,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $0.145",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Infrastructure Fund, Inc.",
+   "ticker": "UTF",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.165,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-01-30",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.165",
    "source_url": ""
   },
   {
@@ -7522,21 +7462,6 @@
    "company": "Cohen & Steers Closed-End Opportunity Fund, Inc.",
    "ticker": "FOF",
    "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.087,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-02-28",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.087",
-   "source_url": ""
-  },
-  {
-   "company": "Cohen & Steers Closed-End Opportunity Fund, Inc.",
-   "ticker": "FOF",
-   "exchange": "NYSE",
    "security": "fund",
    "amount_per_share": 0.096,
    "currency": "USD",
@@ -7657,21 +7582,6 @@
    "company": "Cohen & Steers Total Return Realty Fund, Inc.",
    "ticker": "RFI",
    "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.08,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-02-28",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.08",
-   "source_url": ""
-  },
-  {
-   "company": "Cohen & Steers Total Return Realty Fund, Inc.",
-   "ticker": "RFI",
-   "exchange": "NYSE",
    "security": "fund",
    "amount_per_share": 0.08,
    "currency": "USD",
@@ -7681,21 +7591,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-29 $0.08",
-   "source_url": ""
-  },
-  {
-   "company": "Cohen & Steers Quality Income Realty Fund, Inc.",
-   "ticker": "RQI",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.09,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-02-28",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.09",
    "source_url": ""
   },
   {
@@ -7741,21 +7636,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-29 $0.5",
-   "source_url": ""
-  },
-  {
-   "company": "Cohen & Steers Infrastructure Fund, Inc.",
-   "ticker": "UTF",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.165,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-02-28",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.165",
    "source_url": ""
   },
   {
@@ -7966,6 +7846,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-30 $0.34",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Closed-End Opportunity Fund, Inc.",
+   "ticker": "FOF",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.087,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-01",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.087",
    "source_url": ""
   },
   {
@@ -8389,6 +8284,36 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Total Return Realty Fund, Inc.",
+   "ticker": "RFI",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.08,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-01",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.08",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers REIT and Preferred and Income Fund, Inc.",
+   "ticker": "RNP",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.136,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-01",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.136",
+   "source_url": ""
+  },
+  {
    "company": "Rithm Property Trust Inc.",
    "ticker": "RPT",
    "exchange": "NYSE",
@@ -8401,6 +8326,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-30 $0.36",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Quality Income Realty Fund, Inc.",
+   "ticker": "RQI",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.09,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-01",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.09",
    "source_url": ""
   },
   {
@@ -8461,6 +8401,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $0.145",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Infrastructure Fund, Inc.",
+   "ticker": "UTF",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.165,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-01",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.165",
    "source_url": ""
   },
   {
@@ -15442,21 +15397,6 @@
    "company": "Cohen & Steers Closed-End Opportunity Fund, Inc.",
    "ticker": "FOF",
    "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.087,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-03-30",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.087",
-   "source_url": ""
-  },
-  {
-   "company": "Cohen & Steers Closed-End Opportunity Fund, Inc.",
-   "ticker": "FOF",
-   "exchange": "NYSE",
    "security": "fund",
    "amount_per_share": 0.096,
    "currency": "USD",
@@ -15652,21 +15592,6 @@
    "company": "Cohen & Steers Total Return Realty Fund, Inc.",
    "ticker": "RFI",
    "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.08,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-03-30",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.08",
-   "source_url": ""
-  },
-  {
-   "company": "Cohen & Steers Total Return Realty Fund, Inc.",
-   "ticker": "RFI",
-   "exchange": "NYSE",
    "security": "fund",
    "amount_per_share": 0.08,
    "currency": "USD",
@@ -15691,21 +15616,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-29 $1.58",
-   "source_url": ""
-  },
-  {
-   "company": "Cohen & Steers Quality Income Realty Fund, Inc.",
-   "ticker": "RQI",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.09,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-03-30",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.09",
    "source_url": ""
   },
   {
@@ -15811,21 +15721,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-29 $0.75",
-   "source_url": ""
-  },
-  {
-   "company": "Cohen & Steers Infrastructure Fund, Inc.",
-   "ticker": "UTF",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.165,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-03-30",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.165",
    "source_url": ""
   },
   {
@@ -16126,6 +16021,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-07-01 $3.33",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Closed-End Opportunity Fund, Inc.",
+   "ticker": "FOF",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.087,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-31",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.087",
    "source_url": ""
   },
   {
@@ -16669,6 +16579,36 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Total Return Realty Fund, Inc.",
+   "ticker": "RFI",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.08,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-31",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.08",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers REIT and Preferred and Income Fund, Inc.",
+   "ticker": "RNP",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.136,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-31",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.136",
+   "source_url": ""
+  },
+  {
    "company": "RenaissanceRe Holdings Ltd.",
    "ticker": "RNR",
    "exchange": "NYSE",
@@ -16711,6 +16651,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-09-30 $0.235",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Quality Income Realty Fund, Inc.",
+   "ticker": "RQI",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.09,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-31",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.09",
    "source_url": ""
   },
   {
@@ -16861,6 +16816,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-09-30 $0.145",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Infrastructure Fund, Inc.",
+   "ticker": "UTF",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.165,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-03-31",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.165",
    "source_url": ""
   },
   {
@@ -21049,21 +21019,6 @@
    "source_url": ""
   },
   {
-   "company": "Millrose Properties, Inc.",
-   "ticker": "MRP",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.79,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-15",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-15 $0.79",
-   "source_url": ""
-  },
-  {
    "company": "Neuberger Municipal Fund Inc.",
    "ticker": "NBH",
    "exchange": "NYSE American",
@@ -22111,6 +22066,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-15 $0.1875",
+   "source_url": ""
+  },
+  {
+   "company": "Millrose Properties, Inc.",
+   "ticker": "MRP",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.8,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.8",
    "source_url": ""
   },
   {
@@ -23797,21 +23767,6 @@
    "company": "Cohen & Steers Closed-End Opportunity Fund, Inc.",
    "ticker": "FOF",
    "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.087,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-29",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.087",
-   "source_url": ""
-  },
-  {
-   "company": "Cohen & Steers Closed-End Opportunity Fund, Inc.",
-   "ticker": "FOF",
-   "exchange": "NYSE",
    "security": "fund",
    "amount_per_share": 0.096,
    "currency": "USD",
@@ -23932,21 +23887,6 @@
    "company": "Cohen & Steers Total Return Realty Fund, Inc.",
    "ticker": "RFI",
    "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.08,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-29",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.08",
-   "source_url": ""
-  },
-  {
-   "company": "Cohen & Steers Total Return Realty Fund, Inc.",
-   "ticker": "RFI",
-   "exchange": "NYSE",
    "security": "fund",
    "amount_per_share": 0.08,
    "currency": "USD",
@@ -23956,21 +23896,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-29 $0.08",
-   "source_url": ""
-  },
-  {
-   "company": "Cohen & Steers Quality Income Realty Fund, Inc.",
-   "ticker": "RQI",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.09,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-29",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.09",
    "source_url": ""
   },
   {
@@ -24031,21 +23956,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-28 $0.3",
-   "source_url": ""
-  },
-  {
-   "company": "Cohen & Steers Infrastructure Fund, Inc.",
-   "ticker": "UTF",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.165,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-29",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.165",
    "source_url": ""
   },
   {
@@ -24271,6 +24181,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-29 $1.1",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Closed-End Opportunity Fund, Inc.",
+   "ticker": "FOF",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.087,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-30",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.087",
    "source_url": ""
   },
   {
@@ -24799,6 +24724,36 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Total Return Realty Fund, Inc.",
+   "ticker": "RFI",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.08,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-30",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.08",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers REIT and Preferred and Income Fund, Inc.",
+   "ticker": "RNP",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.136,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-30",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.136",
+   "source_url": ""
+  },
+  {
    "company": "Cohen & Steers REIT and Preferred and Income Fund, Inc.",
    "ticker": "RNP",
    "exchange": "NYSE",
@@ -24811,6 +24766,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-03-31 $0.136",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Quality Income Realty Fund, Inc.",
+   "ticker": "RQI",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.09,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-30",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.09",
    "source_url": ""
   },
   {
@@ -24886,6 +24856,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $0.145",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Infrastructure Fund, Inc.",
+   "ticker": "UTF",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.165,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-30",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.165",
    "source_url": ""
   },
   {
@@ -29902,21 +29887,6 @@
    "company": "Cohen & Steers Closed-End Opportunity Fund, Inc.",
    "ticker": "FOF",
    "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.087,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-05-29",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.087",
-   "source_url": ""
-  },
-  {
-   "company": "Cohen & Steers Closed-End Opportunity Fund, Inc.",
-   "ticker": "FOF",
-   "exchange": "NYSE",
    "security": "fund",
    "amount_per_share": 0.096,
    "currency": "USD",
@@ -30022,21 +29992,6 @@
    "company": "Cohen & Steers Total Return Realty Fund, Inc.",
    "ticker": "RFI",
    "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.08,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-05-29",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.08",
-   "source_url": ""
-  },
-  {
-   "company": "Cohen & Steers Total Return Realty Fund, Inc.",
-   "ticker": "RFI",
-   "exchange": "NYSE",
    "security": "fund",
    "amount_per_share": 0.08,
    "currency": "USD",
@@ -30046,21 +30001,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-29 $0.08",
-   "source_url": ""
-  },
-  {
-   "company": "Cohen & Steers Quality Income Realty Fund, Inc.",
-   "ticker": "RQI",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.09,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-05-29",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.09",
    "source_url": ""
   },
   {
@@ -30106,21 +30046,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-29 $0.5",
-   "source_url": ""
-  },
-  {
-   "company": "Cohen & Steers Infrastructure Fund, Inc.",
-   "ticker": "UTF",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.165,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-05-29",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.165",
    "source_url": ""
   },
   {
@@ -30196,6 +30121,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $0.13",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Closed-End Opportunity Fund, Inc.",
+   "ticker": "FOF",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.087,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-05-30",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.087",
    "source_url": ""
   },
   {
@@ -30529,6 +30469,36 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Total Return Realty Fund, Inc.",
+   "ticker": "RFI",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.08,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-05-30",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.08",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers REIT and Preferred and Income Fund, Inc.",
+   "ticker": "RNP",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.136,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-05-30",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.136",
+   "source_url": ""
+  },
+  {
    "company": "Cohen & Steers REIT and Preferred and Income Fund, Inc.",
    "ticker": "RNP",
    "exchange": "NYSE",
@@ -30541,6 +30511,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-03-31 $0.136",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Quality Income Realty Fund, Inc.",
+   "ticker": "RQI",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.09,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-05-30",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.09",
    "source_url": ""
   },
   {
@@ -30571,6 +30556,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $0.145",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Infrastructure Fund, Inc.",
+   "ticker": "UTF",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.165,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-05-30",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.165",
    "source_url": ""
   },
   {
@@ -38107,21 +38107,6 @@
    "company": "Cohen & Steers Closed-End Opportunity Fund, Inc.",
    "ticker": "FOF",
    "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.087,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-06-28",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.087",
-   "source_url": ""
-  },
-  {
-   "company": "Cohen & Steers Closed-End Opportunity Fund, Inc.",
-   "ticker": "FOF",
-   "exchange": "NYSE",
    "security": "fund",
    "amount_per_share": 0.096,
    "currency": "USD",
@@ -38332,21 +38317,6 @@
    "company": "Cohen & Steers Total Return Realty Fund, Inc.",
    "ticker": "RFI",
    "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.08,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-06-28",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.08",
-   "source_url": ""
-  },
-  {
-   "company": "Cohen & Steers Total Return Realty Fund, Inc.",
-   "ticker": "RFI",
-   "exchange": "NYSE",
    "security": "fund",
    "amount_per_share": 0.08,
    "currency": "USD",
@@ -38356,21 +38326,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-29 $0.08",
-   "source_url": ""
-  },
-  {
-   "company": "Cohen & Steers Quality Income Realty Fund, Inc.",
-   "ticker": "RQI",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.09,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-06-28",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.09",
    "source_url": ""
   },
   {
@@ -38431,21 +38386,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-29 $0.5",
-   "source_url": ""
-  },
-  {
-   "company": "Cohen & Steers Infrastructure Fund, Inc.",
-   "ticker": "UTF",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.165,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-06-28",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.165",
    "source_url": ""
   },
   {
@@ -38581,6 +38521,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-29 $0.43",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Closed-End Opportunity Fund, Inc.",
+   "ticker": "FOF",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.087,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-29",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.087",
    "source_url": ""
   },
   {
@@ -39004,6 +38959,21 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Total Return Realty Fund, Inc.",
+   "ticker": "RFI",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.08,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-29",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.08",
+   "source_url": ""
+  },
+  {
    "company": "Royce Micro-Cap Trust, Inc.",
    "ticker": "RMT",
    "exchange": "NYSE",
@@ -39022,6 +38992,21 @@
    "company": "Cohen & Steers REIT and Preferred and Income Fund, Inc.",
    "ticker": "RNP",
    "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.136,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-29",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.136",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers REIT and Preferred and Income Fund, Inc.",
+   "ticker": "RNP",
+   "exchange": "NYSE",
    "security": "fund",
    "amount_per_share": 0.136,
    "currency": "USD",
@@ -39031,6 +39016,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-03-31 $0.136",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Quality Income Realty Fund, Inc.",
+   "ticker": "RQI",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.09,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-29",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.09",
    "source_url": ""
   },
   {
@@ -39121,6 +39121,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $0.145",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Infrastructure Fund, Inc.",
+   "ticker": "UTF",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.165,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-06-29",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.165",
    "source_url": ""
   },
   {
@@ -44119,21 +44134,6 @@
    "source_url": ""
   },
   {
-   "company": "Millrose Properties, Inc.",
-   "ticker": "MRP",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.79,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-15",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-15 $0.79",
-   "source_url": ""
-  },
-  {
    "company": "NewLake Capital Partners, Inc.",
    "ticker": "NLCP",
    "exchange": "OTC",
@@ -45121,6 +45121,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-15 $0.1875",
+   "source_url": ""
+  },
+  {
+   "company": "Millrose Properties, Inc.",
+   "ticker": "MRP",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.8,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-16",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.8",
    "source_url": ""
   },
   {
@@ -46717,21 +46732,6 @@
    "company": "Cohen & Steers Closed-End Opportunity Fund, Inc.",
    "ticker": "FOF",
    "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.087,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-28",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.087",
-   "source_url": ""
-  },
-  {
-   "company": "Cohen & Steers Closed-End Opportunity Fund, Inc.",
-   "ticker": "FOF",
-   "exchange": "NYSE",
    "security": "fund",
    "amount_per_share": 0.096,
    "currency": "USD",
@@ -46867,21 +46867,6 @@
    "company": "Cohen & Steers Total Return Realty Fund, Inc.",
    "ticker": "RFI",
    "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.08,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-28",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.08",
-   "source_url": ""
-  },
-  {
-   "company": "Cohen & Steers Total Return Realty Fund, Inc.",
-   "ticker": "RFI",
-   "exchange": "NYSE",
    "security": "fund",
    "amount_per_share": 0.08,
    "currency": "USD",
@@ -46891,21 +46876,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-29 $0.08",
-   "source_url": ""
-  },
-  {
-   "company": "Cohen & Steers Quality Income Realty Fund, Inc.",
-   "ticker": "RQI",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.09,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-28",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.09",
    "source_url": ""
   },
   {
@@ -46981,21 +46951,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-28 $0.7",
-   "source_url": ""
-  },
-  {
-   "company": "Cohen & Steers Infrastructure Fund, Inc.",
-   "ticker": "UTF",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.165,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-28",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.165",
    "source_url": ""
   },
   {
@@ -47101,6 +47056,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $0.13",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Closed-End Opportunity Fund, Inc.",
+   "ticker": "FOF",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.087,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-29",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.087",
    "source_url": ""
   },
   {
@@ -47434,6 +47404,36 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Total Return Realty Fund, Inc.",
+   "ticker": "RFI",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.08,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-29",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.08",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers REIT and Preferred and Income Fund, Inc.",
+   "ticker": "RNP",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.136,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-29",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.136",
+   "source_url": ""
+  },
+  {
    "company": "Cohen & Steers REIT and Preferred and Income Fund, Inc.",
    "ticker": "RNP",
    "exchange": "NYSE",
@@ -47446,6 +47446,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-03-31 $0.136",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Quality Income Realty Fund, Inc.",
+   "ticker": "RQI",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.09,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-29",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.09",
    "source_url": ""
   },
   {
@@ -47491,6 +47506,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $0.145",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Infrastructure Fund, Inc.",
+   "ticker": "UTF",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.165,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-29",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.165",
    "source_url": ""
   },
   {
@@ -52597,21 +52627,6 @@
    "company": "Cohen & Steers Closed-End Opportunity Fund, Inc.",
    "ticker": "FOF",
    "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.087,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-08-27",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.087",
-   "source_url": ""
-  },
-  {
-   "company": "Cohen & Steers Closed-End Opportunity Fund, Inc.",
-   "ticker": "FOF",
-   "exchange": "NYSE",
    "security": "fund",
    "amount_per_share": 0.096,
    "currency": "USD",
@@ -52882,21 +52897,6 @@
    "company": "Cohen & Steers Total Return Realty Fund, Inc.",
    "ticker": "RFI",
    "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.08,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-08-27",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.08",
-   "source_url": ""
-  },
-  {
-   "company": "Cohen & Steers Total Return Realty Fund, Inc.",
-   "ticker": "RFI",
-   "exchange": "NYSE",
    "security": "fund",
    "amount_per_share": 0.08,
    "currency": "USD",
@@ -52906,21 +52906,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-29 $0.08",
-   "source_url": ""
-  },
-  {
-   "company": "Cohen & Steers Quality Income Realty Fund, Inc.",
-   "ticker": "RQI",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.09,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-08-27",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.09",
    "source_url": ""
   },
   {
@@ -53029,21 +53014,6 @@
    "source_url": ""
   },
   {
-   "company": "Cohen & Steers Infrastructure Fund, Inc.",
-   "ticker": "UTF",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.165,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-08-27",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.165",
-   "source_url": ""
-  },
-  {
    "company": "Bristow Group Inc.",
    "ticker": "VTOL",
    "exchange": "NYSE",
@@ -53146,6 +53116,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $0.13",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Closed-End Opportunity Fund, Inc.",
+   "ticker": "FOF",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.087,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-08-28",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.087",
    "source_url": ""
   },
   {
@@ -53479,6 +53464,36 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Total Return Realty Fund, Inc.",
+   "ticker": "RFI",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.08,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-08-28",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.08",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers REIT and Preferred and Income Fund, Inc.",
+   "ticker": "RNP",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.136,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-08-28",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.136",
+   "source_url": ""
+  },
+  {
    "company": "Cohen & Steers REIT and Preferred and Income Fund, Inc.",
    "ticker": "RNP",
    "exchange": "NYSE",
@@ -53491,6 +53506,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-03-31 $0.136",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Quality Income Realty Fund, Inc.",
+   "ticker": "RQI",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.09,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-08-28",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.09",
    "source_url": ""
   },
   {
@@ -53521,6 +53551,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $0.145",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Infrastructure Fund, Inc.",
+   "ticker": "UTF",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.165,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-08-28",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.165",
    "source_url": ""
   },
   {
@@ -60922,21 +60967,6 @@
    "company": "Cohen & Steers Closed-End Opportunity Fund, Inc.",
    "ticker": "FOF",
    "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.087,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-09-26",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.087",
-   "source_url": ""
-  },
-  {
-   "company": "Cohen & Steers Closed-End Opportunity Fund, Inc.",
-   "ticker": "FOF",
-   "exchange": "NYSE",
    "security": "fund",
    "amount_per_share": 0.096,
    "currency": "USD",
@@ -61057,21 +61087,6 @@
    "company": "Cohen & Steers Total Return Realty Fund, Inc.",
    "ticker": "RFI",
    "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.08,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-09-26",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.08",
-   "source_url": ""
-  },
-  {
-   "company": "Cohen & Steers Total Return Realty Fund, Inc.",
-   "ticker": "RFI",
-   "exchange": "NYSE",
    "security": "fund",
    "amount_per_share": 0.08,
    "currency": "USD",
@@ -61081,21 +61096,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-29 $0.08",
-   "source_url": ""
-  },
-  {
-   "company": "Cohen & Steers Quality Income Realty Fund, Inc.",
-   "ticker": "RQI",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.09,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-09-26",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.09",
    "source_url": ""
   },
   {
@@ -61141,21 +61141,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-29 $0.5",
-   "source_url": ""
-  },
-  {
-   "company": "Cohen & Steers Infrastructure Fund, Inc.",
-   "ticker": "UTF",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.165,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-09-26",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.165",
    "source_url": ""
   },
   {
@@ -61306,6 +61291,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-28 $0.44",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Closed-End Opportunity Fund, Inc.",
+   "ticker": "FOF",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.087,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-27",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.087",
    "source_url": ""
   },
   {
@@ -61729,6 +61729,36 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Total Return Realty Fund, Inc.",
+   "ticker": "RFI",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.08,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-27",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.08",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers REIT and Preferred and Income Fund, Inc.",
+   "ticker": "RNP",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.136,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-27",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.136",
+   "source_url": ""
+  },
+  {
    "company": "Cohen & Steers REIT and Preferred and Income Fund, Inc.",
    "ticker": "RNP",
    "exchange": "NYSE",
@@ -61741,6 +61771,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-03-31 $0.136",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Quality Income Realty Fund, Inc.",
+   "ticker": "RQI",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.09,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-27",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.09",
    "source_url": ""
   },
   {
@@ -61786,6 +61831,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $0.145",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Infrastructure Fund, Inc.",
+   "ticker": "UTF",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.165,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-27",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.165",
    "source_url": ""
   },
   {
@@ -66964,21 +67024,6 @@
    "source_url": ""
   },
   {
-   "company": "Millrose Properties, Inc.",
-   "ticker": "MRP",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.79,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-14",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-15 $0.79",
-   "source_url": ""
-  },
-  {
    "company": "NewLake Capital Partners, Inc.",
    "ticker": "NLCP",
    "exchange": "OTC",
@@ -67966,6 +68011,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-15 $0.1875",
+   "source_url": ""
+  },
+  {
+   "company": "Millrose Properties, Inc.",
+   "ticker": "MRP",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.8,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-15 $0.8",
    "source_url": ""
   },
   {
@@ -69412,21 +69472,6 @@
    "company": "Cohen & Steers Closed-End Opportunity Fund, Inc.",
    "ticker": "FOF",
    "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.087,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-26",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.087",
-   "source_url": ""
-  },
-  {
-   "company": "Cohen & Steers Closed-End Opportunity Fund, Inc.",
-   "ticker": "FOF",
-   "exchange": "NYSE",
    "security": "fund",
    "amount_per_share": 0.096,
    "currency": "USD",
@@ -69532,21 +69577,6 @@
    "company": "Cohen & Steers Total Return Realty Fund, Inc.",
    "ticker": "RFI",
    "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.08,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-26",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.08",
-   "source_url": ""
-  },
-  {
-   "company": "Cohen & Steers Total Return Realty Fund, Inc.",
-   "ticker": "RFI",
-   "exchange": "NYSE",
    "security": "fund",
    "amount_per_share": 0.08,
    "currency": "USD",
@@ -69556,21 +69586,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-29 $0.08",
-   "source_url": ""
-  },
-  {
-   "company": "Cohen & Steers Quality Income Realty Fund, Inc.",
-   "ticker": "RQI",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.09,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-26",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.09",
    "source_url": ""
   },
   {
@@ -69631,21 +69646,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-27 $0.05",
-   "source_url": ""
-  },
-  {
-   "company": "Cohen & Steers Infrastructure Fund, Inc.",
-   "ticker": "UTF",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.165,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-26",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.165",
    "source_url": ""
   },
   {
@@ -69826,6 +69826,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $0.13",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Closed-End Opportunity Fund, Inc.",
+   "ticker": "FOF",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.087,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-27",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.087",
    "source_url": ""
   },
   {
@@ -70174,6 +70189,36 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Total Return Realty Fund, Inc.",
+   "ticker": "RFI",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.08,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-27",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.08",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers REIT and Preferred and Income Fund, Inc.",
+   "ticker": "RNP",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.136,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-27",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.136",
+   "source_url": ""
+  },
+  {
    "company": "Cohen & Steers REIT and Preferred and Income Fund, Inc.",
    "ticker": "RNP",
    "exchange": "NYSE",
@@ -70201,6 +70246,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-28 $0.91",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Quality Income Realty Fund, Inc.",
+   "ticker": "RQI",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.09,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-27",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.09",
    "source_url": ""
   },
   {
@@ -70261,6 +70321,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $0.145",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Infrastructure Fund, Inc.",
+   "ticker": "UTF",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.165,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-27",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.165",
    "source_url": ""
   },
   {
@@ -75367,21 +75442,6 @@
    "company": "Cohen & Steers Closed-End Opportunity Fund, Inc.",
    "ticker": "FOF",
    "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.087,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-11-25",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.087",
-   "source_url": ""
-  },
-  {
-   "company": "Cohen & Steers Closed-End Opportunity Fund, Inc.",
-   "ticker": "FOF",
-   "exchange": "NYSE",
    "security": "fund",
    "amount_per_share": 0.096,
    "currency": "USD",
@@ -75487,21 +75547,6 @@
    "company": "Cohen & Steers Total Return Realty Fund, Inc.",
    "ticker": "RFI",
    "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.08,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-11-25",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.08",
-   "source_url": ""
-  },
-  {
-   "company": "Cohen & Steers Total Return Realty Fund, Inc.",
-   "ticker": "RFI",
-   "exchange": "NYSE",
    "security": "fund",
    "amount_per_share": 0.08,
    "currency": "USD",
@@ -75511,21 +75556,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-29 $0.08",
-   "source_url": ""
-  },
-  {
-   "company": "Cohen & Steers Quality Income Realty Fund, Inc.",
-   "ticker": "RQI",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.09,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-11-25",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.09",
    "source_url": ""
   },
   {
@@ -75571,21 +75601,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-29 $0.5",
-   "source_url": ""
-  },
-  {
-   "company": "Cohen & Steers Infrastructure Fund, Inc.",
-   "ticker": "UTF",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.165,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-11-25",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-30 $0.165",
    "source_url": ""
   },
   {
@@ -75766,6 +75781,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-27 $0.26",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Closed-End Opportunity Fund, Inc.",
+   "ticker": "FOF",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.087,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-11-26",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.087",
    "source_url": ""
   },
   {
@@ -76249,6 +76279,36 @@
    "source_url": ""
   },
   {
+   "company": "Cohen & Steers Total Return Realty Fund, Inc.",
+   "ticker": "RFI",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.08,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-11-26",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.08",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers REIT and Preferred and Income Fund, Inc.",
+   "ticker": "RNP",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.136,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-11-26",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.136",
+   "source_url": ""
+  },
+  {
    "company": "Cohen & Steers REIT and Preferred and Income Fund, Inc.",
    "ticker": "RNP",
    "exchange": "NYSE",
@@ -76261,6 +76321,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-03-31 $0.136",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Quality Income Realty Fund, Inc.",
+   "ticker": "RQI",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.09,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-11-26",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.09",
    "source_url": ""
   },
   {
@@ -76351,6 +76426,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $0.145",
+   "source_url": ""
+  },
+  {
+   "company": "Cohen & Steers Infrastructure Fund, Inc.",
+   "ticker": "UTF",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.165,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-11-26",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.165",
    "source_url": ""
   },
   {
