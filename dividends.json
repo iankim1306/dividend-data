@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23 21:17",
+ "updatedAt": "2026-12-24 00:17",
  "source": "company press releases via GNW/PRN newswires",
  "items": [
   {
@@ -75591,6 +75591,21 @@
    "collected_at": "2026-12-02 06:17"
   },
   {
+   "company": "Hull Tactical US ETF",
+   "exchange": null,
+   "ticker": "HTUS",
+   "security": "fund",
+   "amount_per_share": 2.88,
+   "currency": "USD",
+   "record_date": "2026-12-28",
+   "payable_date": "2026-12-31",
+   "frequency": null,
+   "us_listed": false,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/hull-tactical-us-etf-announces-estimated-2026-capital-gains-distribution-302973962.html",
+   "collected_at": "2026-12-24 00:17"
+  },
+  {
    "company": "INSTALLED BUILDING PRODUCTS, INC.",
    "exchange": "NYSE",
    "ticker": "IBP",
@@ -84786,5 +84801,5 @@
    "collected_at": "2026-11-06 09:37"
   }
  ],
- "count": 5673
+ "count": 5674
 }

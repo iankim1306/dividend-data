@@ -1,23 +1,8 @@
 {
- "updatedAt": "2026-12-23 21:17",
+ "updatedAt": "2026-12-24 00:17",
  "note": "Estimated from each company's own confirmed declaration history. Amounts = most recent declared amount. Not declarations.",
- "count": 5582,
+ "count": 5580,
  "items": [
-  {
-   "company": "JLL Income Property Trust",
-   "ticker": "ZIPTAX",
-   "exchange": "NASDAQ",
-   "security": "common",
-   "amount_per_share": 0.0525,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2026-12-24",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-24 $0.0525",
-   "source_url": ""
-  },
   {
    "company": "Gaming and Leisure Properties, Inc.",
    "ticker": "GLPI",
@@ -2806,21 +2791,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-07-31 $1.90352",
-   "source_url": ""
-  },
-  {
-   "company": "The Toro Company",
-   "ticker": "TTC",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.39,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-29",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-05-01 $0.39",
    "source_url": ""
   },
   {
@@ -24826,21 +24796,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-03-31 $0.17",
-   "source_url": ""
-  },
-  {
-   "company": "The Toro Company",
-   "ticker": "TTC",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.39,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-30",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-05-01 $0.39",
    "source_url": ""
   },
   {
@@ -48094,21 +48049,6 @@
    "source_url": ""
   },
   {
-   "company": "The Toro Company",
-   "ticker": "TTC",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.39,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-30",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-05-01 $0.39",
-   "source_url": ""
-  },
-  {
    "company": "Veralto",
    "ticker": "VLTO",
    "exchange": "NYSE",
@@ -71014,21 +70954,6 @@
    "source_url": ""
   },
   {
-   "company": "The Toro Company",
-   "ticker": "TTC",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.39,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-29",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-05-01 $0.39",
-   "source_url": ""
-  },
-  {
    "company": "Veralto",
    "ticker": "VLTO",
    "exchange": "NYSE",
@@ -83164,6 +83089,21 @@
    "source_url": ""
   },
   {
+   "company": "JLL Income Property Trust",
+   "ticker": "ZIPTAX",
+   "exchange": "NASDAQ",
+   "security": "common",
+   "amount_per_share": 0.0525,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-19",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-11-24 $0.0525",
+   "source_url": ""
+  },
+  {
    "company": "Analog Devices, Inc.",
    "ticker": "ADI",
    "exchange": "Nasdaq",
@@ -83731,6 +83671,36 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-02-26 $0.165",
+   "source_url": ""
+  },
+  {
+   "company": "Janus Living, Inc.",
+   "ticker": "JAN",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.0475,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-24",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-29 $0.0475",
+   "source_url": ""
+  },
+  {
+   "company": "Sabine Royalty Trust",
+   "ticker": "SBR",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.42394,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-24",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-29 $0.42394",
    "source_url": ""
   }
  ]
