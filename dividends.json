@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24 06:17",
+ "updatedAt": "2026-12-24 09:33",
  "source": "company press releases via GNW/PRN newswires",
  "items": [
   {
@@ -480,6 +480,21 @@
    "wire": "EDGAR",
    "source_url": "https://www.sec.gov/Archives/edgar/data/52827/000005282726000099/ryn-20260630.htm",
    "collected_at": "2026-08-15 09:37"
+  },
+  {
+   "company": "Goosehead Insurance, Inc.",
+   "exchange": "Nasdaq",
+   "ticker": "GSHD",
+   "security": "common",
+   "amount_per_share": 5.91,
+   "currency": "USD",
+   "record_date": "2025-01-21",
+   "payable_date": "2025-01-31",
+   "frequency": "special",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1726978/000172697826000101/gshd-20260930.htm",
+   "collected_at": "2026-12-24 09:31"
   },
   {
    "company": "SPDR S&P 500 ETF Trust",
@@ -59757,6 +59772,21 @@
    "collected_at": "2026-10-23 09:19"
   },
   {
+   "company": "Gouverneur Bancorp, Inc.",
+   "exchange": "OTC",
+   "ticker": "GOVB",
+   "security": "common",
+   "amount_per_share": 0.1,
+   "currency": "USD",
+   "record_date": "2026-11-02",
+   "payable_date": "2026-11-16",
+   "frequency": "semiannual",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1978811/000110465926140589/govb-20260930x10k.htm",
+   "collected_at": "2026-12-24 09:33"
+  },
+  {
    "company": "Home Federal Bancorp, Inc. of Louisiana",
    "exchange": "NASDAQ",
    "ticker": "HFBL",
@@ -79956,6 +79986,21 @@
    "collected_at": "2026-10-17 06:17"
   },
   {
+   "company": "Braemar Hotels & Resorts Inc.",
+   "exchange": "NYSE",
+   "ticker": "BHR",
+   "security": "common",
+   "amount_per_share": 0.01,
+   "currency": "USD",
+   "record_date": "2027-01-04",
+   "payable_date": "2027-01-15",
+   "frequency": "monthly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1574085/000157408526000199/ex991declarationofcsdivide.htm",
+   "collected_at": "2026-12-24 09:30"
+  },
+  {
    "company": "Broadstone Net Lease, Inc.",
    "exchange": "NYSE",
    "ticker": "BNL",
@@ -80044,6 +80089,36 @@
    "wire": "PRN",
    "source_url": "https://www.prnewswire.com/news-releases/cardinal-health-board-of-directors-approves-quarterly-dividend-302936942.html",
    "collected_at": "2026-11-12 09:17"
+  },
+  {
+   "company": "Cadiz Inc.",
+   "exchange": "NASDAQ",
+   "ticker": "CDZIP",
+   "security": "preferred",
+   "amount_per_share": 550.0,
+   "currency": "USD",
+   "record_date": "2027-01-04",
+   "payable_date": "2027-01-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/cadiz-inc-declares-quarterly-dividend-for-q4-2026-on-series-a-cumulative-perpetual-preferred-stock-302974555.html",
+   "collected_at": "2026-12-24 09:17"
+  },
+  {
+   "company": "Cadiz Inc.",
+   "exchange": "NASDAQ",
+   "ticker": "CDZIP",
+   "security": "preferred",
+   "amount_per_share": 0.55,
+   "currency": "USD",
+   "record_date": "2027-01-04",
+   "payable_date": "2027-01-15",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/cadiz-inc-declares-quarterly-dividend-for-q4-2026-on-series-a-cumulative-perpetual-preferred-stock-302974555.html",
+   "collected_at": "2026-12-24 09:17"
   },
   {
    "company": "Charter Communications, Inc.",
@@ -81876,6 +81951,21 @@
    "collected_at": "2026-12-19 06:17"
   },
   {
+   "company": "Lazard Global Total Return and Income Fund, Inc.",
+   "exchange": "NYSE",
+   "ticker": "LGI",
+   "security": "common",
+   "amount_per_share": 0.1534,
+   "currency": "USD",
+   "record_date": "2027-01-11",
+   "payable_date": "2027-01-22",
+   "frequency": "monthly",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/lazard-global-total-return-and-income-fund-declares-monthly-distribution-and-issues-estimated-sources-of-the-distribution-announced-in-november-302974610.html",
+   "collected_at": "2026-12-24 09:17"
+  },
+  {
    "company": "Bank of America",
    "exchange": "NYSE",
    "ticker": "BAC",
@@ -83631,6 +83721,21 @@
    "collected_at": "2026-12-12 00:17"
   },
   {
+   "company": "Braemar Hotels & Resorts Inc.",
+   "exchange": "NYSE",
+   "ticker": "BHR",
+   "security": "common",
+   "amount_per_share": 0.01,
+   "currency": "USD",
+   "record_date": "2027-01-29",
+   "payable_date": "2027-02-16",
+   "frequency": "monthly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1574085/000157408526000199/ex991declarationofcsdivide.htm",
+   "collected_at": "2026-12-24 09:30"
+  },
+  {
    "company": "Hormel Foods Corporation",
    "exchange": "NYSE",
    "ticker": "HRL",
@@ -84516,6 +84621,21 @@
    "collected_at": "2026-11-04 09:17"
   },
   {
+   "company": "Braemar Hotels & Resorts Inc.",
+   "exchange": "NYSE",
+   "ticker": "BHR",
+   "security": "common",
+   "amount_per_share": 0.01,
+   "currency": "USD",
+   "record_date": "2027-02-26",
+   "payable_date": "2027-03-15",
+   "frequency": "monthly",
+   "us_listed": true,
+   "wire": "EDGAR",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1574085/000157408526000199/ex991declarationofcsdivide.htm",
+   "collected_at": "2026-12-24 09:30"
+  },
+  {
    "company": "Main Street Capital Corporation",
    "exchange": "NYSE",
    "ticker": "MAIN",
@@ -84801,5 +84921,5 @@
    "collected_at": "2026-11-06 09:37"
   }
  ],
- "count": 5674
+ "count": 5682
 }
