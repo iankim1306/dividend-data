@@ -1,22 +1,7 @@
 {
- "updatedAt": "2026-12-25 00:17",
+ "updatedAt": "2026-12-25 03:17",
  "source": "company press releases via GNW/PRN newswires",
  "items": [
-  {
-   "company": "SPDR Portfolio S&P 500 High Dividend ETF",
-   "exchange": "NYSE ARCA",
-   "ticker": "SPYD",
-   "security": "fund",
-   "amount_per_share": 0.54677,
-   "currency": "USD",
-   "record_date": "2024-12-20",
-   "payable_date": "2024-12-24",
-   "frequency": "Quarterly",
-   "us_listed": true,
-   "wire": "AGG:stockanalysis",
-   "source_url": "https://stockanalysis.com/etf/spyd/dividend/",
-   "collected_at": "2026-08-18T15:26:35+09:00"
-  },
   {
    "company": "Golub Capital BDC, Inc.",
    "exchange": "Nasdaq",
@@ -78109,6 +78094,21 @@
    "wire": "EDGAR",
    "source_url": "https://www.sec.gov/Archives/edgar/data/759944/000075994426000213/cfg-20260930.htm",
    "collected_at": "2026-10-29 09:30"
+  },
+  {
+   "company": "Centerspace",
+   "exchange": "NYSE",
+   "ticker": "CSR",
+   "security": "common",
+   "amount_per_share": 0.004,
+   "currency": "USD",
+   "record_date": "2027-01-04",
+   "payable_date": "2027-01-06",
+   "frequency": "special",
+   "us_listed": true,
+   "wire": "PRN",
+   "source_url": "https://www.prnewswire.com/news-releases/centerspace-announces-anticipated-closing-date-of-merger-with-independence-realty-trust-declares-dividend-in-connection-with-pending-merger-302974896.html",
+   "collected_at": "2026-12-25 03:17"
   },
   {
    "company": "HP Inc.",
