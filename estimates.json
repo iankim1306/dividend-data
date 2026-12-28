@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-29 03:17",
+ "updatedAt": "2026-12-29 06:17",
  "note": "Estimated from each company's own confirmed declaration history. Amounts = most recent declared amount. Not declarations.",
- "count": 5672,
+ "count": 5663,
  "items": [
   {
    "company": "abrdn Global Infrastructure Income Fund",
@@ -1021,21 +1021,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-10-15 $0.5",
-   "source_url": ""
-  },
-  {
-   "company": "AllianceBernstein National Municipal Income Fund, Inc.",
-   "ticker": "AFB",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.05018,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-14",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-16 $0.05018",
    "source_url": ""
   },
   {
@@ -4531,21 +4516,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-13 $0.48",
-   "source_url": ""
-  },
-  {
-   "company": "AllianceBernstein National Municipal Income Fund, Inc.",
-   "ticker": "AFB",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.05018,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-02-13",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-16 $0.05018",
    "source_url": ""
   },
   {
@@ -11101,21 +11071,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-14 $0.05",
-   "source_url": ""
-  },
-  {
-   "company": "AllianceBernstein National Municipal Income Fund, Inc.",
-   "ticker": "AFB",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.05018,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-03-15",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-16 $0.05018",
    "source_url": ""
   },
   {
@@ -19909,21 +19864,6 @@
    "source_url": ""
   },
   {
-   "company": "AllianceBernstein National Municipal Income Fund, Inc.",
-   "ticker": "AFB",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.05018,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-04-14",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-16 $0.05018",
-   "source_url": ""
-  },
-  {
    "company": "Boardwalk REIT",
    "ticker": "BEI.UN",
    "exchange": "TSX",
@@ -22576,6 +22516,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-22 $0.34",
+   "source_url": ""
+  },
+  {
+   "company": "AllianceBernstein National Municipal Income Fund, Inc.",
+   "ticker": "AFB",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.067,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-23",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-22 $0.067",
    "source_url": ""
   },
   {
@@ -26191,21 +26146,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-02-12 $1.71",
-   "source_url": ""
-  },
-  {
-   "company": "AllianceBernstein National Municipal Income Fund, Inc.",
-   "ticker": "AFB",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.05018,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-05-14",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-16 $0.05018",
    "source_url": ""
   },
   {
@@ -33796,21 +33736,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-06-12 $0.0625",
-   "source_url": ""
-  },
-  {
-   "company": "AllianceBernstein National Municipal Income Fund, Inc.",
-   "ticker": "AFB",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.05018,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-06-13",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-16 $0.05018",
    "source_url": ""
   },
   {
@@ -42844,21 +42769,6 @@
    "source_url": ""
   },
   {
-   "company": "AllianceBernstein National Municipal Income Fund, Inc.",
-   "ticker": "AFB",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.05018,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-07-13",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-16 $0.05018",
-   "source_url": ""
-  },
-  {
    "company": "Boardwalk REIT",
    "ticker": "BEI.UN",
    "exchange": "TSX",
@@ -45616,6 +45526,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-22 $0.34",
+   "source_url": ""
+  },
+  {
+   "company": "AllianceBernstein National Municipal Income Fund, Inc.",
+   "ticker": "AFB",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.067,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-23",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-22 $0.067",
    "source_url": ""
   },
   {
@@ -49051,21 +48976,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-11 $0.42",
-   "source_url": ""
-  },
-  {
-   "company": "AllianceBernstein National Municipal Income Fund, Inc.",
-   "ticker": "AFB",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.05018,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-08-12",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-16 $0.05018",
    "source_url": ""
   },
   {
@@ -56776,21 +56686,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-11 $0.46",
-   "source_url": ""
-  },
-  {
-   "company": "AllianceBernstein National Municipal Income Fund, Inc.",
-   "ticker": "AFB",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.05018,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-09-11",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-16 $0.05018",
    "source_url": ""
   },
   {
@@ -65629,21 +65524,6 @@
    "source_url": ""
   },
   {
-   "company": "AllianceBernstein National Municipal Income Fund, Inc.",
-   "ticker": "AFB",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.05018,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-10-11",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-16 $0.05018",
-   "source_url": ""
-  },
-  {
    "company": "Boardwalk REIT",
    "ticker": "BEI.UN",
    "exchange": "TSX",
@@ -68476,6 +68356,21 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-22 $0.34",
+   "source_url": ""
+  },
+  {
+   "company": "AllianceBernstein National Municipal Income Fund, Inc.",
+   "ticker": "AFB",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.067,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-10-22",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-22 $0.067",
    "source_url": ""
   },
   {
@@ -71866,21 +71761,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-11-10 $0.25",
-   "source_url": ""
-  },
-  {
-   "company": "AllianceBernstein National Municipal Income Fund, Inc.",
-   "ticker": "AFB",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.05018,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-11-10",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-16 $0.05018",
    "source_url": ""
   },
   {
@@ -79366,21 +79246,6 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-10 $0.05",
-   "source_url": ""
-  },
-  {
-   "company": "AllianceBernstein National Municipal Income Fund, Inc.",
-   "ticker": "AFB",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.05018,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-12-10",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-16 $0.05018",
    "source_url": ""
   },
   {
