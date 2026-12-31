@@ -1,7 +1,7 @@
 {
- "updatedAt": "2027-01-01 03:17",
+ "updatedAt": "2027-01-01 06:17",
  "note": "Estimated from each company's own confirmed declaration history. Amounts = most recent declared amount. Not declarations.",
- "count": 5750,
+ "count": 5758,
  "items": [
   {
    "company": "AVNET, INC.",
@@ -16099,6 +16099,21 @@
    "source_url": ""
   },
   {
+   "company": "John Hancock Financial Opportunities Fund",
+   "ticker": "BTO",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.65,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-01",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.65",
+   "source_url": ""
+  },
+  {
    "company": "CBL Properties",
    "ticker": "CBL",
    "exchange": "NYSE",
@@ -16379,6 +16394,21 @@
    "payable_date": "2027-04-01",
    "frequency": "quarterly",
    "us_listed": false,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.25",
+   "source_url": ""
+  },
+  {
+   "company": "John Hancock Diversified Income Fund",
+   "ticker": "HEQ",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.25,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-04-01",
+   "frequency": "quarterly",
+   "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $0.25",
    "source_url": ""
@@ -39094,6 +39124,21 @@
    "source_url": ""
   },
   {
+   "company": "John Hancock Financial Opportunities Fund",
+   "ticker": "BTO",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.65,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-01",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.65",
+   "source_url": ""
+  },
+  {
    "company": "CBL Properties",
    "ticker": "CBL",
    "exchange": "NYSE",
@@ -39419,6 +39464,21 @@
    "payable_date": "2027-07-01",
    "frequency": "quarterly",
    "us_listed": false,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.25",
+   "source_url": ""
+  },
+  {
+   "company": "John Hancock Diversified Income Fund",
+   "ticker": "HEQ",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.25,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-07-01",
+   "frequency": "quarterly",
+   "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $0.25",
    "source_url": ""
@@ -62014,6 +62074,21 @@
    "source_url": ""
   },
   {
+   "company": "John Hancock Financial Opportunities Fund",
+   "ticker": "BTO",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.65,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-30",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.65",
+   "source_url": ""
+  },
+  {
    "company": "CBL Properties",
    "ticker": "CBL",
    "exchange": "NYSE",
@@ -62294,6 +62369,21 @@
    "payable_date": "2027-09-30",
    "frequency": "quarterly",
    "us_listed": false,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.25",
+   "source_url": ""
+  },
+  {
+   "company": "John Hancock Diversified Income Fund",
+   "ticker": "HEQ",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.25,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-09-30",
+   "frequency": "quarterly",
+   "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $0.25",
    "source_url": ""
@@ -84964,6 +85054,21 @@
    "source_url": ""
   },
   {
+   "company": "John Hancock Financial Opportunities Fund",
+   "ticker": "BTO",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.65,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-30",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.65",
+   "source_url": ""
+  },
+  {
    "company": "CBL Properties",
    "ticker": "CBL",
    "exchange": "NYSE",
@@ -85304,6 +85409,21 @@
    "payable_date": "2027-12-30",
    "frequency": "quarterly",
    "us_listed": false,
+   "status": "estimated",
+   "basis": "last confirmed 2026-12-31 $0.25",
+   "source_url": ""
+  },
+  {
+   "company": "John Hancock Diversified Income Fund",
+   "ticker": "HEQ",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.25,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-30",
+   "frequency": "quarterly",
+   "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2026-12-31 $0.25",
    "source_url": ""
