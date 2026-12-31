@@ -1,38 +1,8 @@
 {
- "updatedAt": "2026-12-31 21:17",
+ "updatedAt": "2027-01-01 00:17",
  "note": "Estimated from each company's own confirmed declaration history. Amounts = most recent declared amount. Not declarations.",
- "count": 5748,
+ "count": 5750,
  "items": [
-  {
-   "company": "Agree Realty Corporation",
-   "ticker": "ADC",
-   "exchange": "NYSE",
-   "security": "preferred",
-   "amount_per_share": 0.08854,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-01",
-   "frequency": "monthly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-11-02 $0.08854",
-   "source_url": ""
-  },
-  {
-   "company": "Kenvue Inc.",
-   "ticker": "KVUE",
-   "exchange": "NYSE",
-   "security": "common",
-   "amount_per_share": 0.21,
-   "currency": "USD",
-   "record_date": "",
-   "payable_date": "2027-01-01",
-   "frequency": "quarterly",
-   "us_listed": true,
-   "status": "estimated",
-   "basis": "last confirmed 2026-10-02 $0.21",
-   "source_url": ""
-  },
   {
    "company": "AVNET, INC.",
    "ticker": "AVT",
@@ -83659,6 +83629,21 @@
    "source_url": ""
   },
   {
+   "company": "Agree Realty Corporation",
+   "ticker": "ADC",
+   "exchange": "NYSE",
+   "security": "preferred",
+   "amount_per_share": 0.08854,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-27",
+   "frequency": "monthly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-11-02 $0.08854",
+   "source_url": ""
+  },
+  {
    "company": "Assurant, Inc.",
    "ticker": "AIZ",
    "exchange": "NYSE",
@@ -86179,6 +86164,21 @@
    "source_url": ""
   },
   {
+   "company": "Kenvue Inc.",
+   "ticker": "KVUE",
+   "exchange": "NYSE",
+   "security": "common",
+   "amount_per_share": 0.21,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2027-12-31",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2026-10-02 $0.21",
+   "source_url": ""
+  },
+  {
    "company": "MDU Resources Group, Inc.",
    "ticker": "MDU",
    "exchange": "NYSE",
@@ -86221,6 +86221,36 @@
    "us_listed": true,
    "status": "estimated",
    "basis": "last confirmed 2027-01-01 $0.375",
+   "source_url": ""
+  },
+  {
+   "company": "NewtekOne, Inc.",
+   "ticker": "NEWT",
+   "exchange": "NASDAQ",
+   "security": "common",
+   "amount_per_share": 0.19,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2028-01-01",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-02 $0.19",
+   "source_url": ""
+  },
+  {
+   "company": "NewtekOne, Inc.",
+   "ticker": "NEWTP",
+   "exchange": "NASDAQ",
+   "security": "preferred",
+   "amount_per_share": 21.25,
+   "currency": "USD",
+   "record_date": "",
+   "payable_date": "2028-01-01",
+   "frequency": "quarterly",
+   "us_listed": true,
+   "status": "estimated",
+   "basis": "last confirmed 2027-01-02 $21.25",
    "source_url": ""
   }
  ]
